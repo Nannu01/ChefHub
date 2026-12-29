@@ -1,0 +1,435 @@
+Pad thai ai gamberi|th|PC|25||c|w2536
+spaghetti_riso 75, gamberi 110, uova 1, germogli_soia 60, cipollotti 20, arachidi 15, salsa_pesce 10, zucchero_canna 6, lime 0.6, aglio 0.4, peperoncino 0.2, o10
+Ammolla gli spaghetti di riso in acqua calda finché sono morbidi ma sodi, poi scolali. / Mescola salsa di pesce, zucchero e metà del succo di lime. / Rosola aglio e gamberi 2 minuti, sposta di lato, versa l'uovo e strapazzalo. / Aggiungi spaghetti, salsa e germogli e salta 2 minuti. / Completa con cipollotto, arachidi tritate, peperoncino e lime.
+
+Pad thai di tofu e verdure|th|PC|25|||
+spaghetti_riso 75, tofu 120, uova 1, carote 50, germogli_soia 60, cipollotti 20, arachidi 15, soia 12, zucchero_canna 6, lime 0.6, aglio 0.4, o12
+[tofu] / Ammolla gli spaghetti di riso in acqua calda e scolali. / Rosola il tofu nell'olio finché è dorato, poi unisci aglio e carote a julienne. / Fai spazio, strapazza l'uovo e aggiungi spaghetti, soia e zucchero. / Finisci con germogli, cipollotto, arachidi e lime.
+
+Pad kra pao di pollo|th|PC|20||c|w2535
+macinato_pollo 140, fagiolini 70, basilico 8, uova 1, basmati 70, aglio 1, peperoncino 0.4, salsa_pesce 6, salsa_ostriche 10, zucchero 2, o10
+[basmati] / Rosola aglio e peperoncino nell'olio per 30 secondi e aggiungi il pollo macinato, sgranandolo. / Unisci i fagiolini tritati, le salse e lo zucchero e cuoci 5 minuti a fuoco vivo. / Spegni, aggiungi il basilico e servi con il riso e l'uovo al tegamino.
+
+Pad kra pao di manzo|th|PC|20||
+macinato_manzo 130, peperoni 80, basilico 8, basmati 75, aglio 1, peperoncino 0.4, soia 8, salsa_ostriche 10, zucchero 2, lime 0.3, o6
+[basmati] / Rosola aglio e peperoncino nell'olio, poi la carne a fuoco vivo finché è ben colorita. / Aggiungi peperone a listarelle, soia, salsa di ostriche e zucchero e cuoci 4 minuti. / Spegni, unisci tanto basilico e servi con riso e lime.
+
+Tom kha gai|th|PC|30||c|w3620
+petto_pollo 120, latte_cocco 160, funghi 70, pomodori 60, cipolle 30, zenzero 5, lime 0.7, peperoncino 0.2, salsa_pesce 8, coriandolo 4, dado 3, basmati 60, zucchero 2
+Scalda latte di cocco e 250 ml di brodo con zenzero a fette, scorza di lime, peperoncino e zucchero per 6 minuti. / Aggiungi pollo a listarelle, funghi, cipolla e pomodoro e cuoci 8 minuti a fuoco dolce. / [basmati] / Spegni, unisci salsa di pesce, lime e coriandolo e servi con il riso.
+
+Tom yum con pollo e funghi|th|PC|25||c|w3621
+petto_pollo 130, funghi 80, pomodorini 80, lime 1, zenzero 5, peperoncino 0.4, salsa_pesce 8, spaghetti_riso 60, coriandolo 4, dado 4, zucchero 2, o4
+Porta a bollore 500 ml di brodo con zenzero a fette e scorza di lime e lascia insaporire 6 minuti. / Aggiungi pollo a pezzetti e funghi e cuoci 7 minuti. / Unisci pomodorini, spaghetti di riso ammollati e peperoncino e cuoci 2 minuti. / Fuori dal fuoco condisci con salsa di pesce, succo di lime e coriandolo.
+
+Curry verde di pollo|th|PC|30||c|w3570
+petto_pollo 130, curry_verde 15, latte_cocco 130, melanzane 100, fagiolini 60, basmati 65, salsa_pesce 5, zucchero_canna 3, lime 0.4, basilico 5, o4
+[basmati] / Scalda l'olio con la pasta di curry per un minuto, poi unisci il pollo a pezzi e rosolalo. / Aggiungi latte di cocco, melanzane e fagiolini e cuoci 14 minuti. / Condisci con salsa di pesce, zucchero e lime e completa con il basilico.
+
+Curry rosso di gamberi e ananas|th|PC|25||x
+gamberi 160, curry_rosso 14, latte_cocco 130, ananas 90, peperoni 70, basmati 70, salsa_pesce 5, lime 0.3, basilico 4, o4
+[basmati] / Rosola il curry nell'olio per un minuto e versa il latte di cocco. / Unisci peperone e ananas a pezzi e cuoci 6 minuti. / Aggiungi i gamberi scongelati, cuoci 3 minuti e finisci con salsa di pesce, lime e basilico.
+
+Panang di manzo alle arachidi|th|PC|25|||p114
+macinato_manzo 110, curry_rosso 14, latte_cocco 120, burro_arachidi 8, peperoni 80, cipolle 30, basmati 65, soia 4, arachidi 6, coriandolo 3, aglio 0.3
+[basmati] / Rosola la carne con cipolla e aglio in padella calda, senza olio. / Unisci il curry, tostalo un minuto, poi aggiungi latte di cocco, burro d'arachidi, soia e peperone. / Fai addensare 7 minuti e servi con riso, arachidi e coriandolo.
+
+Khao pad gai, riso saltato con pollo|th|PC|20||c|w1816
+petto_pollo 110, basmati 75, uova 1, pomodori 60, cipolle 40, cipollotti 15, salsa_pesce 5, soia 6, zucchero 2, lime 0.3, coriandolo 3, cetrioli 60, o12
+Cuoci il riso e raffreddalo allargandolo su un piatto. / Rosola il pollo a fettine nell'olio, aggiungi la cipolla e poi l'uovo, strapazzandolo. / Unisci riso, pomodoro, salsa di pesce, soia e zucchero e salta a fuoco vivo 3 minuti. / Servi con cipollotto, coriandolo, cetriolo e lime.
+
+Riso saltato alle arachidi e curry|th|PC|20||x|w3574
+basmati 75, uova 1.5, edamame 60, carote 60, burro_arachidi 8, curry_rosso 8, soia 10, aceto_riso 5, miele 4, arachidi 10, o8
+Cuoci il riso e raffreddalo. / Mescola soia, burro d'arachidi, curry, aceto e miele con un cucchiaio d'acqua. / Strapazza le uova nell'olio e toglile; salta carote grattugiate ed edamame 3 minuti. / Aggiungi riso, salsa e uova, salta 3 minuti e completa con le arachidi.
+
+Pollo thai grigliato con insalata di cetrioli|th|C|30||x|w3571
+cosce_pollo 170, soia 10, salsa_pesce 3, aglio 0.8, zenzero 5, aceto_riso 10, peperoncino 0.2, cetrioli 130, cipolla_rossa 15, zucchero 3, coriandolo 4, basmati 70, o4
+Mescola soia, salsa di pesce, aglio, zenzero, metà aceto e peperoncino e marina il pollo mentre prepari il resto. / [basmati] / Cuoci il pollo sgocciolato su piastra calda con l'olio, circa 7 minuti per lato. / Condisci cetrioli e cipolla con aceto, zucchero e coriandolo e servi insieme.
+
+Satay di pollo con salsa di arachidi|th|PC|30||cb|p145
+petto_pollo 150, latte_cocco 50, curcuma 1, salsa_ostriche 6, burro_arachidi 18, curry_rosso 4, zucchero_canna 3, lime 0.3, basmati 65, cetrioli 80, o4
+Condisci il pollo a strisce con curcuma, salsa di ostriche e un cucchiaio di latte di cocco. / [basmati] / Scalda il resto del cocco con burro d'arachidi, curry e zucchero finché è cremoso; finisci con il lime. / Cuoci gli spiedini in padella con l'olio per 8 minuti e servi con cetriolo, riso e salsa.
+
+Insalata thai di manzo|th|PC|20||
+bistecca 140, lattuga 80, cetrioli 100, pomodorini 80, cipolla_rossa 20, menta 3, coriandolo 4, lime 0.8, salsa_pesce 7, zucchero_canna 3, peperoncino 0.2, spaghetti_riso 50, o4
+Cuoci la bistecca unta su piastra rovente 2-3 minuti per lato e lasciala riposare. / Ammolla gli spaghetti di riso in acqua bollente e scolali. / Mescola lime, salsa di pesce, zucchero e peperoncino. / Affetta la carne sottile e condiscila con verdure, erbe, spaghetti e salsa.
+
+Larb di pollo in foglie di lattuga|th|PC|20||x
+macinato_pollo 150, riso 60, lime 0.7, salsa_pesce 7, cipolla_rossa 20, menta 4, coriandolo 4, cipollotti 15, peperoncino 0.2, lattuga 80, zucchero 2, o6
+[riso] / Cuoci il pollo macinato nell'olio con due cucchiai d'acqua, sgranandolo, per 6 minuti. / Fuori dal fuoco condisci con lime, salsa di pesce, zucchero e peperoncino. / Unisci cipolla, cipollotto ed erbe e servi nelle foglie di lattuga con il riso.
+
+Curry massaman di manzo e patate|th|C|90||a
+spezzatino_manzo 140, patate 150, latte_cocco 110, curry_rosso 12, arachidi 12, cipolle 60, cannella 0.3, cardamomo 0.2, salsa_pesce 5, zucchero_canna 3, lime 0.2, basmati 45
+Rosola il curry con due cucchiai di latte di cocco, poi unisci carne e cipolla. / Versa il resto del cocco e un bicchiere d'acqua, aggiungi le spezie e cuoci coperto 55 minuti. / Unisci patate a pezzi e arachidi e cuoci 20 minuti. / [basmati] / Finisci con salsa di pesce, zucchero e lime.
+
+Bánh mì di maiale|vn|P|25||c|w498
+baguette 110, lonza 110, carote 50, cetrioli 50, ravanelli 20, aceto_riso 10, zucchero 4, maionese 10, soia 8, miele 4, coriandolo 4, peperoncino_fresco 3, aglio 0.4, o4
+Condisci carote e ravanelli a julienne con aceto, zucchero e un pizzico di sale e lasciali riposare 15 minuti. / Marina la carne a fettine con soia, miele e aglio e rosolala nell'olio 6 minuti. / Scalda la baguette e spalmala di maionese. / Farcisci con carne, verdure sgocciolate, cetriolo, coriandolo e peperoncino.
+
+Bánh mì di tofu|vn|P|25||x
+baguette 100, tofu 130, carote 50, cetrioli 50, aceto_riso 10, zucchero 4, maionese 8, soia 10, salsa_piccante 3, coriandolo 4, o8
+Condisci le carote a julienne con aceto e zucchero. / [tofu] / Rosola il tofu a fette nell'olio 4 minuti per lato e glassalo con la soia. / Farcisci il pane con maionese, tofu, carote, cetriolo, coriandolo e salsa piccante.
+
+Pho di manzo veloce|vn|PC|40||c|w2660
+fettine_manzo 120, spaghetti_riso 75, cipolle 60, zenzero 8, cannella 0.3, chiodi_garofano 0.1, cardamomo 0.2, salsa_pesce 8, dado 5, germogli_soia 50, cipollotti 15, lime 0.4, coriandolo 4, basilico 3, o5
+Abbrustolisci cipolla e zenzero a fette nell'olio, aggiungi spezie e 700 ml di brodo e fai sobbollire 25 minuti. / Filtra e condisci con salsa di pesce. / Ammolla gli spaghetti di riso e dividili nelle ciotole con la carne cruda a fette sottilissime. / Versa il brodo bollente, che cuoce la carne, e completa con germogli, erbe, cipollotto e lime.
+
+Pho di pollo|vn|PC|40||k|w2661
+petto_pollo 140, spaghetti_riso 75, cipolle 50, zenzero 6, cannella 0.3, semi_finocchio 0.5, chiodi_garofano 0.1, salsa_pesce 8, dado 5, germogli_soia 40, cipollotti 15, lime 0.4, coriandolo 4, o3
+Abbrustolisci cipolla e zenzero nell'olio con le spezie per 4 minuti. / Versa 700 ml di brodo, unisci il pollo intero e cuoci 15 minuti a fuoco dolce. / Togli il pollo e sfilaccialo; fai insaporire il brodo altri 10 minuti, filtralo e aggiungi la salsa di pesce. / Versa su spaghetti di riso ammollati e pollo e completa con erbe, germogli e lime.
+
+Zuppa agrodolce di pesce con ananas|vn|PC|30||x|w537
+merluzzo 150, ananas 80, pomodori 90, sedano 40, germogli_soia 50, cipollotti 15, lime 0.7, zucchero 4, salsa_pesce 10, coriandolo 4, peperoncino 0.2, basmati 65, dado 2, o8
+[basmati] / Rosola la parte bianca del cipollotto nell'olio, unisci ananas e pomodori e cuoci 3 minuti. / Versa 450 ml di brodo, zucchero e sedano e fai bollire 6 minuti. / Aggiungi il pesce a pezzi e cuoci 6 minuti; spegni e unisci germogli, salsa di pesce, lime, coriandolo e peperoncino. Servi con il riso.
+
+Com chien, riso saltato vietnamita|vn|PC|25|||w867
+basmati 75, gamberi 80, uova 1.5, carote 50, piselli 50, porri 40, aglio 0.6, salsa_pesce 6, soia 4, peperoncino 0.2, o12, pepe 0.2
+Cuoci il riso e raffreddalo. / Salta porro, aglio e peperoncino nell'olio, poi gamberi, carote a dadini e piselli per 4 minuti. / Fai spazio, strapazza le uova e aggiungi il riso. / Condisci con salsa di pesce, soia e pepe e salta 3 minuti a fuoco vivo.
+
+Involtini freschi di gamberi|vn|P|25||c|w3439
+carta_riso 40, gamberi 100, spaghetti_riso 40, lattuga 40, cetrioli 60, carote 40, menta 3, coriandolo 3, burro_arachidi 14, hoisin 12, lime 0.3
+Lessa i gamberi 2 minuti e ammolla gli spaghetti di riso in acqua bollente. / Bagna un foglio di riso per volta e farciscilo con spaghetti, gamberi, verdure a bastoncini ed erbe. / Ripiega i lati e arrotola stretto. / Mescola burro d'arachidi, hoisin, lime e poca acqua calda e servi come salsa.
+
+Bun bowl con pollo al lime|vn|PC|30||
+cosce_pollo 150, spaghetti_riso 65, lattuga 50, carote 50, cetrioli 70, menta 3, arachidi 10, lime 0.7, salsa_pesce 9, zucchero 5, aglio 0.4, peperoncino 0.2, o4
+Marina il pollo a fettine con metà salsa di pesce, aglio e poco zucchero. / Ammolla gli spaghetti di riso in acqua bollente, scolali e raffreddali. / Rosola il pollo nell'olio 9 minuti finché è caramellato. / Componi la ciotola e condisci con lime, resto della salsa di pesce, zucchero, peperoncino e due cucchiai d'acqua. Completa con arachidi.
+
+Maiale caramellato alla vietnamita|vn|C|30||
+spezzatino_maiale 150, zucchero_canna 8, salsa_pesce 8, aglio 0.6, scalogno 25, pepe 0.4, basmati 75, broccoli 120, o4
+Taglia la carne a pezzetti piccoli. / Sciogli lo zucchero nell'olio finché è ambrato, unisci carne, scalogno e aglio e mescola bene. / Aggiungi salsa di pesce, pepe e mezzo bicchiere d'acqua e cuoci 18 minuti, finché la salsa è lucida. / [basmati] / Lessa i broccoli e servi tutto insieme.
+
+Gyudon, riso con manzo e cipolle|jp|PC|20||ck|w1501
+fettine_manzo 130, cipolle 90, uova 1, riso_sushi 75, soia 14, zucchero 5, vino_bianco 15, zenzero 4, cipollotti 10, o4
+[riso] / Cuoci l'uovo 6 minuti, sbuccialo e tienilo morbido. / Fai sobbollire cipolla, soia, zucchero, vino, zenzero e 80 ml d'acqua per 6 minuti. / Aggiungi la carne a fette sottilissime, cuoci 3 minuti e servi sul riso con uovo e cipollotto.
+
+Oyakodon di pollo e uova|jp|PC|20||ck
+petto_pollo 110, uova 1.5, cipolle 70, riso_sushi 75, soia 13, zucchero 4, dado 1, cipollotti 10
+[riso] / Fai sobbollire la cipolla con soia, zucchero e 100 ml di brodo per 5 minuti. / Unisci il pollo a pezzetti e cuoci 6 minuti. / Versa le uova appena sbattute, copri e cuoci 2 minuti: devono restare morbide. / Fai scivolare tutto sul riso con il cipollotto.
+
+Okonomiyaki al bacon|jp|PC|25||c|w2483
+farina 60, uova 1, cavolo_cappuccio 130, cipollotti 20, bacon 35, maionese 8, ketchup 8, worcester 5, nori 1, dado 1, o6
+Mescola farina, uovo e 70 ml di brodo; unisci cavolo tagliato sottilissimo e cipollotto. / Versa in padella unta formando un disco alto un dito e copri con il bacon. / Cuoci 6 minuti per lato, girando con un piatto. / Condisci con ketchup e Worcester mescolati, maionese e nori a striscioline.
+
+Nikujaga, patate e manzo in umido|jp|C|40||k|w2087
+fettine_manzo 120, patate 200, cipolle 80, carote 60, piselli 30, soia 16, zucchero 6, vino_bianco 20, zenzero 3, o5, basmati 35
+Rosola carne e cipolla nell'olio. / Aggiungi patate e carote a pezzi, zenzero, vino, zucchero e acqua quasi a coprire. / Cuoci 12 minuti, unisci la soia e prosegui altri 12, finché il liquido è ridotto. / [basmati] / Aggiungi i piselli negli ultimi 3 minuti e servi.
+
+Tonkatsu con cavolo e riso|jp|C|30||cb|w3641
+lonza 130, farina 8, uova 0.5, panko 22, cavolo_cappuccio 100, riso_sushi 60, ketchup 10, worcester 6, soia 4, zucchero 2, limoni 0.2, olio_semi 14, sp
+[riso] / Batti la carne, salala e passala in farina, uovo e panko. / Cuocila nell'olio caldo 3-4 minuti per lato e asciugala. / Mescola ketchup, Worcester, soia e zucchero. / Servi a fette con cavolo sottilissimo, limone, riso e salsa.
+
+Sukiyaki di casa|jp|C|30||x|w3436
+bistecca 120, cavolo_cinese 130, tofu 90, funghi 80, cipollotti 25, spinaci 40, spaghetti_riso 45, soia 18, zucchero 7, vino_bianco 30, uova 1, o4
+Mescola soia, zucchero, vino e 150 ml d'acqua. / Rosola la carne a fette sottili nell'olio un minuto e spostala di lato. / Disponi nel tegame cavolo, tofu, funghi, cipollotti e spaghetti di riso ammollati, versa la salsa e cuoci 10 minuti. / Aggiungi gli spinaci e servi con l'uovo cotto 6 minuti.
+
+Salmone teriyaki con riso|jp|PC|25||c|w3561
+salmone 130, soia 12, miele 7, zenzero 4, aglio 0.4, aceto_riso 5, limoni 0.2, sesamo 3, riso_sushi 70, fagiolini 100, o3
+[riso] / Mescola soia, miele, zenzero, aglio, aceto e scorza di limone. / Cuoci il salmone in padella unta 3 minuti per lato, versa la salsa e lucidalo per 2 minuti. / Lessa i fagiolini 7 minuti e servi con riso e sesamo.
+
+Manzo teriyaki in padella|jp|PC|20|||p107
+fettine_manzo 130, carote 60, broccoli 100, germogli_soia 50, soia 14, miele 7, maizena 4, zenzero_polv 0.5, noodles 60, olio_sesamo 8
+[noodles] / Mescola soia, miele, zenzero, maizena e 80 ml d'acqua. / Rosola la carne a strisce nell'olio di sesamo e toglila; salta carote e broccoli 5 minuti con un goccio d'acqua. / Unisci germogli, carne e salsa, fai addensare e mescola con i noodles.
+
+Zuppa di miso con tofu e riso|jp|PC|20||c|w2170
+miso 22, tofu 140, spinaci 50, cipollotti 15, patate 100, nori 1, riso_sushi 60, dado 1, sesamo 3, olio_sesamo 4, uova 1
+[riso] / Cuoci la patata a dadini in 450 ml di brodo leggero per 10 minuti. / Aggiungi tofu a cubetti e spinaci e scalda 2 minuti. / Spegni e sciogli il miso in un mestolo di brodo: non deve bollire. / Servi con cipollotto, nori, uovo sodo e riso al sesamo.
+
+Udon piccanti al miso|jp|PC|30||x|w3330
+udon 200, salame_piccante 25, peperoni 50, cavolo_cappuccio 80, cipolle 40, germogli_soia 40, miso 15, gochujang 8, miele 3, dado 2, uova 1, o3
+Rosola il salame a pezzetti con cipolla e peperone nell'olio. / Unisci il cavolo a striscioline e 400 ml di brodo e cuoci 6 minuti. / Sciogli miso, gochujang e miele in poco brodo e uniscili. / Aggiungi gli udon, scalda 2 minuti e completa con germogli e uovo sodo.
+
+Ramen di pollo di casa|jp|PC|40||ck|p375
+ramen 75, petto_pollo 110, uova 1, spinaci 50, mais 30, cipollotti 15, soia 12, miele 4, zenzero 5, aglio 0.6, worcester 3, dado 4, nori 1, o5
+Fai sobbollire 550 ml di brodo con zenzero, aglio, metà soia e Worcester per 15 minuti. / Rosola il pollo nell'olio, glassalo con miele e resto della soia e affettalo. / Cuoci l'uovo 7 minuti e i ramen a parte. / Componi la ciotola con brodo, ramen, pollo, spinaci, mais, uovo, nori e cipollotto.
+
+Ramen di miso e funghi|jp|PC|30||
+ramen 80, funghi 120, miso 20, tofu_affumicato 80, cavolo_cinese 80, cipollotti 15, zenzero 5, aglio 0.5, dado 3, sesamo 4, olio_sesamo 8
+Rosola funghi, zenzero e aglio nell'olio di sesamo per 7 minuti. / Versa 500 ml di brodo, aggiungi il cavolo cinese e cuoci 6 minuti. / Cuoci i ramen a parte e scolali. / Fuori dal fuoco sciogli il miso nel brodo e servi con ramen, tofu, cipollotto e sesamo.
+
+Naporitan, spaghetti al ketchup|jp|PC|20||bk|w3288
+spaghetti 85, wurstel 60, cipolle 50, peperoni 60, funghi 40, ketchup 35, burro 8, parmigiano 5, o4, pepe 0.2
+[pasta] / Rosola cipolla, peperone, funghi e würstel a rondelle in olio e metà burro per 7 minuti. / Unisci il ketchup e fallo caramellare un minuto. / Aggiungi pasta e burro, salta bene e finisci con parmigiano e pepe.
+
+Onigiri tonno e maionese|jp|P|35||cab|w2496
+riso_sushi 90, tonno 70, maionese 12, nori 3, sesamo 3, cetrioli 80, edamame 60, soia 4, s1
+Sciacqua il riso, cuocilo coperto in un volume e un quarto d'acqua per 13 minuti e fallo riposare. / Mescola tonno sgocciolato e maionese. / Con le mani bagnate e salate forma i triangoli di riso tiepido con il ripieno al centro e avvolgili nella nori. / Servi con edamame e cetrioli conditi con soia e sesamo.
+
+Tofu agedashi con riso|jp|PC|25||x|w35
+tofu 180, maizena 18, dado 1, soia 12, zucchero 4, zenzero 4, ravanelli 25, cipollotti 12, riso_sushi 60, olio_semi 14
+[riso] / [tofu] / Passa il tofu nella maizena e friggilo nell'olio finché è croccante su tutti i lati. / Scalda 100 ml di brodo con soia e zucchero. / Versa la salsa nel piatto, adagia il tofu e completa con zenzero, ravanello grattugiato e cipollotto.
+
+Maiale al miso e zenzero con zucchine|jp|PC|25|||p393
+macinato_misto 120, miso 14, zenzero 6, zucchine 130, cipollotti 20, ravanelli 30, aceto_riso 6, riso_sushi 65, olio_sesamo 5
+[riso] / Condisci i ravanelli a fette con l'aceto. / Rosola la carne nell'olio finché è dorata, poi aggiungi zenzero, bianco del cipollotto e zucchine e cuoci 6 minuti. / Sciogli il miso in tre cucchiai d'acqua e uniscilo fuori dal fuoco. / Servi sul riso con ravanelli e cipollotto.
+
+Curry giapponese di pollo|jp|C|45||kb
+cosce_pollo 140, patate 130, carote 70, cipolle 80, curry 5, farina 8, burro 8, mele 30, soia 6, dado 3, riso_sushi 50
+Rosola cipolla e pollo a pezzi nel burro per 8 minuti. / Unisci farina e curry, mescola un minuto e versa 350 ml di brodo. / Aggiungi patate, carote e mela grattugiata e cuoci 25 minuti. / [riso] / Finisci con la soia e servi.
+
+Yakisoba con maiale e cavolo|jp|PC|20||c
+soba 75, lonza 90, cavolo_cappuccio 100, carote 50, cipolle 40, worcester 12, salsa_ostriche 8, ketchup 6, soia 4, nori 1, o10
+[noodles] / Rosola la carne a listarelle nell'olio, poi unisci cipolla, carote e cavolo e salta 6 minuti. / Mescola Worcester, salsa di ostriche, ketchup e soia. / Aggiungi noodles e salsa, salta 2 minuti e completa con la nori.
+
+Yakitori di pollo e cipollotti|jp|C|25||b
+cosce_pollo 170, cipollotti 60, soia 16, zucchero 6, vino_bianco 15, zenzero 3, riso_sushi 75, cavolo_cinese 100, sesamo 3, o5
+[riso] / Fai ridurre soia, zucchero, vino e zenzero per 4 minuti. / Infila pollo a bocconi e cipollotto sugli spiedini e cuocili in padella unta 10 minuti. / Spennella con la salsa e lucida altri 2 minuti. / Servi con riso e cavolo cinese saltato con il sesamo.
+
+Chirashi di salmone affumicato e avocado|jp|P|25||c
+riso_sushi 80, salmone_affumicato 80, avocado 60, cetrioli 80, edamame 50, aceto_riso 10, zucchero 4, soia 8, sesamo 4, nori 1
+Cuoci il riso coperto in un volume e un quarto d'acqua per 13 minuti e fallo riposare. / Condiscilo tiepido con aceto e zucchero e lascialo raffreddare. / Copri con salmone, avocado, cetriolo ed edamame. / Completa con soia, sesamo e nori.
+
+Soba fredda con cetrioli e salsa al sesamo|jp|P|20||
+soba 85, cetrioli 100, carote 50, uova 1, tahina 14, soia 12, aceto_riso 8, miele 4, olio_sesamo 4, sesamo 4, cipollotti 12
+[noodles] / Rassoda l'uovo per 9 minuti. / Emulsiona tahina, soia, aceto, miele, olio di sesamo e un cucchiaio d'acqua. / Condisci i noodles freddi con salsa e verdure a julienne e completa con uovo, sesamo e cipollotto.
+
+Bibimbap|kr|PC|35||c|w347
+riso_sushi 70, macinato_manzo 90, spinaci 70, carote 60, germogli_soia 50, funghi 50, uova 1, gochujang 12, soia 6, aglio 0.5, zucchero 2, sesamo 4, olio_sesamo 8
+[riso] / Salta separatamente spinaci, carote a bastoncini, germogli e funghi con un filo di olio di sesamo, 2-3 minuti ciascuno. / Rosola la carne con soia, aglio e zucchero. / Disponi tutto sul riso con l'uovo al tegamino e servi con gochujang e sesamo: si mescola a tavola.
+
+Kimbap al tonno|kr|P|40||a|w1396
+riso_sushi 80, nori 4, tonno 60, uova 1, carote 50, spinaci 50, cetriolini 25, maionese 6, olio_sesamo 6, sesamo 3, s1
+Cuoci il riso coperto in un volume e un quarto d'acqua per 13 minuti e condiscilo con olio di sesamo, sesamo e sale. / Prepara una frittatina sottile con l'uovo e tagliala a strisce; scotta spinaci e carote e strizzali bene. / Stendi il riso sulla nori lasciando un bordo, aggiungi verdure, uovo e tonno con maionese. / Arrotola stretto e taglia a fette con un coltello bagnato.
+
+Costine alla coreana|kr|C|75|f||w1844
+costine 215, soia 16, aglio 0.8, zenzero 5, cipollotti 20, miele 8, pere 40, riso_sushi 55, cavolo_cinese 100, olio_sesamo 4, peperoncino 0.2
+Frulla o grattugia pera, aglio e zenzero e mescolali con soia, miele, olio di sesamo e peperoncino. / [F180] / Metti le costine in teglia con la salsa e mezzo bicchiere d'acqua, copri e cuoci 50 minuti. / Scoprile, alza a 220 °C e lucidale 12 minuti. / [riso] / Servi con cavolo cinese e cipollotto.
+
+Bulgogi di manzo|kr|PC|25||c
+fettine_manzo 140, cipolle 60, carote 50, funghi 60, pere 40, soia 14, zucchero_canna 4, aglio 0.5, olio_sesamo 6, sesamo 3, riso_sushi 70, lattuga 50
+Marina la carne a fette sottili con pera grattugiata, soia, zucchero, aglio e olio di sesamo per almeno 15 minuti. / [riso] / Salta carne e marinata in padella rovente 3 minuti e toglile; cuoci cipolla, carote e funghi 5 minuti. / Riunisci tutto e servi con riso, lattuga e sesamo.
+
+Pollo coreano glassato al gochujang|kr|C|35||x
+cosce_pollo 160, maizena 18, gochujang 14, ketchup 8, miele 9, soia 6, aglio 0.5, zenzero 3, sesamo 4, basmati 60, cetrioli 80, olio_semi 10
+[basmati] / Passa il pollo a bocconi nella maizena e rosolalo nell'olio 10 minuti, finché è croccante. / Scalda gochujang, ketchup, miele, soia, aglio e zenzero per 2 minuti. / Unisci il pollo alla salsa, mescola velocemente e servi con riso, cetrioli e sesamo.
+
+Japchae di verdure e manzo|kr|PC|30||
+spaghetti_riso 70, fettine_manzo 90, spinaci 60, carote 50, funghi 60, peperoni 40, cipolle 40, soia 14, zucchero 5, aglio 0.4, olio_sesamo 9, sesamo 4
+Ammolla gli spaghetti di riso in acqua bollente e scolali. / Rosola la carne a listarelle con aglio e metà soia. / Salta le verdure a julienne 5 minuti e aggiungi gli spinaci per ultimi. / Unisci tutto con soia, zucchero e olio di sesamo e completa con i semi.
+
+Zuppa coreana di tofu e uova|kr|PC|25||
+tofu 170, uova 1, funghi 60, zucchine 70, cipolle 40, gochujang 12, soia 6, aglio 0.5, dado 3, cipollotti 12, riso_sushi 60, olio_sesamo 7
+[riso] / Rosola cipolla, aglio e gochujang nell'olio di sesamo per 3 minuti. / Aggiungi zucchine, funghi e 400 ml di brodo e cuoci 8 minuti. / Unisci il tofu a cucchiaiate e la soia, scalda 3 minuti, rompi l'uovo nella zuppa e cuoci altri 3. Servi con riso e cipollotto.
+
+Frittelle coreane di cipollotti e gamberi|kr|PC|25||x
+farina 60, uova 1, cipollotti 60, gamberi 90, carote 40, soia 10, aceto_riso 6, sesamo 3, peperoncino 0.2, o12, zucchero 1
+Mescola farina, uovo e 80 ml d'acqua fredda. / Unisci cipollotti a pezzi lunghi, carote a julienne e gamberi scongelati tagliati a metà. / Cuoci la frittella nell'olio 4 minuti per lato, premendo perché sia croccante. / Servi a spicchi con soia, aceto, zucchero, sesamo e peperoncino.
+
+Riso saltato al kimchi veloce|kr|PC|25||x
+riso_sushi 80, crauti 90, gochujang 12, bacon 25, uova 1, cipollotti 15, soia 4, nori 1, sesamo 3, olio_sesamo 7, aglio 0.3
+Cuoci il riso e raffreddalo. / Rosola il bacon, unisci i crauti strizzati, aglio e gochujang e cuoci 5 minuti: è un finto kimchi, ma funziona. / Aggiungi riso e soia e salta 3 minuti con l'olio di sesamo. / Servi con uovo al tegamino, nori, cipollotto e sesamo.
+
+Mapo tofu|cn|PC|25||c|w2043
+tofu 180, macinato_misto 70, gochujang 12, soia 8, aglio 0.7, zenzero 5, cipollotti 20, maizena 4, dado 2, basmati 65, peperoncino 0.3, o6, pepe 0.4
+[basmati] / Rosola la carne nell'olio, poi unisci aglio, zenzero, gochujang e peperoncino. / Versa 200 ml di brodo e la soia, aggiungi il tofu a cubetti e cuoci 7 minuti senza romperlo. / Lega con la maizena sciolta in acqua e finisci con cipollotto e tanto pepe.
+
+Pollo kung pao|cn|PC|25||c|w1858
+petto_pollo 150, peperoni 90, sedano 40, arachidi 18, soia 10, salsa_ostriche 8, aceto_riso 5, zucchero 3, maizena 4, peperoncino 0.5, aglio 0.6, zenzero 4, cipollotti 15, basmati 65, o8
+[basmati] / Mescola il pollo a cubetti con maizena e metà soia. / Mescola il resto della soia con salsa di ostriche, aceto e zucchero. / Rosola il pollo nell'olio 5 minuti, aggiungi peperoncino, aglio, zenzero, peperone e sedano e salta 4 minuti. / Unisci salsa, arachidi e cipollotto e lucida un minuto.
+
+Chow mein di tofu e anacardi|cn|PC|25|||p97
+noodles 70, tofu 120, broccoli 90, carote 50, anacardi 18, aglio 0.5, zenzero 4, soia 12, salsa_ostriche 8, olio_sesamo 4, o6
+[noodles] / [tofu] / Rosola il tofu nell'olio finché è dorato e toglilo. / Salta broccoli e carote con aglio e zenzero per 5 minuti. / Unisci noodles, tofu, soia, salsa di ostriche e olio di sesamo e completa con gli anacardi.
+
+Chow mein vegetariano ai funghi|cn|PC|30||a|w793
+noodles 75, seitan 90, funghi 80, cavolo_cinese 90, peperoni 50, sedano 30, germogli_soia 60, zenzero 4, soia 13, sesamo 6, o11
+[noodles] / Fai croccare i noodles in padella con metà dell'olio per 4 minuti e toglili. / Salta seitan a strisce, funghi, sedano, peperone e zenzero nell'olio rimasto per 6 minuti. / Unisci cavolo cinese, germogli e soia, cuoci 2 minuti e servi sui noodles con il sesamo.
+
+Lo mein di maiale|cn|PC|20|||w1960
+noodles 75, lonza 110, cavolo_cinese 90, carote 50, peperoni 50, aglio 0.6, soia 13, salsa_ostriche 6, zucchero 2, olio_sesamo 4, o6
+[noodles] / Rosola la carne a listarelle nell'olio a fuoco vivo per 3 minuti. / Aggiungi aglio e verdure e salta 4 minuti. / Unisci noodles, soia, salsa di ostriche, zucchero e olio di sesamo e mescola bene.
+
+Maiale in agrodolce|cn|PC|30||cb|w3453
+lonza 130, maizena 12, peperoni 80, ananas 80, cipolle 40, ketchup 18, aceto_riso 10, zucchero 6, soia 8, worcester 3, basmati 60, olio_semi 10
+[basmati] / Condisci la carne a cubetti con metà soia e passala nella maizena. / Rosolala nell'olio finché è dorata e toglila. / Salta peperone, cipolla e ananas 4 minuti, unisci ketchup, aceto, zucchero, Worcester, soia e due cucchiai d'acqua. / Rimetti la carne, lucida un minuto e servi.
+
+Char siu al forno|cn|C|45|f|a|w597
+filetto_maiale 160, hoisin 14, soia 10, salsa_ostriche 5, miele 8, aglio 0.4, noodles 60, cavolo_cinese 120, olio_sesamo 4, cannella 0.1, pepe 0.2
+Mescola hoisin, soia, salsa di ostriche, miele, aglio, cannella e pepe e marina la carne, anche tutta la notte. / [F210] / Cuoci il filetto su una griglia con un dito d'acqua nella teglia per 25 minuti, spennellandolo due volte. / [noodles] / Affetta e servi con noodles e cavolo cinese saltati nell'olio di sesamo.
+
+Pancia di maiale in umido rosso|cn|C|80||ka|w1619
+pancetta 40, spezzatino_maiale 130, zucchero_canna 7, soia 14, vino_bianco 25, zenzero 5, cannella 0.3, semi_finocchio 0.3, cipollotti 20, dado 1, basmati 70, cavolo_cinese 100
+Sciogli lo zucchero con due cucchiai d'acqua finché è ambrato, poi unisci carne e pancetta a cubi e rosola. / Aggiungi zenzero, spezie, soia, vino e brodo a coprire. / Copri e cuoci 60 minuti a fuoco dolce, poi scopri e fai ridurre. / [basmati] / Servi con cavolo cinese scottato e cipollotto.
+
+Riso saltato allo stile di Yangzhou|cn|PC|25||c|w3854
+basmati 80, gamberi 70, bacon 20, uova 1, piselli 50, cipollotti 20, aglio 0.4, soia 5, olio_semi 9, pepe 0.2, s1
+Cuoci il riso e raffreddalo bene. / Strapazza le uova in metà olio e toglile. / Rosola aglio, bacon e gamberi 3 minuti, poi unisci i piselli. / Aggiungi riso, uova, soia, sale e pepe, salta 3 minuti a fuoco vivo e finisci con il cipollotto.
+
+Riso saltato al pollo piccante|sg|PC|25|||w666
+basmati 80, macinato_pollo 110, carote 60, cipollotti 20, aglio 0.6, peperoncino_fresco 4, salsa_ostriche 10, worcester 5, burro 9, uova 1, cetrioli 70
+Cuoci il riso e raffreddalo. / Rosola aglio, peperoncino, cipollotto e carote a dadini nel burro. / Aggiungi il pollo e cuocilo 5 minuti, poi riso, salsa di ostriche e Worcester e salta 3 minuti. / Servi con uovo al tegamino e cetrioli.
+
+Riso all'uovo speziato|lk|PC|25||k|w1123
+basmati 80, uova 2, cipolle 70, peperoncino_fresco 4, zenzero 4, aglio 0.5, garam_masala 1, piselli 60, coriandolo 4, o10, s2
+Cuoci il riso e raffreddalo. / Rosola cipolla e peperoncino nell'olio per 6 minuti, poi zenzero, aglio e garam masala. / Unisci i piselli, sposta tutto di lato e strapazza le uova. / Aggiungi il riso, sala, salta 3 minuti e completa con coriandolo.
+
+Pollo del generale Tso|cn|C|35||x|w1378
+cosce_pollo 150, maizena 16, uova 0.3, soia 13, aceto_riso 6, vino_bianco 8, zucchero 7, zenzero 4, aglio 0.6, peperoncino 0.4, broccoli 120, basmati 55, olio_semi 10
+[basmati] / Mescola il pollo a bocconi con uovo e maizena e rosolalo nell'olio 9 minuti, finché è croccante. / Scalda zenzero, aglio e peperoncino, unisci soia, aceto, vino, zucchero e due cucchiai d'acqua e fai addensare. / Rimetti il pollo e mescola. / Servi con riso e broccoli al vapore.
+
+Zuppa piccante e agra|cn|PC|25||c|w1623
+petto_pollo 90, tofu 90, funghi 80, carote 40, uova 1, aceto_riso 14, soia 12, maizena 8, salsa_piccante 3, dado 4, cipollotti 12, noodles 40, pepe 0.4, olio_sesamo 4
+Porta a bollore 550 ml di brodo e cuoci pollo a striscioline, funghi e carote per 7 minuti. / Aggiungi tofu a bastoncini, soia, noodles e salsa piccante. / Lega con la maizena sciolta e versa l'uovo sbattuto a filo, mescolando piano. / Spegni, unisci aceto, pepe e olio di sesamo e completa con cipollotto.
+
+Zuppa di ravioli cinesi e verdure|cn|PC|20||k|w3826
+gyoza 160, cavolo_cinese 100, broccoli 60, carote 40, zenzero 4, soia 8, dado 4, cipollotti 12, olio_sesamo 5, uova 1
+Scalda 600 ml di brodo con zenzero e soia. / Cuoci carote e broccoli 4 minuti, poi aggiungi i ravioli ancora surgelati e cuoci altri 5 minuti. / Unisci il cavolo cinese per l'ultimo minuto. / Servi con uovo cotto 7 minuti, cipollotto e olio di sesamo.
+
+Ravioli alla piastra con salsa di zenzero|cn|PC|20||c|w2789
+gyoza 200, cavolo_cappuccio 100, carote 50, soia 10, aceto_riso 8, zenzero 4, olio_sesamo 4, sesamo 3, o6, zucchero 1
+Rosola i ravioli surgelati nell'olio su un solo lato per 3 minuti. / Versa mezzo bicchiere d'acqua, copri e cuoci 5 minuti, poi scopri e fai asciugare finché il fondo è croccante. / Mescola soia, aceto, zucchero e zenzero. / Condisci cavolo e carote a julienne con olio di sesamo e semi e servi con la salsa.
+
+Crema di mais e pollo alla cinese|cn|PC|20||bk|w3464
+mais 140, petto_pollo 100, uova 1, maizena 6, dado 4, panna 20, cipollotti 12, pane 50, pepe 0.2, soia 3
+Porta a bollore 450 ml di brodo con il mais, frullandone o schiacciandone metà. / Aggiungi il pollo a pezzettini e cuoci 7 minuti. / Lega con la maizena sciolta in acqua e versa l'uovo sbattuto a filo. / Unisci panna, soia e pepe e servi con cipollotto e pane tostato.
+
+Pollo agli anacardi|cn|PC|25||c|w572
+petto_pollo 140, anacardi 22, broccoli 90, carote 50, cipollotti 15, soia 12, zenzero_polv 0.5, maizena 5, dado 1, basmati 60, o7
+[basmati] / Mescola il pollo a cubetti con metà soia, zenzero e metà maizena e rosolalo nell'olio 6 minuti. / Aggiungi carote e broccoli a cimette e salta 5 minuti con un goccio d'acqua. / Versa 80 ml di brodo con soia e maizena rimaste e fai addensare. / Unisci anacardi e cipollotto e servi.
+
+Manzo in padella al miele e zenzero|cn|PC|20|||w319
+bistecca 130, cipolle 60, carote 60, cipollotti 15, soia 12, miele 9, aceto_riso 6, aglio 0.6, zenzero 5, peperoncino 0.2, noodles 65, olio_semi 6
+[noodles] / Taglia la carne a strisce sottili contro la fibra, condiscila con metà soia e scottala un minuto nell'olio rovente, poi toglila. / Salta cipolla, carote, aglio e zenzero 4 minuti. / Unisci soia, miele, aceto e peperoncino, fai lucidare, rimetti la carne e servi sui noodles con cipollotto.
+
+Polpette Hakka glassate|cn|C|30|f||p95
+macinato_manzo 125, panko 12, soia 12, zenzero 5, peperoni 90, cipolle 40, piselli 40, agrodolce 25, salsa_piccante 4, basmati 60, coriandolo 4, o4
+[F220] / Impasta carne, panko, metà soia e zenzero e forma polpettine. / Cuocile in teglia unta con peperoni e cipolla a pezzi per 16 minuti. / Cuoci il riso aggiungendo i piselli negli ultimi 3 minuti. / Scalda agrodolce, soia e salsa piccante, glassa polpette e verdure e completa con coriandolo.
+
+Involtino primavera scomposto|cn|PC|20||x|p252
+fesa_tacchino 140, cavolo_cappuccio 160, carote 60, cipolle 40, aglio 0.5, zenzero 5, hoisin 16, soia 8, olio_sesamo 6, basmati 60, sesamo 3
+[basmati] / Taglia il tacchino a pezzettini e rosolalo nell'olio di sesamo con cipolla, aglio e zenzero per 6 minuti. / Aggiungi cavolo e carote a striscioline e salta 5 minuti: devono restare croccanti. / Condisci con hoisin e soia e servi con riso e sesamo.
+
+Tofu e broccoli in salsa hoisin|cn|PC|25|||p68
+tofu 180, broccoli 160, aglio 0.7, zenzero 6, soia 10, hoisin 12, aceto_riso 5, zucchero 2, maizena 4, dado 1, basmati 60, olio_semi 9
+[basmati] / [tofu] / Rosola il tofu nell'olio per 8 minuti e toglilo; cuoci i broccoli 4 minuti con un goccio d'acqua. / Unisci aglio e zenzero, poi soia, hoisin, aceto, zucchero e maizena sciolti in 80 ml di brodo. / Rimetti il tofu, fai addensare e servi.
+
+Pollo croccante al sesamo e miele|cn|C|30||b|p258
+petto_pollo 140, uova 0.4, maizena 8, farina 15, paprika 1, miele 10, ketchup 8, soia 10, aceto_riso 5, aglio 0.4, sesamo 5, basmati 55, olio_semi 10
+[basmati] / Passa il pollo a bocconi nell'uovo e poi in farina, maizena e paprika mescolate. / Rosolalo nell'olio caldo 8 minuti, girandolo, finché è croccante. / Scalda miele, ketchup, soia, aceto e aglio per 2 minuti, unisci il pollo e servi con riso e sesamo.
+
+Toast di gamberi al sesamo|hk|P|25||x|w3130
+pancarre 65, gamberi 130, uova 0.5, maizena 4, cipollotti 12, sesamo 10, olio_semi 10, insalata 50, agrodolce 15, pepe 0.2
+Trita i gamberi asciutti fino a una pasta e mescolali con uovo, maizena, cipollotto e pepe. / Spalma sul pane, taglia a triangoli e premi il lato farcito nel sesamo. / Cuoci in padella con l'olio, prima dal lato dei gamberi, 3 minuti per parte. / Servi con insalata e salsa agrodolce.
+
+Dan dan noodles|cn|PC|25||x
+noodles 80, macinato_misto 80, tahina 12, burro_arachidi 6, soia 12, aceto_riso 5, salsa_piccante 5, aglio 0.6, cavolo_cinese 80, arachidi 8, cipollotti 12, olio_semi 3
+[noodles] / Rosola la carne nell'olio finché è croccante e condiscila con metà soia. / Mescola tahina, burro d'arachidi, resto della soia, aceto, salsa piccante, aglio e tre cucchiai d'acqua dei noodles. / Scotta il cavolo cinese e componi la ciotola con salsa, noodles, carne, arachidi e cipollotto.
+
+Uova al pomodoro alla cinese|cn|PC|15||c
+uova 2.5, pomodori 220, cipollotti 20, zucchero 4, ketchup 6, basmati 75, o11, s2
+[basmati] / Strapazza le uova salate in metà olio lasciandole morbide e toglile. / Cuoci i pomodori a spicchi nell'olio rimasto con zucchero e ketchup per 5 minuti. / Rimetti le uova, mescola appena e servi con riso e cipollotto.
+
+Melanzane al miele e soia|cn|PC|25||
+melanzane 250, macinato_misto 60, aglio 0.7, zenzero 5, soia 13, miele 6, aceto_riso 6, maizena 5, cipollotti 15, basmati 65, olio_semi 13
+[basmati] / Taglia le melanzane a bastoncini, passale nella maizena e rosolale nell'olio 9 minuti. / Toglile e rosola la carne con aglio e zenzero. / Unisci soia, miele, aceto e due cucchiai d'acqua, rimetti le melanzane e lucida 2 minuti. Completa con cipollotto.
+
+Pollo Hainanese con riso allo zenzero|sg|C|45||c
+petto_pollo 150, basmati 75, zenzero 10, aglio 0.8, cetrioli 100, soia 8, lime 0.4, salsa_piccante 4, dado 4, cipollotti 12, olio_sesamo 7
+Cuoci il pollo in 700 ml di brodo fremente con metà zenzero per 14 minuti; spegni e lascialo nel brodo. / Rosola aglio e zenzero tritati nell'olio, unisci il riso e cuocilo coperto con una volta e mezza il volume di brodo. / Affetta il pollo e servilo con riso, cetrioli e una tazzina di brodo. / Mescola soia, lime e salsa piccante per intingere.
+
+Laksa di gamberi|my|PC|30||c
+spaghetti_riso 65, gamberi 130, latte_cocco 130, curry_rosso 14, curcuma 0.5, germogli_soia 60, uova 1, dado 3, salsa_pesce 4, lime 0.4, coriandolo 4, tofu 40
+Rosola curry e curcuma con due cucchiai di latte di cocco per 2 minuti. / Versa il resto del cocco e 350 ml di brodo e fai sobbollire 8 minuti. / Aggiungi tofu e gamberi e cuoci 3 minuti. / Versa su spaghetti di riso ammollati e completa con germogli, uovo sodo, salsa di pesce, lime e coriandolo.
+
+Rendang di manzo semplificato|id|C|150||ca|w2903
+spezzatino_manzo 170, latte_cocco 150, scalogno 35, aglio 0.7, zenzero 6, curcuma 1, peperoncino 0.4, zucchero_canna 3, lime 0.3, cocco_rape 8, basmati 60, s2, cannella 0.2
+Frulla o trita scalogno, aglio, zenzero, curcuma e peperoncino. / Scalda la pasta in pentola con due cucchiai di latte di cocco, unisci la carne e mescola bene. / Versa il resto del cocco, un bicchiere d'acqua, cannella, scorza di lime e zucchero e cuoci scoperto a fuoco dolcissimo per circa 2 ore, mescolando ogni tanto. / Aggiungi il cocco tostato quando la salsa è asciutta e scura. / [basmati] / Servi insieme.
+
+Nasi goreng|id|PC|25||c|w2247
+basmati 80, petto_pollo 70, gamberi 60, uova 1, scalogno 25, aglio 0.4, peperoncino_fresco 4, fagiolini 50, soia 12, zucchero_canna 4, salsa_pesce 3, cetrioli 60, o11
+Cuoci il riso e raffreddalo. / Rosola scalogno, aglio e peperoncino nell'olio, poi pollo a listarelle e fagiolini a pezzetti per 5 minuti. / Aggiungi i gamberi, poi riso, soia, zucchero e salsa di pesce e salta 4 minuti. / Servi con uovo al tegamino e cetriolo.
+
+Gado gado|id|PC|35||c|w1336
+patate 140, fagiolini 80, germogli_soia 60, cavolo_cappuccio 60, uova 1, tofu 90, burro_arachidi 22, latte_cocco 40, lime 0.4, soia 8, zucchero_canna 3, peperoncino 0.2, cetrioli 50, o4
+Lessa patate a cubetti per 12 minuti, aggiungendo i fagiolini a metà cottura; scotta cavolo e germogli un minuto. / Rosola il tofu a cubetti nell'olio e rassoda l'uovo. / Scalda burro d'arachidi, latte di cocco, soia, zucchero, lime, peperoncino e acqua quanto basta per una salsa fluida. / Disponi tutto nel piatto e copri con la salsa.
+
+Pollo giallo al cocco|id|C|40||x|w1693
+fusi_pollo 220, curcuma 1.5, zenzero 5, aglio 0.8, cocco_rape 12, scalogno 25, latte_cocco 60, basmati 65, cetrioli 80, o6, s2, lime 0.3
+Trita aglio, zenzero e scalogno con curcuma e sale e massaggia il pollo. / Mettilo in padella con latte di cocco e mezzo bicchiere d'acqua, copri e cuoci 22 minuti. / Fai evaporare, unisci olio e cocco e rosola 8 minuti, finché tutto è dorato. / [basmati] / Servi con cetrioli e lime.
+
+Soto ayam|id|PC|40||k|w3242
+petto_pollo 120, spaghetti_riso 45, patate 100, cavolo_cappuccio 50, germogli_soia 40, uova 1, pomodori 50, curcuma 1, zenzero 5, scalogno 25, aglio 0.4, dado 4, lime 0.4, o7
+Trita scalogno, aglio, zenzero e curcuma e rosolali nell'olio per 4 minuti. / Versa 600 ml di brodo, aggiungi pollo e patate a cubetti e cuoci 16 minuti. / Sfilaccia il pollo e scotta cavolo e germogli. / Dividi spaghetti di riso ammollati, verdure, pollo e uovo sodo nelle ciotole e copri con il brodo. Finisci con pomodoro e lime.
+
+Curry indonesiano di pollo|id|PC|40|||w1789
+petto_pollo 140, latte_cocco 120, scalogno 30, aglio 0.5, zenzero 4, curcuma 1, coriandolo_semi 1, cumino 0.5, lime 0.4, anacardi 10, basmati 65, fagiolini 70, s2, o3
+Frulla o trita scalogno, aglio, zenzero, anacardi e spezie. / Rosola la pasta nell'olio 3 minuti, unisci il pollo a pezzi e mescola. / Versa latte di cocco e mezzo bicchiere d'acqua, aggiungi i fagiolini e cuoci 18 minuti. / [basmati] / Completa con scorza e succo di lime.
+
+Babi kecap, maiale alla soia|id|C|55||a|w2730
+spezzatino_maiale 155, cipolle 140, aglio 0.8, zenzero 6, soia 14, zucchero_canna 7, peperoncino 0.2, basmati 70, cavolo_cinese 100, o6, pepe 0.2
+Rosola la carne nell'olio, poi unisci cipolle, aglio e zenzero e cuoci 8 minuti. / Aggiungi soia, zucchero, peperoncino e un bicchiere d'acqua. / Copri e cuoci 35 minuti, finché la carne è tenera e la salsa scura. / [basmati] / Servi con il cavolo cinese scottato.
+
+Adobo di pollo filippino|ph|C|45||c|w20
+cosce_pollo 170, aceto_mele 25, soia 16, aglio 1.2, alloro 0.3, pepe 0.4, zucchero_canna 3, basmati 75, cavolo_cinese 100, o4
+Metti in pentola pollo, aceto, soia, aglio, alloro, pepe e mezzo bicchiere d'acqua. / Copri e cuoci 25 minuti a fuoco dolce. / Togli il pollo e rosolalo nell'olio; intanto fai ridurre la salsa con lo zucchero. / [basmati] / Servi con cavolo cinese e tanta salsa.
+
+Kare-kare di manzo e melanzane|ph|C|90||x|w1786
+spezzatino_manzo 140, burro_arachidi 20, melanzane 100, fagiolini 70, cavolo_cinese 60, cipolle 50, aglio 0.6, dado 3, paprika 1, basmati 50, o6, salsa_pesce 3
+Rosola carne, cipolla e aglio nell'olio, copri con 500 ml di brodo e cuoci 60 minuti. / Aggiungi melanzane e fagiolini e cuoci 12 minuti. / Sciogli burro d'arachidi e paprika in poco brodo, unisci al resto con il cavolo e addensa 5 minuti. / [basmati] / Finisci con la salsa di pesce.
+
+Sisig di maiale al lime|ph|PC|30||x|w3195
+spezzatino_maiale 130, bacon 20, cipolla_rossa 60, aglio 0.6, peperoncino_fresco 5, lime 0.7, soia 8, aceto 5, maionese 6, uova 1, basmati 65, o3
+Taglia la carne a pezzettini e rosolala a fuoco vivo con bacon e olio per 12 minuti, finché è croccante. / Unisci aglio, peperoncino e metà cipolla e cuoci 3 minuti. / Condisci con soia, aceto, lime e maionese. / [basmati] / Servi con l'uovo al tegamino e la cipolla rimasta.
+
+Lumpia croccanti al forno|ph|PC|40|f|b|w1980
+fillo 55, macinato_pollo 130, carote 50, cipolle 40, uova 0.4, soia 8, agrodolce 25, cavolo_cappuccio 60, o9, pepe 0.2
+[F200] / Mescola pollo, carote e cipolla tritate, uovo, soia e pepe. / Taglia la fillo a strisce unte d'olio, metti il ripieno su un lato e arrotola sigari sottili. / Cuoci 20 minuti, finché sono dorati. / Servi con salsa agrodolce e cavolo a julienne.
+
+Pollo all'ananas filippino|ph|PC|40|||p13
+cosce_pollo 150, ananas 120, carote 60, peperoni 60, cipolle 40, aglio 0.5, latte_cocco 60, salsa_pesce 7, basmati 65, o6
+Rosola cipolla e aglio nell'olio, poi dora il pollo a pezzi. / Unisci salsa di pesce, ananas con un po' del suo succo e mezzo bicchiere d'acqua e cuoci 15 minuti. / Aggiungi carote, peperone e latte di cocco e cuoci altri 12 minuti. / [basmati] / Servi insieme.
+
+Sinigang di maiale al limone|ph|C|70||k|w3191
+spezzatino_maiale 140, pomodori 100, cipolle 50, fagiolini 70, ravanelli 40, spinaci 60, limoni 1, salsa_pesce 9, patate 100, basmati 50, dado 2, pepe 0.2
+Copri carne, cipolla e pomodori con 700 ml di brodo e cuoci 45 minuti. / Aggiungi patate, fagiolini e ravanelli e cuoci 15 minuti. / Unisci gli spinaci, spegni e condisci con salsa di pesce e abbondante succo di limone. / [basmati] / Servi a parte.
+
+Sopas, zuppa cremosa di pasta e pollo|ph|PC|30||bk|w684
+pastina 60, petto_pollo 100, carote 50, cavolo_cappuccio 50, cipolle 40, aglio 0.5, latte 160, burro 8, dado 4, uova 0.5, pepe 0.2
+Rosola cipolla e aglio nel burro, poi il pollo a dadini. / Versa 400 ml di brodo, unisci le carote e cuoci 5 minuti. / Aggiungi pastina e cavolo e cuoci fino a che la pasta è tenera. / Versa il latte, scalda senza far bollire e servi con uovo sodo.
+
+Spaghetti dolci alla filippina|ph|PC|30||b|w1212
+spaghetti 80, macinato_misto 60, wurstel 40, cipolle 40, aglio 0.4, passata 130, ketchup 20, zucchero 3, soia 5, cheddar 15, o5
+Rosola cipolla e aglio nell'olio, poi la carne e i würstel a rondelle. / Unisci passata, ketchup, zucchero e soia e cuoci 15 minuti. / [pasta] / Condisci e completa con il formaggio grattugiato.
+
+Kaldereta di pollo|ph|C|45||k|p288
+cosce_pollo 150, patate 150, carote 60, peperoni 60, passata 100, piselli 30, cipolle 40, aglio 0.5, cheddar 12, basmati 40, salsa_pesce 5, olive_verdi 10, o6
+Rosola cipolla e aglio nell'olio e dora il pollo. / Aggiungi salsa di pesce, passata, patate, carote e un bicchiere d'acqua e cuoci 25 minuti. / Unisci peperone, piselli e olive e cuoci 8 minuti. / [basmati] / Fuori dal fuoco aggiungi il formaggio e servi.
+
+Zucca al cocco con gamberi|ph|PC|30|||p355
+zucca 220, latte_cocco 130, gamberi 120, fagiolini 60, cipolle 40, aglio 0.5, zenzero 4, salsa_pesce 6, basmati 60, o5
+Rosola cipolla, aglio e zenzero nell'olio. / Unisci zucca a cubi e latte di cocco e cuoci coperto 12 minuti. / Aggiungi i fagiolini e cuoci altri 6 minuti, poi i gamberi per 3. / [basmati] / Condisci con salsa di pesce e servi.
+
+Curry birmano di maiale|mm|C|75||a|w481
+spezzatino_maiale 150, cipolle 90, aglio 0.8, zenzero 8, curcuma 1, peperoncino 0.4, soia 7, zucchero_canna 4, lime 0.4, salsa_pesce 3, basmati 65, coriandolo 3, o7
+Frulla o trita finissimi cipolla, aglio e zenzero. / Rosola la pasta nell'olio con curcuma e peperoncino per 6 minuti. / Unisci carne, soia, zucchero e un bicchiere e mezzo d'acqua e cuoci coperto 50 minuti. / [basmati] / Finisci con lime e salsa di pesce e completa con coriandolo.
+
+Momo tibetani|np|PC|60||x|w3591
+farina 70, macinato_pollo 120, cipolle 40, coriandolo 5, aglio 0.4, zenzero 4, cumino 0.5, pomodori 150, peperoncino 0.2, sesamo 5, o7, s2
+Impasta farina, un pizzico di sale e acqua tiepida e fai riposare 20 minuti. / Mescola pollo, cipolla, coriandolo, aglio, zenzero, cumino e sale. / Stendi dischetti, farciscili, chiudili a fagottino e cuocili al vapore 13 minuti. / Cuoci pomodori, peperoncino e sesamo nell'olio per 10 minuti, frulla e servi come salsa.
+
+Qabuli, pilaf con ceci e uvetta|uz|PC|45|||w2842
+basmati 75, ceci 130, cipolle 80, carote 70, uvetta 15, concentrato 6, curcuma 0.5, cumino 1, zenzero 3, aglio 0.4, yogurt_greco 80, coriandolo 3, mandorle 8, o10, s2
+Rosola bene le cipolle nell'olio finché sono scure. / Unisci zenzero, aglio, spezie, concentrato, carote a bastoncini e ceci e cuoci 5 minuti. / Aggiungi il riso sciacquato, l'uvetta e una volta e mezza il volume d'acqua, copri e cuoci 13 minuti. / Fai riposare e servi con yogurt, mandorle e coriandolo.
+
+Lagman con manzo e verdure|uz|C|45||k
+tagliatelle 70, fettine_manzo 110, peperoni 70, carote 50, patate 70, pomodori 90, cipolle 50, aglio 0.6, cumino 1, paprika 1, aceto 4, dado 3, coriandolo 3, o8
+Rosola la carne a listarelle nell'olio, poi cipolla, carote e peperoni. / Unisci pomodori, aglio e spezie e cuoci 5 minuti. / Versa 400 ml di brodo con le patate a cubetti e cuoci 15 minuti. / Cuoci le tagliatelle a parte e copri con il sugo brodoso, aceto e coriandolo.
+
+Amok di pesce al cocco|kh|C|35||x
+merluzzo 170, latte_cocco 120, curry_rosso 12, uova 0.5, spinaci 70, salsa_pesce 5, lime 0.3, zucchero_canna 3, basmati 70, peperoncino_fresco 3
+[basmati] / Mescola latte di cocco, curry, uovo, salsa di pesce e zucchero. / Disponi gli spinaci in un tegamino, aggiungi il pesce a cubi e versa la crema. / Copri e cuoci a fuoco dolcissimo 14 minuti, finché è appena rappreso. / Servi con lime e peperoncino.
+
+Insalata di pollo al sesamo|cn|P|25|||w3126
+petto_pollo 140, cavolo_cappuccio 100, carote 60, soia 9, zenzero 4, aglio 0.3, maionese 10, olio_sesamo 5, zucchero 2, sesamo 5, noodles 50, aceto_riso 5
+[noodles] / Marina il pollo a fette con metà soia, aglio e metà zenzero e cuocilo in padella 7 minuti. / Mescola maionese, olio di sesamo, zucchero, aceto, zenzero e soia. / Condisci cavolo, carote e noodles freddi con la salsa e completa con pollo e sesamo.
+
+Congee di riso con pollo e zenzero|cn|PC|50||k
+riso 65, petto_pollo 120, zenzero 8, dado 4, cipollotti 15, soia 6, uova 1, arachidi 10, olio_sesamo 6
+Metti riso, zenzero a fettine e un litro scarso di brodo per porzione in pentola e porta a bollore. / Abbassa la fiamma e cuoci 40 minuti, mescolando spesso, finché diventa una crema. / Aggiungi il pollo a striscioline negli ultimi 8 minuti. / Servi con uovo cotto 7 minuti, soia, cipollotto, arachidi e olio di sesamo.
+
+Tofu mapo di melanzane|cn|PC|30||x
+melanzane 180, tofu 140, gochujang 13, soia 8, aglio 0.7, zenzero 5, maizena 4, cipollotti 15, basmati 65, dado 1, o12
+[basmati] / Rosola le melanzane a cubetti nell'olio per 9 minuti. / Unisci aglio, zenzero e gochujang e cuoci un minuto. / Aggiungi tofu a cubetti, soia e 150 ml di brodo e cuoci 6 minuti. / Lega con la maizena sciolta e servi con cipollotto e riso.
+
+Tempeh glassato con verdure e riso|id|PC|25||
+tempeh 110, broccoli 100, carote 50, soia 12, miele 7, aglio 0.5, zenzero 4, lime 0.3, basmati 60, arachidi 8, o9
+[basmati] / Rosola il tempeh a fettine nell'olio 4 minuti per lato, finché è croccante. / Unisci aglio, zenzero, soia, miele e due cucchiai d'acqua e lucida 2 minuti. / Salta broccoli e carote a parte con un goccio d'acqua. / Servi con riso, arachidi e lime.

@@ -1,0 +1,531 @@
+Porridge mela e uvetta|gb|B|12||
+avena 50, latte 220, mele 100, uvetta 15, cannella 1, miele 8
+Taglia la mela a cubetti e mettila in un pentolino con avena, latte e uvetta. / Porta a bollore e cuoci 6 minuti mescolando, finché è cremoso. / Completa con cannella e miele.
+
+Porridge al cacao e pera|gb|B|12||b
+avena 50, latte 220, cacao 6, pere 120, nocciole 12, miele 10
+Mescola avena, cacao e latte in un pentolino e cuoci 6 minuti a fuoco dolce. / Taglia la pera a fettine. / Versa il porridge nella ciotola e copri con pera, nocciole tritate e miele.
+
+Porridge proteico alla vaniglia|gb|B|10||
+avena 50, latte 200, proteine 20, frutti_bosco 80, vaniglia 1
+Cuoci l'avena nel latte per 5 minuti, mescolando. / Togli dal fuoco, aspetta un minuto e unisci le proteine e la vaniglia con una frusta. / Copri con i frutti di bosco scongelati.
+
+Porridge tropicale cocco e mango|mo|B|12||x
+avena 50, bevanda_avena 200, latte_cocco 40, mango 120, cocco_rape 6, lime 0.25
+Cuoci l'avena con bevanda e latte di cocco per 6 minuti. / Taglia il mango a cubetti e condiscilo con il lime. / Servi il porridge con mango e cocco rapé.
+
+Porridge carrot cake|us|B|15||x
+avena 50, latte 220, carote 50, noci 12, uvetta 12, cannella 1, miele 8
+Grattugia finemente la carota. / Cuoci avena, latte, carota, uvetta e cannella per 8 minuti a fuoco dolce. / Servi con le noci spezzettate e il miele.
+
+Porridge salato uovo e spinaci|mo|B|15||x
+avena 50, dado 3, spinaci 60, uova 1, parmigiano 10, o5, sp
+Sciogli il dado in 250 ml di acqua calda, aggiungi l'avena e cuoci 6 minuti. / Unisci gli spinaci e lasciali appassire. / Cuoci l'uovo in padella con l'olio per 3 minuti. / Servi il porridge con uovo, parmigiano e pepe.
+
+Porridge fichi e noci|it|B|12||
+avena 50, latte 220, fichi 90, noci 12, miele 8
+Cuoci l'avena nel latte per 6 minuti, mescolando spesso. / Taglia i fichi a spicchi. / Servi con fichi, noci e miele.
+
+Porridge prugne e cardamomo|se|B|15||x
+avena 50, latte 220, prugne 120, cardamomo 0.5, miele 10, mandorle 10
+Taglia le prugne a spicchi e scaldale in padella con metà miele per 5 minuti. / Cuoci avena, latte e cardamomo per 6 minuti. / Servi con le prugne, il loro sugo e le mandorle tritate.
+
+Porridge al forno con frutti di bosco|us|B|40|f|a
+avena 55, uova 0.5, latte 130, frutti_bosco 70, miele 12, lievito 2, mandorle 10
+[F180] / Mescola avena, lievito, uovo sbattuto, latte e miele. / Versa in una pirofila piccola con i frutti di bosco e le mandorle. / Cuoci 30 minuti, finché è compatto e dorato. Si conserva in frigo 3 giorni.
+
+Porridge al forno banana e cioccolato|us|B|40|f|ab
+avena 55, uova 0.5, latte 130, banane 90, cioccolato 12, lievito 2, cannella 1
+[F180] / Schiaccia la banana e mescolala con uovo, latte, avena, lievito e cannella. / Aggiungi il cioccolato a pezzetti e versa in una pirofila. / Cuoci 30 minuti e lascia intiepidire.
+
+Overnight oats mela e cannella|ch|B|5||a
+avena 50, yogurt 125, latte 90, mele 90, cannella 1, miele 8, nocciole 10
+La sera prima grattugia la mela e mescolala con avena, yogurt, latte e cannella. / Chiudi in un barattolo e lascia in frigo tutta la notte. / Al mattino aggiungi nocciole e miele.
+
+Overnight oats al cioccolato e banana|us|B|5||ab
+avena 50, yogurt_greco 100, latte 110, cacao 6, banane 100, miele 8
+Mescola in un barattolo avena, cacao, yogurt, latte e miele. / Lascia riposare in frigo tutta la notte. / Al mattino copri con la banana a rondelle.
+
+Overnight oats burro d'arachidi e lamponi|us|B|5||ax
+avena 50, latte 130, yogurt_greco 80, burro_arachidi 18, frutti_bosco 70, semi_chia 5
+Mescola avena, latte, yogurt e semi di chia. / Aggiungi il burro d'arachidi e i frutti di bosco senza amalgamare del tutto. / Lascia in frigo tutta la notte e mescola prima di mangiare.
+
+Overnight oats pesca e mandorla|mo|B|5||a
+avena 50, bevanda_mandorla 150, yogurt 80, pesche 120, mandorle 12, miele 6
+Mescola avena, bevanda di mandorla, yogurt e miele in un barattolo. / Lascia in frigo tutta la notte. / Al mattino aggiungi la pesca a cubetti e le mandorle tritate.
+
+Overnight oats al caffè|mo|B|5||ax
+avena 50, latte 120, yogurt_greco 80, caffe 6, cacao 3, miele 10, nocciole 10
+Prepara un caffè e lascialo intiepidire. / Mescola avena, latte, yogurt, caffè e miele e lascia in frigo tutta la notte. / Al mattino spolvera con il cacao e aggiungi le nocciole.
+
+Overnight oats al matcha e kiwi|mo|B|5||ax
+avena 50, bevanda_avena 160, semi_chia 6, matcha 1.5, kiwi 90, miele 10
+Sciogli il matcha in un dito di acqua calda con una frusta. / Mescolalo con avena, bevanda, semi di chia e miele. / Lascia in frigo tutta la notte e servi con il kiwi a fettine.
+
+Bircher muesli|ch|B|10||ca
+avena 45, yogurt 125, latte 70, mele 110, limoni 0.15, nocciole 12, uvetta 10, miele 6
+Metti l'avena a bagno nel latte per tutta la notte, in frigo. / Al mattino grattugia la mela con la buccia e bagnala con il limone. / Mescola avena, mela, yogurt e uvetta. / Completa con nocciole e miele.
+
+Yogurt greco con miele e noci|gr|B|3||c
+yogurt_greco 200, miele 18, noci 22, pane 30
+Versa lo yogurt in una ciotola. / Copri con le noci spezzettate e il miele. / Accompagna con una fetta di pane tostato.
+
+Yogurt greco, kiwi e semi di zucca|gr|B|5||
+yogurt_greco 180, kiwi 90, muesli 35, semi_zucca 10, miele 8
+Sbuccia il kiwi e taglialo a pezzetti. / Versa lo yogurt in una ciotola e aggiungi kiwi, granola e semi. / Completa con il miele.
+
+Yogurt, pesche e amaretto croccante|it|B|8||x
+yogurt 170, pesche 150, mandorle 18, zucchero_canna 6, cacao 2, fette_biscottate 18
+Taglia le pesche a spicchi e scaldale in padella con lo zucchero per 4 minuti. / Sbriciola le fette biscottate con mandorle tritate e cacao. / Alterna yogurt, pesche e briciole nella ciotola.
+
+Yogurt con uva, noci e miele|gr|B|5||
+yogurt_greco 180, uva 100, noci 15, miele 10, avena 20
+Tosta l'avena in padella per 3 minuti. / Taglia gli acini a metà. / Mescola tutto allo yogurt e completa con il miele.
+
+Yogurt con prugne al forno e granola|mo|B|25|f|
+yogurt_greco 170, prugne 150, muesli 35, miele 10, cannella 1
+[F200] / Dividi le prugne a metà, condiscile con miele e cannella e cuocile 18 minuti. / Servile tiepide sullo yogurt con la granola.
+
+Yogurt di soia con frutta e avena croccante|mo|B|8||
+yogurt_soia 180, avena 30, banane 80, semi_girasole 8, sciroppo_acero 8
+Tosta avena e semi in padella per 4 minuti con lo sciroppo, mescolando. / Taglia la banana a rondelle. / Versa lo yogurt in una ciotola e copri con frutta e avena croccante.
+
+Skyr bowl mirtilli e limone|mo|B|5||
+yogurt_greco 200, mirtilli 80, muesli 35, limoni 0.2, miele 8
+Mescola lo yogurt con la scorza grattugiata del limone e il miele. / Copri con mirtilli e granola.
+
+Parfait ai cachi e zenzero|mo|B|8||x
+yogurt_greco 170, pere 130, muesli 35, zenzero 3, miele 8
+Frulla o schiaccia la pera matura con lo zenzero grattugiato. / Alterna in un bicchiere yogurt, crema di pera e granola. / Finisci con il miele.
+
+Kefir con cereali e fragole|mo|B|5||
+kefir 220, cornflakes 40, fragole 120, mandorle 10
+Taglia le fragole a pezzetti. / Versa il kefir nella ciotola. / Aggiungi cereali, fragole e mandorle poco prima di mangiare.
+
+Latte, cereali e banana|us|B|3||cb
+latte 250, cornflakes 45, banane 100
+Versa il latte in una ciotola, freddo o tiepido. / Aggiungi i cereali e la banana a rondelle.
+
+Smoothie bowl ai frutti di bosco|us|B|8|r|
+banane 100, frutti_bosco 120, yogurt_greco 120, muesli 35, semi_chia 5
+Frulla banana, frutti di bosco ancora surgelati e yogurt fino a una crema densa. / Versa in una ciotola. / Decora con granola e semi di chia.
+
+Smoothie bowl verde|us|B|8|r|x
+banane 120, spinaci 40, yogurt_greco 120, kiwi 80, muesli 35, bevanda_avena 40
+Frulla banana, spinaci, yogurt e bevanda fino a una crema liscia. / Taglia il kiwi a fettine. / Versa nella ciotola e copri con kiwi e granola.
+
+Smoothie bowl mango e cocco|th|B|8|r|x
+mango_surg 130, banane 80, latte_cocco 50, yogurt_greco 80, cocco_rape 6, muesli 30
+Frulla il mango surgelato con banana, latte di cocco e yogurt. / Versa in una ciotola fredda. / Copri con granola e cocco rapé.
+
+Frullato fragole e avena|mo|B|5|r|b
+fragole 150, avena 35, latte 220, miele 8
+Metti tutto nel frullatore. / Frulla un minuto abbondante, finché l'avena è ben sminuzzata. / Bevilo subito.
+
+Frullato verde mela e spinaci|mo|B|5|r|
+mele 130, spinaci 40, banane 90, bevanda_avena 200, semi_lino 8, zenzero 2
+Taglia la frutta a pezzi. / Frulla tutti gli ingredienti fino a ottenere una crema liscia. / Allunga con un po' di acqua se è troppo denso.
+
+Frullato caffè e banana|mo|B|5|r|
+banane 120, latte 200, yogurt_greco 80, caffe 6, avena 25, cacao 3
+Prepara un caffè e lascialo raffreddare. / Frulla banana, latte, yogurt, avena e caffè. / Spolvera con il cacao.
+
+Frullato proteico al cacao|mo|B|5|r|
+latte 250, proteine 25, banane 100, cacao 6, avena 25
+Frulla tutto per un minuto. / Servi freddo, con un paio di cubetti di ghiaccio se ti va.
+
+Lassi al mango e avena|in|B|5|r|x
+mango 150, yogurt 150, latte 80, avena 25, cardamomo 0.3, miele 6
+Taglia il mango a pezzi. / Frulla mango, yogurt, latte, avena, cardamomo e miele. / Servi fresco.
+
+Pancake classici con sciroppo d'acero|us|B|20||cb
+farina 60, latte 90, uova 0.5, lievito 4, zucchero 6, burro 8, sciroppo_acero 18, s0.5
+Mescola farina, lievito, zucchero e sale. / Unisci uovo, latte e metà burro fuso, senza lavorare troppo. / Cuoci piccole porzioni in padella con il burro rimasto: gira quando compaiono le bolle, dopo circa 2 minuti. / Impila e servi con lo sciroppo.
+
+Pancake alla banana senza farina|us|B|12||
+banane 120, uova 2, avena 20, cannella 1, yogurt_greco 60, miele 6
+Schiaccia la banana e mescolala con uova, avena e cannella. / Cuoci piccole porzioni in una padella antiaderente, 2 minuti per lato. / Servi con yogurt e miele.
+
+Pancake di ricotta e limone|us|B|20||
+ricotta 80, uova 1, farina 40, latte 40, limoni 0.25, lievito 3, frutti_bosco 60, miele 8
+Mescola ricotta, uovo, latte e scorza di limone. / Aggiungi farina e lievito. / Cuoci a cucchiaiate in padella antiaderente, 2-3 minuti per lato. / Servi con frutti di bosco e miele.
+
+Pancake integrali mela e cannella|us|B|20||
+farina_int 55, latte 100, uova 0.5, lievito 4, mele 80, cannella 1, sciroppo_acero 12, burro 5
+Grattugia la mela e strizzala leggermente. / Mescola farina, lievito e cannella, poi unisci uovo, latte e mela. / Cuoci in padella con il burro, 2-3 minuti per lato. / Servi con lo sciroppo.
+
+Pancake soffici giapponesi|jp|B|30||x
+uova 1.5, farina 35, latte 25, zucchero 12, lievito 1, burro 5, fragole 80, zucchero_velo 5
+Separa i tuorli e mescolali con latte, farina e lievito. / Monta gli albumi con lo zucchero a neve ferma e incorporali con delicatezza. / Forma dei mucchietti alti in padella appena imburrata, aggiungi un cucchiaio d'acqua, copri e cuoci 5 minuti per lato a fuoco bassissimo. / Servi con fragole e zucchero a velo.
+
+Pancake salati con mais e feta|au|B|20||x
+farina 45, uova 1, latte 60, mais 60, feta 30, lievito 3, cipollotti 10, o5, pepe 0.2
+Mescola farina, lievito, uovo e latte. / Unisci mais scolato, feta sbriciolata e cipollotto a rondelle. / Cuoci a cucchiaiate nell'olio, 3 minuti per lato.
+
+Crêpes con confettura|fr|B|20||cb
+farina 50, latte 110, uova 0.7, burro 6, marmellata 35
+Mescola farina e uovo, poi aggiungi il latte a filo per evitare i grumi. / Lascia riposare 5 minuti. / Cuoci le crêpes sottili in padella appena imburrata, un minuto per lato. / Farciscile con la confettura e arrotolale.
+
+Crêpes nocciole e banana|fr|B|20||b
+farina 45, latte 100, uova 0.6, burro 5, crema_nocciole 22, banane 80
+Prepara la pastella con farina, uovo e latte. / Cuoci le crêpes sottili in padella imburrata, un minuto per lato. / Spalma la crema, aggiungi la banana a rondelle e piega in quattro.
+
+Crespelle di grano saraceno uovo e formaggio|fr|B|20||
+farina_int 45, latte 100, uova 1.5, emmental 25, burro 5, sp
+Prepara una pastella con farina, mezzo uovo e latte. / Cuoci una crespella grande in padella imburrata. / Girala, rompi al centro l'uovo, aggiungi il formaggio e cuoci coperto 3 minuti. / Ripiega i bordi e pepa.
+
+Waffle croccanti in padella|be|B|20||b
+farina 55, latte 90, uova 0.5, burro 12, zucchero 8, lievito 3, fragole 100
+Mescola farina, lievito e zucchero, poi unisci uovo, latte e burro fuso. / Cuoci in una piastra per waffle, o in una bistecchiera ben calda, 3-4 minuti per lato. / Servi con le fragole a fettine.
+
+French toast alla cannella|us|B|12||cb
+pancarre 66, uova 1, latte 60, cannella 1, burro 6, sciroppo_acero 15
+Sbatti l'uovo con latte e cannella. / Immergi il pane da entrambi i lati, senza inzupparlo troppo. / Rosolalo nel burro 2-3 minuti per lato. / Servi con lo sciroppo.
+
+French toast con pesche|us|B|15||
+pane 70, uova 1, latte 60, pesche 130, burro 6, miele 10, vaniglia 1
+Sbatti uovo, latte e vaniglia e immergi le fette di pane. / Rosolale nel burro 3 minuti per lato. / Nella stessa padella scalda le pesche a spicchi con il miele per 3 minuti. / Servi insieme.
+
+French toast salato con speck e brie|at|B|12||x
+pane 70, uova 1, latte 40, speck 25, brie 30, burro 5, pepe 0.2
+Sbatti uovo e latte con il pepe e immergi il pane. / Farcisci due fette con speck e brie. / Cuoci nel burro 3 minuti per lato, finché il formaggio si scioglie.
+
+Torrijas al miele|es|B|15||x
+pane 70, latte 90, uova 1, cannella 1, limoni 0.15, o10, miele 15
+Scalda il latte con cannella e scorza di limone, poi lascia intiepidire. / Bagna il pane nel latte e poi nell'uovo sbattuto. / Friggilo nell'olio 2 minuti per lato, asciugalo e condiscilo con il miele.
+
+Pane, burro e marmellata|it|B|5||cb
+pane 80, burro 12, marmellata 30, latte 150
+Tosta il pane. / Spalma il burro e poi la confettura. / Accompagna con il latte.
+
+Fette biscottate con ricotta e fichi|it|B|5||
+fette_biscottate 36, ricotta 80, fichi 90, miele 8
+Lavora la ricotta con metà miele. / Spalmala sulle fette biscottate. / Copri con i fichi a fettine e il miele rimasto.
+
+Fette biscottate, crema di mandorle e pera|it|B|5||
+fette_biscottate 36, crema_mandorle 20, pere 130, cannella 0.5
+Spalma la crema di mandorle sulle fette. / Copri con la pera a fettine sottili. / Spolvera con la cannella.
+
+Pane integrale, crema di nocciole e latte|it|B|5||b
+pancarre 66, crema_nocciole 25, latte 200
+Tosta leggermente il pane. / Spalma la crema di nocciole. / Servi con un bicchiere di latte.
+
+Toast con caprino, miele e noci|fr|B|8||x
+pane 70, caprino 40, miele 10, noci 12, timo 0.5
+Tosta il pane. / Spalma il caprino e aggiungi le noci spezzettate. / Completa con miele e timo.
+
+Toast burro d'arachidi e marmellata|us|B|5||cb
+pancarre 66, burro_arachidi 20, marmellata 20, latte 120
+Tosta il pane. / Spalma una fetta con il burro d'arachidi e l'altra con la confettura. / Chiudi e accompagna con il latte.
+
+Toast mascarpone e frutti di bosco|it|B|8||
+pane 65, mascarpone 30, frutti_bosco 90, miele 10
+Scalda i frutti di bosco in un pentolino con il miele per 3 minuti. / Tosta il pane e spalmalo di mascarpone. / Versa sopra la frutta tiepida.
+
+Toast hummus, cetriolo e semi|lb|B|5||
+pane 70, hummus 55, cetrioli 60, sesamo 4, limoni 0.1, sp
+Tosta il pane e spalmalo di hummus. / Copri con cetriolo a fettine, semi di sesamo, limone e pepe.
+
+Toast avocado, feta e pomodorini|au|B|8||
+pane 70, avocado 75, feta 30, pomodorini 80, limoni 0.15, o4, sp
+Tosta il pane. / Schiaccia l'avocado con limone, sale e pepe. / Copri con pomodorini a spicchi e feta sbriciolata e finisci con l'olio.
+
+Toast salmone affumicato e formaggio fresco|gb|B|5||c
+pane_segale 70, salmone_affumicato 50, formaggio_fresco 40, limoni 0.15, aneto 1, pepe 0.2
+Tosta il pane. / Spalma il formaggio e adagia il salmone. / Completa con limone, aneto e pepe.
+
+Toast con uova alla coque e asparagi|gb|B|15||
+pane 70, uova 2, asparagi 100, burro 6, sp
+Cuoci gli asparagi al vapore o in poca acqua per 6 minuti. / Cuoci le uova in acqua bollente per 5 minuti e aprile. / Taglia il pane tostato a bastoncini, imburralo e intingi pane e asparagi nel tuorlo.
+
+Toast ai funghi cremosi|gb|B|15||x
+pane 70, funghi 130, formaggio_fresco 35, aglio 0.3, prezzemolo 3, burro 8, sp
+Affetta i funghi e rosolali nel burro con l'aglio per 7 minuti. / Unisci il formaggio fresco e il prezzemolo. / Versa sul pane tostato e pepa.
+
+Bruschetta dolce ricotta, arancia e cioccolato|it|B|8||x
+pane 70, ricotta 80, arance 100, cioccolato 10, miele 8
+Tosta il pane. / Mescola la ricotta con miele e scorza d'arancia. / Copri con spicchi d'arancia pelati a vivo e scaglie di cioccolato.
+
+Bagel di pane con uovo e bacon|us|B|12||k
+panini_burger 75, uova 1, bacon 25, sottilette 20, pepe 0.2
+Rosola il bacon in padella finché è croccante. / Nella stessa padella cuoci l'uovo 3 minuti. / Tosta il panino e farciscilo con uovo, bacon e formaggio.
+
+Uova al tegamino con pomodoro|it|B|12||
+uova 2, pelati 120, pane 60, o6, origano 0.5, sp
+Scalda l'olio con i pomodori schiacciati e cuoci 5 minuti. / Rompi le uova nel sugo, copri e cuoci 4 minuti. / Aggiungi origano e pepe e servi con il pane.
+
+Uova strapazzate alla turca con peperoni|tr|B|20||c
+uova 2, peperoni 100, pomodori 120, cipolle 30, o8, paprika 1, pane 60, sp
+Fai appassire cipolla e peperone a cubetti nell'olio per 7 minuti. / Unisci il pomodoro a pezzi e la paprika e cuoci altri 5 minuti. / Versa le uova sbattute e mescola piano finché sono cremose. / Servi con il pane.
+
+Uova alla turca con yogurt|tr|B|15||x
+uova 2, yogurt_greco 130, burro 8, paprika_aff 1, aglio 0.3, aneto 1, pane 60, s2
+Mescola lo yogurt a temperatura ambiente con aglio grattugiato e sale e stendilo nel piatto. / Cuoci le uova in camicia per 3 minuti in acqua appena fremente. / Sciogli il burro con la paprika. / Adagia le uova sullo yogurt, versa il burro e completa con aneto e pane tostato.
+
+Uova strapazzate con salmone|se|B|10||
+uova 2, salmone_affumicato 40, burro 6, pane_segale 60, erba_cipollina 2, pepe 0.2
+Sbatti le uova con il pepe. / Cuocile nel burro a fuoco basso, mescolando, per 3 minuti. / Unisci il salmone a striscioline e l'erba cipollina e servi con il pane.
+
+Uova strapazzate con fagioli neri|mx|B|15||
+uova 2, fagioli_neri 80, pomodorini 80, tortillas 40, cipollotti 10, lime 0.2, o5, sp
+[legumi] / Scalda i fagioli nell'olio con i pomodorini per 5 minuti. / Aggiungi le uova sbattute e mescola fino a rapprenderle. / Servi con cipollotto, lime e tortilla calda.
+
+Huevos rancheros|mx|B|20||c
+uova 2, tortillas 80, pelati 130, cipolle 40, peperoncino 0.5, fagioli_neri 60, o8, s2
+Fai appassire la cipolla nell'olio, aggiungi pomodori e peperoncino e cuoci 8 minuti. / Scalda i fagioli scolati. / Cuoci le uova in padella 3 minuti. / Servi le tortillas calde con salsa, fagioli e uova.
+
+Breakfast burrito|us|B|15||k
+tortillas 80, uova 2, cheddar 20, peperoni 60, avocado 40, o4, sp
+Rosola il peperone a dadini nell'olio per 5 minuti. / Aggiungi le uova sbattute e strapazzale. / Farcisci le tortillas con uova, formaggio e avocado, arrotola e tosta in padella un minuto.
+
+Omelette alle erbe|fr|B|10||c
+uova 2, burro 8, erba_cipollina 2, prezzemolo 2, pane 60, sp
+Sbatti le uova con le erbe tritate, sale e pepe. / Sciogli il burro e versa le uova, muovendo la padella. / Quando sono ancora cremose ripiega l'omelette in due. / Servi con il pane.
+
+Omelette funghi e formaggio|fr|B|15||
+uova 2, funghi 100, emmental 25, burro 6, pane 50, sp
+Rosola i funghi affettati nel burro per 6 minuti. / Versa le uova sbattute e cuoci 2 minuti. / Aggiungi il formaggio, ripiega e servi con il pane.
+
+Omelette di albumi con pomodorini|us|B|10||
+albume 180, pomodorini 100, feta 25, basilico 2, o4, pane 50, sp
+Rosola i pomodorini a metà nell'olio per 3 minuti. / Versa l'albume e cuoci coperto 4 minuti. / Aggiungi feta e basilico, ripiega e servi con il pane.
+
+Muffin di uova e verdure|us|B|30|f|a
+uova 2, zucchine 60, peperoni 40, feta 25, latte 20, pane 50, sp
+[F180] / Taglia le verdure a cubetti piccoli. / Sbatti le uova con latte, feta, sale e pepe. / Dividi verdure e uova negli stampi da muffin unti e cuoci 20 minuti. Si conservano in frigo 3 giorni.
+
+Muffin alla banana e noci|us|B|35|f|a
+farina 45, banane 80, uova 0.4, zucchero_canna 15, olio_semi 8, lievito 3, noci 12
+[F180] / Schiaccia la banana e mescolala con uovo, zucchero e olio. / Unisci farina, lievito e noci tritate. / Dividi negli stampi e cuoci 20 minuti.
+
+Muffin ai mirtilli|us|B|35|f|acb
+farina 50, latte 40, uova 0.4, burro 12, zucchero 18, lievito 3, mirtilli 40
+[F180] / Mescola uovo, latte, zucchero e burro fuso. / Aggiungi farina e lievito, poi i mirtilli leggermente infarinati. / Cuoci negli stampi per 22 minuti.
+
+Plumcake allo yogurt|it|B|50|f|acb
+farina 50, yogurt 30, uova 0.5, zucchero 20, olio_semi 12, lievito 3, limoni 0.1
+[F175] / Sbatti uova e zucchero, poi unisci yogurt, olio e scorza di limone. / Aggiungi farina e lievito setacciati. / Versa in uno stampo da plumcake e cuoci 40 minuti: controlla con uno stecchino.
+
+Banana bread|us|B|60|f|ac
+farina_int 45, banane 90, uova 0.4, zucchero_canna 14, olio_semi 9, lievito 3, noci 10, cannella 1
+[F175] / Schiaccia le banane mature e uniscile a uova, zucchero e olio. / Aggiungi farina, lievito, cannella e noci. / Cuoci in uno stampo da plumcake per 45-50 minuti.
+
+Torta di mele e yogurt|it|B|55|f|ac
+farina 45, mele 110, yogurt 30, uova 0.4, zucchero 18, olio_semi 9, lievito 3, cannella 0.5
+[F180] / Mescola uova e zucchero, poi yogurt, olio, farina e lievito. / Aggiungi metà delle mele a cubetti e versa in una teglia. / Copri con le mele restanti a fettine, spolvera di cannella e cuoci 40 minuti.
+
+Torta di carote e mandorle|it|B|55|f|a
+farina 35, carote 60, farina_mandorle 18, uova 0.5, zucchero 18, olio_semi 9, lievito 3
+[F180] / Grattugia finemente le carote. / Mescola uova, zucchero e olio, poi unisci carote, farine e lievito. / Cuoci in teglia per 40 minuti.
+
+Crostata veloce alla confettura|it|B|40|f|ab
+frolla 65, marmellata 40
+[F180] / Stendi la frolla in una tortiera e bucherella il fondo. / Spalma la confettura e decora con strisce ricavate dai bordi. / Cuoci 30 minuti e lascia raffreddare.
+
+Biscotti avena e banana|us|B|25|f|ab
+avena 50, banane 100, cioccolato 12, cannella 0.5, latte 150
+[F180] / Schiaccia la banana e mescolala con avena, cannella e cioccolato a pezzetti. / Forma dei biscotti sulla teglia con carta forno. / Cuoci 15 minuti e servi con il latte.
+
+Barrette di avena, datteri e mandorle|mo|B|35|f|a
+avena 40, datteri 30, mandorle 15, miele 10, burro_arachidi 10
+[F170] / Trita i datteri e scaldali con miele e burro d'arachidi finché diventano morbidi. / Unisci avena e mandorle tritate e pressa in una teglia. / Cuoci 20 minuti, lascia raffreddare e taglia a barrette.
+
+Granola fatta in casa con yogurt|mo|B|30|f|a
+avena 45, mandorle 12, semi_zucca 6, miele 12, olio_semi 5, yogurt 150, cannella 0.5
+[F160] / Mescola avena, mandorle, semi, cannella, miele e olio. / Stendi in teglia e cuoci 22 minuti, mescolando a metà. / Lascia raffreddare e servi con lo yogurt.
+
+Scones allo yogurt|gb|B|30|f|x
+farina 60, yogurt 40, burro 14, zucchero 6, lievito 4, marmellata 25
+[F200] / Lavora con la punta delle dita farina, lievito, zucchero e burro freddo. / Aggiungi lo yogurt e impasta appena. / Ritaglia dei dischi alti 2 cm e cuoci 14 minuti. / Servi con la confettura.
+
+Pane irlandese al bicarbonato|ie|B|50|f|ax
+farina_int 60, kefir 60, bicarbonato 1, burro 10, marmellata 20, s1
+[F200] / Mescola farina, bicarbonato e sale, poi versa il kefir e impasta pochissimo. / Forma una pagnotta, incidi una croce e cuoci 35 minuti. / Servi a fette con burro e confettura.
+
+Shakshuka verde|il|B|20||x
+uova 2, spinaci 120, porri 60, feta 25, cumino 1, o8, pane 60, sp
+Fai appassire il porro a rondelle nell'olio per 6 minuti. / Aggiungi spinaci e cumino e cuoci 3 minuti. / Fai due conche, rompi le uova, copri e cuoci 5 minuti. / Completa con la feta e servi con il pane.
+
+Ful medames|eg|B|15||c
+fagioli_borlotti 180, aglio 0.5, cumino 1, limoni 0.3, pomodori 80, prezzemolo 4, o12, pane_pita 60, s2
+[legumi] / Scalda i fagioli con un po' d'acqua, aglio e cumino per 8 minuti e schiacciane metà. / Condisci con limone e olio. / Copri con pomodoro a cubetti e prezzemolo e servi con la pita.
+
+Labneh con olio, cetrioli e pita|lb|B|8||
+yogurt_greco 150, cetrioli 80, pane_pita 70, olive 15, o10, origano 0.5, s1
+Mescola lo yogurt con il sale e stendilo in un piatto. / Condisci con olio e origano. / Servi con cetrioli, olive e pita calda.
+
+Colazione turca|tr|B|15||x
+uova 1, feta 40, olive 20, cetrioli 70, pomodori 80, pane 60, miele 10
+Cuoci l'uovo sodo per 8 minuti. / Taglia le verdure a fettine. / Disponi tutto su un piatto grande con feta, olive, miele e pane tostato.
+
+Pan con tomate|es|B|8||c
+pane 90, pomodori 120, aglio 0.3, o12, s1, prosciutto_crudo 25
+Tosta il pane e strofinalo con l'aglio. / Grattugia il pomodoro e stendilo sul pane. / Condisci con olio e sale e aggiungi il prosciutto.
+
+Tortilla di patate a colazione|es|B|30||a
+patate 130, uova 1.5, cipolle 40, o12, s2
+Affetta sottili patate e cipolla e cuocile nell'olio a fuoco dolce, coperte, per 15 minuti. / Mescolale alle uova sbattute con il sale. / Rapprendi in padella 4 minuti per lato. / È buona anche fredda.
+
+Syrniki con confettura|ua|B|20||c
+ricotta 130, uova 0.5, farina 25, zucchero 6, burro 8, marmellata 20
+Mescola ricotta ben scolata, uovo, zucchero e quasi tutta la farina. / Forma dei dischetti e infarinali. / Rosolali nel burro 3 minuti per lato. / Servi con la confettura.
+
+Blinis con yogurt e salmone|ru|B|25||x
+farina 45, latte 70, uova 0.5, lievito 3, yogurt_greco 50, salmone_affumicato 40, aneto 1, burro 5
+Mescola farina, lievito, uovo e latte. / Cuoci piccole frittelle nel burro, 2 minuti per lato. / Servile con yogurt, salmone e aneto.
+
+Pane nero, formaggio e cetriolo|de|B|5||
+pane_segale 80, formaggio_fresco 45, cetrioli 70, ravanelli 30, erba_cipollina 2, sp
+Tosta il pane. / Spalma il formaggio mescolato con l'erba cipollina. / Copri con cetriolo e ravanelli a fettine.
+
+Colazione tedesca con uova e speck|de|B|15||k
+pane_segale 80, uova 2, speck 25, burro 5, cetriolini 20, pepe 0.2
+Rosola lo speck in padella per 2 minuti. / Aggiungi il burro e cuoci le uova 3 minuti. / Servi sul pane tostato con i cetriolini.
+
+Kaiserschmarrn|at|B|25||cb
+farina 45, latte 90, uova 1, zucchero 10, burro 10, uvetta 10, zucchero_velo 5, marmellata 20
+Mescola tuorlo, latte, farina e zucchero. / Incorpora l'albume montato a neve e l'uvetta. / Cuoci nel burro 4 minuti, gira e strappa a pezzi con due forchette, dorando altri 3 minuti. / Servi con zucchero a velo e confettura.
+
+Pain perdu alle mele|fr|B|18||
+pane 70, uova 1, latte 70, mele 110, burro 8, zucchero_canna 10, cannella 0.5
+Sbatti uovo e latte e immergi il pane. / Rosola nel burro le mele a fettine con zucchero e cannella per 6 minuti e tienile da parte. / Nella stessa padella cuoci il pane 3 minuti per lato e servi con le mele.
+
+Croque madame leggero|fr|B|15||k
+pancarre 66, prosciutto_cotto 40, emmental 25, uova 1, burro 5, senape 3, pepe 0.2
+Spalma il pane di senape e farciscilo con prosciutto e metà formaggio. / Copri con il formaggio rimasto e tosta in padella coperta 4 minuti per lato. / Cuoci l'uovo nel burro e mettilo sopra.
+
+Arepas veloci uovo e formaggio|ve|B|30||x
+polenta 60, uova 1, mozzarella 30, avocado 40, o6, s2
+Mescola la farina di mais con acqua calda salata fino a un impasto morbido e lascialo riposare 5 minuti. / Forma un disco alto un dito e cuocilo nell'olio 6 minuti per lato. / Aprilo e farciscilo con uovo strapazzato, mozzarella e avocado.
+
+Açaí style bowl|br|B|8|r|x
+frutti_bosco 150, banane 110, bevanda_avena 50, muesli 35, cocco_rape 5, miele 6
+Frulla frutti di bosco surgelati, metà banana e bevanda fino a una crema da mangiare al cucchiaio. / Versa in una ciotola. / Copri con banana, granola, cocco e miele.
+
+Gallo pinto con uovo|mo|B|20||c
+riso_insalate 45, fagioli_neri 90, uova 1, cipolle 30, peperoni 40, worcester 5, o8, coriandolo 3, s2
+[riso] / Rosola cipolla e peperone nell'olio per 6 minuti. / Unisci fagioli scolati, riso e Worcester e salta 4 minuti. / Servi con uovo al tegamino e coriandolo.
+
+Congee di riso con uovo e zenzero|cn|B|45||k
+riso_insalate 50, uova 1, zenzero 5, cipollotti 15, soia 8, olio_sesamo 3, dado 4
+Porta a bollore 600 ml di acqua con il dado, unisci riso e zenzero a fettine e cuoci 40 minuti mescolando ogni tanto, finché è cremoso. / Cuoci l'uovo sodo per 7 minuti. / Servi con uovo, cipollotto, soia e olio di sesamo.
+
+Frittata arrotolata giapponese e riso|jp|B|20||x
+uova 2, soia 5, zucchero 4, olio_semi 5, riso_sushi 45, nori 1
+[riso] / Sbatti le uova con soia, zucchero e un cucchiaio d'acqua. / Versa un velo d'uovo in padella unta, arrotolalo da un lato, versa altro uovo e ripeti fino a finirlo. / Taglia a fette e servi con il riso e l'alga a striscioline.
+
+Kaya toast al cocco|sg|B|15||x
+pancarre 66, latte_cocco 50, uova 1, zucchero_canna 15, burro 8
+Mescola tuorlo, latte di cocco e zucchero e scalda a fuoco bassissimo per 8 minuti, sempre mescolando, finché la crema vela il cucchiaio. / Tosta il pane, spalma burro e crema e chiudi. / Servi con l'albume strapazzato a parte.
+
+Upma di semolino con verdure|in|B|20||x
+semola 55, carote 40, piselli 40, cipolle 30, semi_girasole 6, zenzero 3, curcuma 0.5, olio_semi 8, limoni 0.15, s2
+Tosta il semolino in padella 4 minuti e mettilo da parte. / Rosola cipolla, zenzero, carota a dadini, piselli e curcuma nell'olio per 6 minuti. / Versa 250 ml di acqua bollente salata, poi il semolino a pioggia mescolando per 3 minuti. / Completa con limone e semi.
+
+Besan chilla con yogurt|in|B|20||x
+farina_ceci 55, cipolle 30, pomodori 50, coriandolo 4, curcuma 0.5, olio_semi 7, yogurt 60, s2
+Mescola farina di ceci, curcuma, sale e circa 100 ml di acqua fino a una pastella fluida. / Aggiungi cipolla, pomodoro e coriandolo tritati. / Cuoci due frittatine nell'olio 3 minuti per lato. / Servi con lo yogurt.
+
+Farinata dolce di ceci e pere|it|B|30|f|x
+farina_ceci 40, pere 120, latte 100, uova 0.5, miele 12, cannella 0.5, burro 4
+[F200] / Mescola farina di ceci, latte, uovo, miele e cannella. / Disponi le pere a fettine in una pirofila imburrata e versa la pastella. / Cuoci 22 minuti, finché è dorata.
+
+Tofu strapazzato con spinaci|us|B|12||
+tofu 130, spinaci 60, curcuma 0.5, cipollotti 15, o7, pane 60, sp
+Sbriciola il tofu con una forchetta. / Rosolalo nell'olio con curcuma e cipollotto per 5 minuti. / Unisci gli spinaci e cuoci altri 2 minuti. / Servi con il pane tostato.
+
+Tofu strapazzato alla messicana|mx|B|15||x
+tofu 130, peperoni 60, fagioli_neri 60, paprika_aff 1, cumino 0.5, o7, tortillas 40, avocado 40, s2
+Rosola il peperone a dadini nell'olio per 5 minuti. / Aggiungi tofu sbriciolato, spezie e fagioli scolati e salta 5 minuti. / Servi nella tortilla calda con l'avocado.
+
+Crema Budwig|ch|B|10||x
+yogurt_greco 130, semi_lino 8, banane 80, limoni 0.2, avena 25, frutti_bosco 60, mandorle 8
+Trita i semi di lino e l'avena. / Schiaccia la banana con il limone e mescolala allo yogurt con semi e avena. / Completa con frutti di bosco e mandorle.
+
+Budino di chia al cacao e fragole|mo|B|5||a
+semi_chia 25, bevanda_soia 200, cacao 6, sciroppo_acero 12, fragole 100
+Mescola bene chia, bevanda, cacao e sciroppo. / Dopo 5 minuti mescola di nuovo e lascia in frigo tutta la notte. / Servi con le fragole a pezzetti.
+
+Budino di chia vaniglia e melograno|mo|B|5||a
+semi_chia 25, bevanda_mandorla 200, vaniglia 1, miele 10, melograno 60, pistacchi 8
+Mescola chia, bevanda, vaniglia e miele. / Lascia riposare in frigo tutta la notte, mescolando una volta dopo i primi 5 minuti. / Servi con melograno e pistacchi tritati.
+
+Panzanella dolce di pesche e yogurt|it|B|10||x
+pane 60, pesche 150, yogurt_greco 110, basilico 1, miele 10, limoni 0.15
+Tosta il pane e taglialo a cubetti. / Mescola le pesche a pezzi con limone, miele e basilico e unisci il pane. / Servi sullo yogurt.
+
+Pane e cioccolato con arancia|it|B|5||cb
+pane 80, cioccolato 25, arance 180
+Scalda il pane pochi secondi nel tostapane. / Farciscilo con il cioccolato a scaglie, che si ammorbidirà. / Accompagna con l'arancia a spicchi.
+
+Crostini ricotta, pere e pepe|it|B|8||x
+pane 65, ricotta 80, pere 110, miele 8, pepe 0.2, noci 8
+Tosta il pane e spalmalo di ricotta. / Copri con fettine di pera, noci, miele e una macinata di pepe.
+
+Friselle dolci con ricotta e uva|it|B|8||x
+friselle 55, ricotta 80, uva 90, miele 8
+Bagna le friselle velocemente in acqua e lasciale ammorbidire un paio di minuti. / Spalma la ricotta. / Aggiungi gli acini a metà e il miele.
+
+Focaccia farcita dolce e salata|it|B|5||
+focaccia 90, prosciutto_cotto 40, uva 80
+Scalda la focaccia un paio di minuti. / Farciscila con il prosciutto. / Accompagna con l'uva.
+
+Toast prosciutto e formaggio|it|B|8||cb
+pancarre 66, prosciutto_cotto 45, sottilette 25, mele 120
+Farcisci il pane con prosciutto e formaggio. / Tosta in padella o nel tostapane finché il formaggio fila. / Accompagna con la mela a spicchi.
+
+Piadina dolce banana e crema di nocciole|it|B|8||b
+piadina 70, banane 80, crema_nocciole 20
+Scalda la piadina in padella un minuto per lato. / Spalma la crema, aggiungi la banana a rondelle e arrotola.
+
+Piadina con uova e formaggio fresco|it|B|10||
+piadina 70, uova 1, formaggio_fresco 30, rucola 15, o3, pepe 0.2
+Strapazza l'uovo in padella con l'olio. / Scalda la piadina e spalmala di formaggio. / Farcisci con uovo e rucola e piega in due.
+
+Gallette di riso, ricotta e miele|it|B|3||
+gallette 32, ricotta 90, miele 12, banane 80
+Spalma la ricotta sulle gallette. / Copri con la banana a rondelle e il miele.
+
+Gallette, avocado e uovo sodo|mo|B|12||
+gallette 32, avocado 75, uova 1, limoni 0.1, paprika_aff 0.5, s1
+Cuoci l'uovo sodo per 9 minuti e taglialo a fettine. / Schiaccia l'avocado con limone e sale sulle gallette. / Copri con l'uovo e spolvera di paprika.
+
+Miglio dolce di riso, latte e cannella|pt|B|35||ck
+riso_sushi 45, latte 250, zucchero 12, cannella 1, limoni 0.1
+Porta a bollore il latte con scorza di limone e zucchero. / Unisci il riso e cuoci 28 minuti a fuoco dolcissimo, mescolando spesso. / Servi tiepido con la cannella.
+
+Riso dolce al cocco e mango|th|B|30||x
+riso_sushi 50, latte_cocco 60, mango 120, zucchero_canna 8, sesamo 3, s0.5
+Cuoci il riso in poca acqua per 15 minuti. / Scalda il latte di cocco con zucchero e sale e versalo sul riso; lascia riposare 10 minuti coperto. / Servi con il mango a fettine e il sesamo.
+
+Couscous dolce all'arancia e datteri|ma|B|10||x
+couscous 50, arance 150, datteri 24, cannella 1, mandorle 10, yogurt 80
+Scalda il succo di mezza arancia con pari quantità di acqua, versalo sul couscous e copri 5 minuti. / Sgrana e unisci datteri a pezzetti, cannella e mandorle. / Servi con l'arancia a spicchi e lo yogurt.
+
+Quinoa dolce con mela e noci|pe|B|22||a
+quinoa 45, latte 180, mele 100, noci 10, miele 10, cannella 1
+Sciacqua bene la quinoa e cuocila nel latte con la cannella per 18 minuti. / Unisci la mela a cubetti negli ultimi 5 minuti. / Servi con noci e miele.
+
+Pane tostato con sardine e limone|pt|B|8||x
+pane 70, sgombro 60, limoni 0.2, prezzemolo 3, pomodori 60, pepe 0.2
+Tosta il pane. / Schiaccia il pesce sgocciolato con limone e prezzemolo. / Spalmalo sul pane con fettine di pomodoro e pepe.
+
+Fiocchi di latte, ananas e granola|us|B|5||
+fiocchi_latte 170, ananas 130, muesli 30, semi_zucca 6
+Taglia l'ananas a cubetti. / Versa i fiocchi di latte nella ciotola. / Copri con ananas, granola e semi.
+
+Fiocchi di latte con pomodorini e basilico|mo|B|5||
+fiocchi_latte 170, pomodorini 120, basilico 2, pane 60, o5, sp
+Taglia i pomodorini e condiscili con olio, sale, pepe e basilico. / Versali sui fiocchi di latte. / Servi con il pane tostato.
+
+Tiramisù della colazione|it|B|8||x
+fette_biscottate 27, yogurt_greco 130, mascarpone 20, caffe 6, cacao 3, miele 10
+Prepara un caffè. / Mescola yogurt, mascarpone e miele. / Bagna le fette nel caffè e alternale alla crema in un bicchiere. / Spolvera con il cacao.
+
+Cheesecake in tazza ai frutti di bosco|us|B|8||x
+formaggio_fresco 40, yogurt_greco 120, fette_biscottate 18, frutti_bosco 80, miele 12
+Sbriciola le fette biscottate sul fondo di una tazza. / Mescola formaggio, yogurt e metà miele e versali sopra. / Copri con i frutti di bosco scaldati con il miele rimasto.
+
+Mug cake proteica al cacao|us|B|5|m|x
+avena 35, uova 1, cacao 6, banane 70, lievito 2, latte 40, yogurt_greco 40
+Trita l'avena e mescolala in una tazza grande con cacao e lievito. / Unisci uovo, banana schiacciata e latte. / Cuoci nel microonde a 800 W per 90 secondi. / Servi con lo yogurt.

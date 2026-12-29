@@ -1,0 +1,263 @@
+Pollo tikka al forno con riso|in|PC|35|f|c|w693
+petto_pollo 150, yogurt_greco 60, concentrato 5, limoni 0.4, aglio 0.8, zenzero 4, paprika 2, garam_masala 2, cumino 0.5, basmati 70, cetrioli 80, coriandolo 3, o6, s2
+Mescola yogurt, concentrato, limone, aglio, zenzero, spezie e sale e marina il pollo a cubi per almeno 15 minuti. / [F230] / Cuoci il pollo sulla teglia unta 15 minuti, girandolo una volta. / [basmati] / Servi con cetrioli e coriandolo.
+
+Pollo tikka masala|in|PC|40||c|w694
+petto_pollo 140, yogurt_greco 40, passata 130, panna 30, cipolle 60, aglio 0.8, zenzero 4, garam_masala 2, paprika 1, cumino 1, basmati 65, coriandolo 3, o8, s2
+Marina il pollo con yogurt, metà spezie e sale mentre prepari la salsa. / Rosola la cipolla nell'olio 8 minuti, unisci aglio, zenzero e il resto delle spezie, poi la passata, e cuoci 10 minuti. / Rosola il pollo in un'altra padella finché è dorato e uniscilo alla salsa con la panna per 6 minuti. / [basmati] / Servi con coriandolo.
+
+Butter chicken|in|C|40||ck|w1681
+petto_pollo 140, yogurt_greco 40, burro 14, cipolle 60, passata 120, panna 25, anacardi 8, aglio 0.6, zenzero 4, curcuma 0.5, garam_masala 2, cannella 0.2, limoni 0.2, basmati 60, s2
+Marina il pollo a cubetti con yogurt, limone, curcuma e sale. / Cuoci la cipolla nel burro per 8 minuti con aglio e zenzero, unisci passata, anacardi e spezie e cuoci 10 minuti. / Frulla la salsa, rimettila in padella con il pollo e cuoci 10 minuti. / [basmati] / Finisci con la panna e servi.
+
+Korma di pollo alle mandorle|in|C|40||k|w2222
+petto_pollo 140, yogurt_greco 60, cipolle 90, mandorle 15, aglio 0.6, zenzero 4, coriandolo_semi 1, cumino 1, cardamomo 0.4, noce_moscata 0.1, cannella 0.2, basmati 60, o9, s2
+Rosola bene le cipolle nell'olio finché sono dorate, poi frullale con yogurt e mandorle. / Tosta le spezie con aglio e zenzero un minuto e unisci il pollo a pezzi. / Versa la crema di cipolle e mezzo bicchiere d'acqua e cuoci 18 minuti a fuoco dolce. / [basmati] / Servi insieme.
+
+Vindaloo di pollo|in|C|40||x|w695
+petto_pollo 150, cipolle 100, patate 100, aceto 12, aglio 1, zenzero 6, curcuma 1, coriandolo_semi 1, garam_masala 1, peperoncino 0.8, cannella 0.2, pomodori 60, basmati 50, o9, s2
+Rosola le cipolle nell'olio per 10 minuti, unisci aglio, zenzero e spezie e poi l'aceto. / Aggiungi il pollo a cubi e mescola bene. / Unisci pomodori, patate a dadini e un bicchiere d'acqua, copri e cuoci 20 minuti. / [basmati] / Servi: è piccante, regola il peperoncino.
+
+Madras di pollo|in|C|40|||w669
+petto_pollo 150, cipolle 90, passata 120, aglio 0.8, peperoncino 0.5, garam_masala 2, cumino 1, curcuma 0.5, cardamomo 0.3, zenzero_polv 0.5, limoni 0.2, basmati 70, o9, s2
+Rosola a lungo le cipolle nell'olio con il cardamomo. / Aggiungi aglio e le altre spezie, poi il pollo a cubi, e mescola finché è ben coperto. / Unisci la passata e mezzo bicchiere d'acqua e cuoci 18 minuti. / [basmati] / Finisci con il limone e servi.
+
+Karahi di pollo, pomodoro e peperoni|pk|C|35||c|w668
+cosce_pollo 150, pomodori 180, peperoni 80, aglio 1, zenzero 6, peperoncino_fresco 5, garam_masala 1.5, coriandolo 4, naan 80, o7, s2
+Strofina il pollo a pezzi con aglio e sale e rosolalo nell'olio a fuoco vivo per 8 minuti. / Unisci i pomodori e cuoci finché si disfano e la salsa si restringe, circa 14 minuti. / Aggiungi peperoni, zenzero, peperoncino e garam masala e cuoci 5 minuti. / Servi con coriandolo e naan caldo.
+
+Biryani di pollo|in|C|60|f|c|w654
+petto_pollo 130, basmati 75, yogurt_greco 60, cipolle 100, passata 40, aglio 0.6, zenzero 4, curcuma 0.5, zafferano 0.04, garam_masala 1.5, cannella 0.3, latte 20, uvetta 6, coriandolo 3, o12, s2
+Marina il pollo con yogurt, aglio, zenzero, spezie, sale e passata. / Rosola le cipolle nell'olio finché sono brune, tienine da parte un terzo e cuoci il pollo con il resto per 12 minuti. / Lessa il riso per 6 minuti e scolalo. / [F170] / Alterna in casseruola pollo e riso, bagna con latte allo zafferano, copri bene e cuoci 20 minuti. / Completa con cipolle, uvetta e coriandolo.
+
+Biryani semplice in una pentola|in|C|45||a|w3169
+cosce_pollo 140, basmati 75, cipolle 70, burro 10, uvetta 15, curry 4, curcuma 0.5, cardamomo 0.3, cannella 0.3, alloro 0.2, dado 3, coriandolo 3, yogurt_greco 50
+Rosola cipolla e spezie intere nel burro per 6 minuti. / Unisci il pollo a pezzi e il curry e cuoci 8 minuti. / Aggiungi riso sciacquato, curcuma, uvetta e una volta e mezza il volume di brodo, copri e cuoci 14 minuti. / Fai riposare 5 minuti e servi con yogurt e coriandolo.
+
+Biryani di agnello|in|C|70||c|p286
+agnello 160, basmati 75, cipolla_rossa 80, pomodori 80, aglio 0.8, zenzero 6, garam_masala 2, paprika_aff 1, curcuma 0.5, cardamomo 0.3, cannella 0.3, limoni 0.2, menta 2, yogurt_greco 40, o7, s2
+Rosola la cipolla nell'olio con le spezie intere finché è dorata, poi aggiungi aglio e zenzero. / Unisci l'agnello e rosolalo, poi pomodoro e il resto delle spezie; copri con poca acqua e cuoci 35 minuti. / Aggiungi riso sciacquato e una volta e mezza il volume d'acqua, copri e cuoci 13 minuti. / Fai riposare e servi con menta, limone e yogurt.
+
+Chana masala|in|PC|30||ca|w701
+ceci 240, cipolle 80, pomodori 130, aglio 0.6, zenzero 5, curry 2, garam_masala 1, curcuma 0.5, peperoncino 0.2, coriandolo 4, basmati 50, o10, s2
+Rosola la cipolla nell'olio per 8 minuti, unisci aglio, zenzero e spezie. / Aggiungi i pomodori tritati e cuoci 8 minuti. / Unisci ceci scolati e un bicchiere d'acqua, schiacciane qualcuno e cuoci 10 minuti. / [basmati] / Servi con coriandolo.
+
+Chole con patate e yogurt|in|PC|35||a|w790
+ceci 180, patate 150, cipolle 70, pomodori 100, coriandolo_semi 1, cumino 1, garam_masala 1.5, curcuma 0.5, aglio 0.4, yogurt_greco 60, naan 60, o9, s2
+Tosta cumino e coriandolo nell'olio, poi rosola cipolla e aglio per 7 minuti. / Unisci patate a dadini, curcuma, garam masala e pomodori e un bicchiere d'acqua e cuoci 14 minuti. / Aggiungi i ceci e cuoci 6 minuti. / Servi con yogurt e naan.
+
+Dal tarka|in|PC|30||ca|w3514
+lenticchie_rosse 80, cipolle 50, pomodori 80, aglio 0.8, zenzero 4, cumino 1, curcuma 0.7, senape 2, peperoncino 0.2, basmati 45, coriandolo 4, o12, s2
+Cuoci le lenticchie con curcuma e sale in tre volumi d'acqua per 18 minuti, finché sono cremose. / In un pentolino rosola nell'olio cumino, cipolla, aglio, zenzero e peperoncino per 6 minuti. / Unisci senape e pomodori e cuoci 4 minuti. / Versa il soffritto sulle lenticchie. / [basmati] / Servi con coriandolo.
+
+Dal cremoso con uovo|in|PC|25||k|w1688
+lenticchie_rosse 75, uova 1.5, cumino 1, curcuma 0.7, peperoncino_fresco 4, burro 10, aglio 0.4, spinaci 60, naan 55, s2, limoni 0.2
+Cuoci le lenticchie con curcuma e sale in tre volumi d'acqua per 18 minuti. / Rassoda le uova per 8 minuti. / Scalda il burro con cumino, aglio e peperoncino finché profuma e versalo sulle lenticchie con gli spinaci. / Servi con uova, limone e naan.
+
+Dal makhani veloce|in|PC|35||k|w993
+lenticchie_scatola 160, fagioli_rossi 80, passata 80, cipolle 50, aglio 0.5, zenzero 5, burro 10, panna 25, curcuma 0.5, garam_masala 1.5, cannella 0.2, basmati 50, peperoncino 0.2, s2
+Rosola cipolla, aglio e zenzero nel burro con le spezie per 7 minuti. / Unisci la passata e cuoci 6 minuti. / Aggiungi lenticchie e fagioli scolati e un bicchiere d'acqua e cuoci 14 minuti, schiacciandone una parte. / [basmati] / Finisci con la panna e servi.
+
+Rajma, curry di fagioli rossi|in|PC|30||a|w2880
+fagioli_rossi 240, cipolle 80, pomodori 120, aglio 0.6, zenzero 5, garam_masala 2, peperoncino 0.3, cumino 1, basmati 55, coriandolo 4, o10, s2
+Rosola la cipolla nell'olio con il cumino per 8 minuti. / Aggiungi aglio, zenzero, garam masala, peperoncino e pomodori e cuoci 8 minuti. / Unisci i fagioli scolati e un bicchiere d'acqua e cuoci 12 minuti, schiacciandone qualcuno. / [basmati] / Servi con coriandolo.
+
+Aloo gobi con uova|in|PC|35||c|w2749
+patate 180, cavolfiore 180, pomodori 120, uova 1.5, cumino 1, curcuma 1, coriandolo_semi 1, garam_masala 1, limoni 0.2, naan 45, o11, s2, zenzero 3
+Scalda l'olio con il cumino, unisci zenzero, curcuma e coriandolo e poi i pomodori a pezzi. / Aggiungi patate a cubetti e cavolfiore a cimette piccole con mezzo bicchiere d'acqua. / Copri e cuoci 20 minuti, mescolando con delicatezza. / Finisci con garam masala e limone e servi con uova sode e naan.
+
+Aloo tikki con ceci e yogurt|in|PC|40|||w71
+patate 250, ceci 100, farina_ceci 15, coriandolo_semi 1, peperoncino 0.2, limoni 0.3, yogurt_greco 80, menta 2, cipolla_rossa 15, coriandolo 3, o12, s2
+Lessa le patate, schiacciale e impastale con farina di ceci, coriandolo, peperoncino, limone e sale. / Forma delle frittelle e rosolale nell'olio 4 minuti per lato. / Scalda i ceci nella stessa padella. / Servi con yogurt alla menta, cipolla e coriandolo.
+
+Dum aloo, patate al curry del Kashmir|in|C|40||x|w1073
+patate 280, yogurt_greco 100, pomodori 100, cipolle 50, aglio 0.5, zenzero 5, cumino 1, coriandolo_semi 1, garam_masala 1, curcuma 0.5, piselli 70, naan 45, o12, s2
+Lessa le patate a tocchi per 10 minuti e rosolale in metà olio finché sono dorate. / Rosola cipolla, aglio, zenzero e spezie nell'olio rimasto, unisci i pomodori e cuoci 8 minuti. / Abbassa la fiamma, aggiungi lo yogurt un cucchiaio per volta, poi patate, piselli e poca acqua. / Copri e cuoci 10 minuti e servi con il naan.
+
+Baingan bharta con naan|in|PC|40|f|c|w187
+melanzane 320, cipolle 60, pomodori 120, aglio 0.6, zenzero 4, cumino 1, curcuma 0.5, coriandolo 4, naan 80, yogurt_greco 80, o13, s2
+[F230] / Buca le melanzane e cuocile intere 30 minuti, poi svuotale e tritane la polpa. / Rosola cipolla, aglio, zenzero e spezie nell'olio e unisci i pomodori per 8 minuti. / Aggiungi le melanzane e asciuga 5 minuti. / Servi con coriandolo, yogurt e naan.
+
+Matar paneer con primo sale|in|PC|30||c|w2072
+primo_sale 100, piselli 130, passata 120, cipolle 60, aglio 0.4, zenzero 4, cumino 1, curcuma 0.5, coriandolo_semi 1, garam_masala 1, basmati 55, o9, s1
+Rosola il formaggio a cubetti in metà olio finché è dorato e toglilo. / Rosola cipolla, aglio, zenzero e spezie nell'olio rimasto per 8 minuti. / Unisci passata, piselli e mezzo bicchiere d'acqua e cuoci 10 minuti. / [basmati] / Rimetti il formaggio, scalda e servi.
+
+Paneer butter masala con primo sale|in|C|30||k|w2564
+primo_sale 100, burro 10, cipolle 60, peperoni 60, pomodori 140, yogurt_greco 50, aglio 0.6, zenzero 4, curcuma 0.5, garam_masala 1, cumino 0.5, cardamomo 0.2, basmati 60, s1
+Rosola il formaggio a cubetti in padella antiaderente e toglilo. / Cuoci cipolla, aglio e zenzero nel burro per 7 minuti, unisci spezie e pomodori e cuoci altri 8. / Frulla la salsa, aggiungi peperone a dadini e cuoci 5 minuti. / [basmati] / Fuori dal fuoco unisci yogurt e formaggio e servi.
+
+Palak paneer con primo sale|in|PC|25||c
+primo_sale 100, spinaci_surg 220, cipolle 50, aglio 0.6, zenzero 4, garam_masala 1.5, cumino 0.5, panna 20, naan 80, o7, s1
+Rosola il formaggio a cubetti in metà olio e toglilo. / Rosola cipolla, aglio, zenzero e spezie nell'olio rimasto e unisci gli spinaci con poca acqua per 8 minuti. / Frulla o schiaccia, aggiungi la panna e il formaggio e scalda. / Servi con il naan.
+
+Khichdi con verdure e uovo|in|PC|30||k|w1820
+riso 45, lenticchie_rosse 45, carote 50, piselli 50, curcuma 0.7, cumino 1, zenzero 3, burro 10, uova 1, yogurt_greco 60, s2
+Sciacqua riso e lenticchie. / Scalda il burro con cumino e zenzero, unisci carote, riso, lenticchie e curcuma. / Versa quattro volumi d'acqua, sala e cuoci 20 minuti mescolando, finché è cremoso; aggiungi i piselli alla fine. / Servi con uovo sodo e yogurt.
+
+Riso al limone con arachidi e ceci|in|PC|25||x|w1921
+basmati 75, limoni 0.7, arachidi 15, ceci 100, senape 2, curcuma 0.7, peperoncino 0.2, coriandolo 4, zenzero 3, yogurt_greco 80, o9, s2
+[basmati] / Tosta arachidi e ceci nell'olio per 4 minuti. / Unisci zenzero, curcuma, senape e peperoncino. / Aggiungi il riso e il succo di limone, mescola bene e servi con coriandolo e yogurt.
+
+Pulao di verdure con raita|in|PC|30|||w2815
+basmati 80, carote 60, piselli 60, fagiolini 50, cipolle 40, cumino 1, cannella 0.3, cardamomo 0.2, burro 8, yogurt_greco 100, cetrioli 80, menta 2, anacardi 8, o4, s2
+Scalda burro e olio con le spezie, unisci la cipolla e rosolala. / Aggiungi le verdure a dadini e il riso sciacquato e tosta 2 minuti. / Versa una volta e mezza il volume d'acqua, sala, copri e cuoci 13 minuti. / Mescola yogurt, cetriolo grattugiato e menta e servi con gli anacardi.
+
+Gamberi del Kerala al cocco|in|PC|25||x|w1803
+gamberi 170, latte_cocco 100, cocco_rape 8, cipolle 50, zenzero 5, curcuma 0.5, coriandolo_semi 0.5, peperoncino_fresco 4, lime 0.4, basmati 75, o5, s1
+[basmati] / Rosola cipolla, zenzero e peperoncino nell'olio per 5 minuti e unisci le spezie. / Versa il latte di cocco e fai sobbollire 5 minuti. / Aggiungi i gamberi, cuoci 3 minuti e finisci con lime e cocco tostato.
+
+Curry di gamberi e patate|in|C|40|||w2798
+gamberi 160, patate 160, cipolle 80, pomodori 130, aglio 0.7, zenzero 3, curcuma 0.5, garam_masala 1, cardamomo 0.2, cannella 0.2, basmati 45, coriandolo 3, o11, s2
+Rosola i gamberi un minuto nell'olio e toglili. / Cuoci le cipolle affettate per 8 minuti, unisci aglio, zenzero e spezie. / Aggiungi patate a cubetti, pomodori e un bicchiere d'acqua e cuoci 16 minuti. / [basmati] / Rimetti i gamberi per 2 minuti e servi con coriandolo.
+
+Curry di pesce e fagiolini al cocco|in|PC|30|||p340
+merluzzo 170, fagiolini 100, pomodori 100, latte_cocco 90, cipolle 50, peperoni 50, aglio 0.4, zenzero 5, curry 3, basmati 65, dado 1, o5
+Lessa i fagiolini 8 minuti. / Rosola cipolla, aglio e zenzero nell'olio, unisci pomodori, curry, fagiolini e mezzo bicchiere di brodo e cuoci 6 minuti. / Aggiungi latte di cocco, peperone e pesce a pezzi e cuoci 7 minuti senza mescolare troppo. / [basmati] / Servi insieme.
+
+Pakora di cipolla con insalata e yogurt|in|P|30||x|w2500
+farina_ceci 60, cipolle 130, zenzero 3, peperoncino 0.2, curcuma 0.3, cumino 0.5, yogurt_greco 120, menta 2, insalata 70, lime 0.3, o14, s2
+Mescola farina di ceci, spezie, sale e poca acqua fino a una pastella densa. / Unisci le cipolle affettate sottili e lo zenzero. / Friggi a cucchiaiate schiacciate nell'olio caldo, 3 minuti per lato. / Servi con insalata al lime e yogurt alla menta.
+
+Upma salato di semolino e verdure|in|BP|20|||w3728
+semola 65, carote 40, piselli 50, cipolle 40, zenzero 3, senape 2, cumino 0.5, arachidi 10, limoni 0.2, coriandolo 3, o7, s1
+Tosta il semolino in padella asciutta per 3 minuti e mettilo da parte. / Rosola cipolla, zenzero, cumino e verdure a dadini nell'olio per 6 minuti con la senape. / Versa due volumi e mezzo d'acqua bollente salata e aggiungi il semolino a pioggia, mescolando. / Copri 3 minuti e finisci con limone, arachidi e coriandolo.
+
+Poha con fiocchi d'avena|in|B|15||x|w2716
+avena 60, cipolle 50, patate 60, piselli 40, curcuma 0.5, senape 2, arachidi 10, limoni 0.2, coriandolo 3, o6, s1
+Bagna appena i fiocchi d'avena con tre cucchiai d'acqua. / Rosola patata a dadini piccolissimi e cipolla nell'olio per 8 minuti, poi piselli, curcuma e senape. / Unisci i fiocchi, il sale e scalda 3 minuti sgranandoli. / Finisci con limone, arachidi e coriandolo.
+
+Sambar di lenticchie e verdure|in|PC|40||a|w3056
+lenticchie_rosse 65, melanzane 70, carote 50, zucca 70, cipolle 50, pomodori 60, limoni 0.4, curry 3, senape 2, curcuma 0.5, zucchero 2, basmati 50, o11, s2
+Cuoci le lenticchie con curcuma in tre volumi d'acqua per 15 minuti. / Unisci verdure a cubetti, curry, zucchero e sale e altra acqua e cuoci 15 minuti. / Scalda l'olio con cipolla e senape per 6 minuti e versalo nella zuppa con il limone. / [basmati] / Servi insieme.
+
+Dahl di lenticchie rosse al limone e pomodoro|in|PC|35||a|p125
+lenticchie_rosse 90, cipolle 60, zenzero 5, aglio 0.8, curry 4, pomodori 150, limoni 0.4, coriandolo 4, cannella 0.1, o12, naan 45, s2
+Rosola la cipolla nell'olio per 5 minuti, poi aglio, zenzero e curry. / Aggiungi lenticchie e quattro volumi d'acqua e cuoci 15 minuti. / Unisci pomodori, cannella e sale e cuoci altri 10 minuti. / Finisci con limone e coriandolo e servi con il naan.
+
+Curry autunnale di ceci e patate dolci|in|PC|30|||p117
+ceci 160, patate_dolci 150, zucchine 70, peperoni 60, cipolle 40, curry_rosso 8, zenzero 4, latte 120, farina 5, lime 0.3, coriandolo 3, burro 8, basmati 25, s1
+[basmati] / Cuoci la cipolla nel burro con curry e zenzero per 4 minuti. / Unisci patate dolci a cubetti e un bicchiere d'acqua e cuoci 10 minuti, poi zucchine e peperoni per altri 5. / Aggiungi ceci e latte mescolato alla farina e fai addensare. / Finisci con lime e coriandolo.
+
+Curry di lenticchie e ananas|in|PC|35||x|p42
+lenticchie_rosse 70, ananas 100, pelati 120, latte_cocco 80, cipolle 40, aglio 0.4, curry 4, dado 2, basmati 50, coriandolo 3, o5
+Rosola cipolla e aglio nell'olio per 5 minuti e unisci il curry. / Aggiungi lenticchie, pelati, ananas a pezzi, latte di cocco e 250 ml di brodo. / Cuoci 20 minuti, mescolando ogni tanto. / [basmati] / Servi con coriandolo.
+
+Pollo al curry e miele in teglia|in|C|45|f|b|w979
+petto_pollo 150, miele 10, curry 2, cipolle 60, peperoni 80, pomodori 80, zucchine 80, mandorle 12, patate 150, o10, s2
+[F200] / Mescola miele, curry, sale e metà olio e massaggia il pollo a pezzi. / Metti in teglia le patate a cubetti con il resto dell'olio e cuoci 15 minuti. / Aggiungi le altre verdure e il pollo e cuoci 22 minuti. / Completa con le mandorle.
+
+Curry di pollo e patate alla californiana|us|C|45||k|w523
+petto_pollo 130, patate 180, carote 60, cipolle 60, curry 5, paprika 1, cumino 0.5, latte_cocco 70, aglio 0.4, basmati 35, o8, s2
+Rosola cipolla e aglio nell'olio, poi il pollo a pezzi. / Unisci tutte le spezie e mescola un minuto. / Aggiungi patate e carote a tocchi, acqua a filo e latte di cocco e cuoci 25 minuti. / [basmati] / Servi insieme.
+
+Curry di pollo, pomodoro e spinaci|in|PC|35|r||p421
+petto_pollo 150, pomodori 200, spinaci 90, cipolle 70, curry 4, peperoncino 0.2, zenzero 3, basmati 65, yogurt_greco 30, o11, s2
+Rosola la cipolla nell'olio per 7 minuti con zenzero e curry. / Unisci pomodori e peperoncino, cuoci 10 minuti e frulla. / Rimetti sul fuoco con il pollo a cubetti e cuoci 12 minuti; aggiungi gli spinaci alla fine. / [basmati] / Servi con lo yogurt.
+
+Curry di melanzane e patate al cocco|in|C|45|f||p390
+melanzane 180, patate 180, pelati 130, latte_cocco 100, cipolle 60, aglio 0.5, garam_masala 1.5, curcuma 1, coriandolo_semi 1, basmati 45, o9, s2
+[F210] / Cuoci in teglia melanzane e patate a cubetti con metà olio per 25 minuti. / Rosola cipolla, aglio e spezie nell'olio rimasto, unisci pelati e latte di cocco e cuoci 10 minuti. / Aggiungi le verdure e insaporisci 5 minuti. / [basmati] / Servi insieme.
+
+Kadhi di ceci e pomodoro|in|PC|30|||w282
+farina_ceci 40, pomodori 150, cumino 1, senape 2, curcuma 0.5, peperoncino 0.2, coriandolo 4, basmati 55, piselli 80, o13, s2
+Scalda l'olio con il cumino, aggiungi la farina di ceci e tostala mescolando per 4 minuti. / Versa poco per volta 400 ml d'acqua, sempre mescolando con una frusta. / Unisci pomodori, senape, curcuma, peperoncino e sale e cuoci 14 minuti; aggiungi i piselli alla fine. / [basmati] / Servi con coriandolo.
+
+Zuppa di yogurt speziata con polpettine di ceci|in|PC|40||x|w490
+farina_ceci 50, yogurt 200, cipolle 40, curcuma 0.5, cumino 1, zenzero 3, aglio 0.4, senape 2, spinaci 50, basmati 40, coriandolo 3, o12, s2
+Mescola tre quarti della farina di ceci con spinaci tritati, sale e poca acqua e friggi piccole frittelle in metà olio. / Sbatti yogurt, farina rimasta, curcuma e 200 ml d'acqua e scalda a fuoco dolce, mescolando, per 10 minuti. / Rosola cipolla, aglio, zenzero, cumino e senape nell'olio rimasto e versali nella zuppa. / [basmati] / Aggiungi le frittelle e servi con coriandolo.
+
+Curry di pollo di casa|in|C|50||a|w663
+cosce_pollo 160, yogurt 50, cipolle 90, passata 60, aglio 0.6, zenzero 5, coriandolo_semi 1.5, cumino 1, garam_masala 1, paprika 1, cannella 0.2, basmati 65, o8, s2
+Marina il pollo con yogurt, metà spezie e sale. / Rosola le cipolle nell'olio finché sono scure, unisci aglio, zenzero e il resto delle spezie. / Aggiungi il pollo con la marinata, la passata e un bicchiere d'acqua, copri e cuoci 30 minuti. / [basmati] / Servi insieme.
+
+Riso saltato al curry con manzo e pollo|in|PC|30|||w982
+basmati 75, fettine_manzo 60, petto_pollo 60, germogli_soia 60, cipollotti 20, aglio 0.5, curry 4, soia 9, uova 1, olio_sesamo 4, o6
+Cuoci il riso e raffreddalo. / Rosola aglio e cipollotto nell'olio, poi pollo e manzo a pezzettini per 5 minuti. / Unisci il curry e il riso e salta 3 minuti con soia e olio di sesamo. / Aggiungi i germogli, scalda un minuto e servi con l'uovo al tegamino.
+
+Biryani di pesce e lenticchie|in|C|55|||w1226
+merluzzo 150, basmati 60, lenticchie_rosse 30, cipolle 80, pomodori 80, aglio 0.8, coriandolo_semi 1, cumino 1, curcuma 0.7, limoni 0.3, peperoncino 0.2, yogurt_greco 50, o12, s2
+Marina il pesce a pezzi con limone, aglio, spezie e sale. / Rosola le cipolle nell'olio finché sono dorate, unisci i pomodori e cuoci 5 minuti. / Aggiungi riso e lenticchie sciacquati e due volumi d'acqua, copri e cuoci 10 minuti. / Appoggia sopra il pesce, copri e cuoci altri 9 minuti. Servi con lo yogurt.
+
+Curry di lenticchie, patate e pomodoro|in|PC|40||a|w1933
+lenticchie_rosse 70, patate 170, pelati 130, alloro 0.2, curcuma 0.7, peperoncino 0.2, garam_masala 1.5, miele 3, burro 6, yogurt_greco 60, naan 30, o6, s2
+Cuoci le lenticchie con alloro e sale in tre volumi d'acqua per 15 minuti. / Rosola le patate a dadini in burro e olio per 12 minuti con curcuma e peperoncino. / Unisci i pelati, le lenticchie, il garam masala e il miele e cuoci 12 minuti. / Servi con yogurt e naan.
+
+Curry cremoso di verdure e anacardi|in|PC|35||x|w2012
+primo_sale 70, peperoni 100, carote 60, piselli 60, pomodori 130, anacardi 15, garam_masala 1.5, curcuma 0.5, burro 7, panna 25, basmati 50, s1, zenzero 3
+Rosola il formaggio a cubetti nel burro finché è dorato e toglilo. / Cuoci peperoni, carote e zenzero nella stessa padella per 7 minuti. / Frulla pomodori e anacardi e versali con le spezie; cuoci 12 minuti. / [basmati] / Unisci piselli, panna e formaggio, scalda e servi.
+
+Curry di mango e lenticchie|in|PC|35||x|w2023
+lenticchie_rosse 80, mango_surg 100, cipolle 50, zenzero 4, aglio 0.4, curcuma 0.7, garam_masala 1, cumino 1, senape 2, basmati 45, burro 10, yogurt_greco 40, s2
+Cuoci le lenticchie con curcuma e sale in tre volumi d'acqua per 16 minuti. / Rosola cipolla, zenzero, aglio e spezie nel burro per 7 minuti. / Unisci lenticchie e mango a cubetti e cuoci 6 minuti. / [basmati] / Servi con lo yogurt.
+
+Curry di patate e ceci al cocco|in|PC|35||a|w2780
+patate 180, ceci 150, latte_cocco 110, cipolle 50, aglio 0.5, curry 4, spinaci 60, basmati 30, lime 0.3, o6, s2
+Rosola cipolla e aglio nell'olio per 5 minuti e unisci il curry. / Aggiungi patate a cubetti, latte di cocco e un bicchiere d'acqua e cuoci 16 minuti. / Unisci ceci e spinaci e cuoci 5 minuti. / [basmati] / Finisci con lime e servi.
+
+Vellutata di zucca al curry|in|PC|30|r|k|w2833
+zucca 320, cipolle 60, dado 4, curry 2, noce_moscata 0.1, alloro 0.2, panna 40, semi_zucca 10, pane 70, o8, pepe 0.2
+Rosola la cipolla nell'olio per 6 minuti con il curry. / Unisci zucca a cubi, alloro e 350 ml di brodo e cuoci 18 minuti. / Togli l'alloro, frulla con panna e noce moscata. / Servi con semi di zucca e pane tostato.
+
+Sai bhaji, spinaci, lenticchie e verdure|in|PC|40||a|w3029
+lenticchie_rosse 65, spinaci 130, melanzane 80, patate 90, pomodori 90, zenzero 4, aglio 0.8, peperoncino 0.2, cumino 1, basmati 45, o12, s2, yogurt_greco 40
+Rosola aglio, zenzero, cumino e peperoncino nell'olio. / Unisci melanzane, patate e pomodori a dadini, poi lenticchie e tre volumi d'acqua e cuoci 20 minuti. / Aggiungi gli spinaci, cuoci 5 minuti e schiaccia grossolanamente. / [basmati] / Servi con lo yogurt.
+
+Curry goanese di gamberi|in|PC|25|||w3162
+gamberi 170, latte_cocco 90, cocco_rape 6, cipolle 50, peperoncino 0.4, curcuma 0.5, coriandolo_semi 1, lime 0.4, passata 40, basmati 75, o4, pepe 0.2, s1
+[basmati] / Rosola la cipolla nell'olio con cocco, curcuma, coriandolo e peperoncino per 5 minuti. / Unisci passata e latte di cocco e cuoci 6 minuti. / Aggiungi i gamberi, cuoci 3 minuti e finisci con il lime.
+
+Kofta di verdure in salsa di pomodoro|in|C|50||x|w3190
+patate 130, cavolfiore 90, carote 60, pane 25, maizena 12, cipolle 60, pomodori 160, garam_masala 1.5, cumino 0.5, peperoncino 0.2, yogurt_greco 40, basmati 40, o14, s2
+Lessa le patate e schiacciale con cavolfiore e carote grattugiati, pane sbriciolato, maizena e sale. / Forma polpettine e rosolale in due terzi dell'olio. / Rosola cipolla e spezie nell'olio rimasto, unisci i pomodori e cuoci 12 minuti. / [basmati] / Adagia le polpettine nella salsa, scalda e servi con lo yogurt.
+
+Tofu tandoori con naan|in|PC|40|f||w3525
+tofu 180, yogurt_greco 60, paprika 2, garam_masala 1.5, aglio 0.4, limoni 0.3, naan 80, cetrioli 80, cipolla_rossa 15, menta 2, o7, s2
+[tofu] / Mescola metà yogurt con spezie, aglio, limone, sale e olio e ricopri il tofu. / [F200] / Cuoci in teglia 22 minuti, girando a metà. / Servi nel naan con cetriolo, cipolla e yogurt alla menta.
+
+Curry di tonno e piselli|in|PC|20|||w3676
+tonno_nat 100, piselli 80, cipolle 50, latte 150, farina 6, curry 3, burro 9, basmati 75, limoni 0.2, s1
+[basmati] / Rosola la cipolla nel burro per 6 minuti, unisci farina e curry. / Versa il latte poco per volta e addensa mescolando. / Aggiungi piselli e tonno, cuoci 5 minuti, finisci con il limone e servi.
+
+Keema di manzo e piselli|in|PC|30||cb|w309
+macinato_manzo 120, piselli 70, cipolle 60, peperoni 50, curry 4, concentrato 12, dado 2, limoni 0.2, basmati 70, yogurt_greco 40, o4
+Rosola cipolla e peperone nell'olio, poi la carne finché è ben colorita. / Unisci curry e concentrato, poi 200 ml di brodo, e cuoci 12 minuti. / Aggiungi i piselli e cuoci 4 minuti. / [basmati] / Finisci con limone e servi con lo yogurt.
+
+Curry verde di pollo e porri|in|C|45|r|x|w1449
+petto_pollo 140, porri 120, peperoni 70, latte_cocco 110, coriandolo 10, zenzero 5, aglio 0.6, coriandolo_semi 2, peperoncino_fresco 4, lime 0.3, basmati 65, o5, s2
+Frulla coriandolo, zenzero, aglio, semi di coriandolo, peperoncino e lime con un cucchiaio d'olio. / Rosola porri e peperone nel resto dell'olio per 7 minuti. / Unisci la crema di erbe, il pollo a pezzi e il latte di cocco e cuoci 14 minuti. / [basmati] / Servi insieme.
+
+Pollo al coriandolo e yogurt|bd|C|45|r|x|p220
+petto_pollo 150, yogurt 90, coriandolo 15, zenzero 5, aglio 0.8, peperoncino_fresco 4, cipolle 80, garam_masala 1, cardamomo 0.2, cannella 0.2, zucchero 1, basmati 70, o9, s2
+Frulla yogurt, coriandolo, zenzero, aglio e peperoncino e marina il pollo a cubetti per 15 minuti. / Rosola le cipolle nell'olio con le spezie finché sono dorate. / Unisci il pollo con tutta la marinata, sale e zucchero e cuoci 16 minuti. / [basmati] / Servi insieme.
+
+Pollo allo zenzero e cumino|in|C|35|||p96
+petto_pollo 150, zenzero 8, aglio 0.4, cipolle 50, cumino 1, curcuma 1, peperoncino 0.2, pelati 130, concentrato 8, yogurt_greco 50, basmati 70, dado 1, o7
+Rosola il pollo a bocconi in metà olio e toglilo. / Cuoci cipolla, aglio e zenzero nell'olio rimasto, unisci spezie, pelati, concentrato e poco brodo e cuoci 10 minuti. / Rimetti il pollo per 7 minuti. / [basmati] / Fuori dal fuoco aggiungi lo yogurt e servi.
+
+Pollo semplice al curry e yogurt|in|PC|25||b|p274
+petto_pollo 140, cipolle 60, curry 3, yogurt_greco 70, mele 60, farina 4, dado 1, basmati 70, uvetta 8, o9
+[basmati] / Rosola cipolla e mela a dadini nell'olio per 6 minuti. / Unisci il pollo a cubetti, il curry e la farina e mescola 3 minuti. / Versa 120 ml di brodo e l'uvetta e cuoci 8 minuti. / Fuori dal fuoco aggiungi lo yogurt e servi.
+
+Chicken 65 al forno|in|C|35|f|x
+petto_pollo 150, yogurt_greco 30, farina_ceci 15, maizena 6, paprika 2, peperoncino 0.4, curcuma 0.3, zenzero 4, aglio 0.6, limoni 0.3, basmati 60, cipolla_rossa 20, o10, s2
+Mescola yogurt, spezie, zenzero, aglio, limone e sale e condisci il pollo a cubetti. / [F220] / Spolvera con farina di ceci e maizena, mescola, irrora con l'olio e cuoci 20 minuti, girando a metà. / [basmati] / Servi con cipolla e limone.
+
+Lamb rogan josh|in|C|90||ca
+agnello 180, yogurt 60, cipolle 80, passata 70, paprika 3, zenzero 6, aglio 0.6, cardamomo 0.3, cannella 0.3, chiodi_garofano 0.1, basmati 70, o5, s2
+Rosola l'agnello nell'olio e toglilo. / Cuoci cipolla e spezie intere per 8 minuti, poi aglio, zenzero e paprika. / Rimetti la carne con passata, yogurt aggiunto a cucchiaiate e un bicchiere d'acqua. / Copri e cuoci 1 ora a fuoco dolce, finché è tenera. / [basmati] / Servi insieme.
+
+Kati roll di pollo|in|P|25||x
+piadina 90, petto_pollo 120, uova 0.7, yogurt_greco 40, garam_masala 1.5, paprika 1, limoni 0.3, cipolla_rossa 25, cetrioli 50, menta 2, o6, s1
+Condisci il pollo a striscioline con metà yogurt, spezie, limone e sale e rosolalo nell'olio 7 minuti. / Versa l'uovo sbattuto in padella, appoggia sopra la piadina e cuoci finché aderisce. / Farcisci con pollo, cipolla, cetriolo e yogurt alla menta e arrotola.
+
+Egg curry|in|PC|30||c
+uova 2, cipolle 80, pelati 150, latte_cocco 50, aglio 0.5, zenzero 4, curry 3, garam_masala 1, basmati 65, coriandolo 3, o6, s2
+Rassoda le uova per 8 minuti e sbucciale. / Rosola la cipolla nell'olio per 8 minuti con aglio, zenzero e spezie. / Unisci pelati e latte di cocco e cuoci 12 minuti. / [basmati] / Scalda le uova a metà nella salsa e servi con coriandolo.
+
+Bombay sandwich con uovo|in|P|20||x
+pancarre 80, patate 100, cetrioli 50, pomodori 60, cipolla_rossa 10, uova 1, menta 3, coriandolo 5, lime 0.3, burro 8, emmental 15, s1
+Lessa la patata e l'uovo e affettali. / Trita menta, coriandolo e lime con il burro morbido. / Spalma il pane con il burro verde e farcisci con patata, uovo, cetriolo, pomodoro, cipolla e formaggio. / Tosta in padella 3 minuti per lato.
+
+Insalata tiepida di ceci e mango|in|P|15||x
+ceci 200, mango 100, cetrioli 80, cipolla_rossa 15, curry 1.5, yogurt_greco 60, lime 0.4, coriandolo 4, naan 60, o9, s1
+Scalda i ceci in padella con l'olio e il curry per 5 minuti. / Taglia a cubetti mango, cetriolo e cipolla. / Mescola yogurt, lime e sale. / Unisci tutto con il coriandolo e servi con il naan.

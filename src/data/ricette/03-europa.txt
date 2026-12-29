@@ -1,0 +1,355 @@
+Fricassea di pollo all'alsaziana|fr|C|55||k|w72
+cosce_pollo 170, funghi 90, bacon 20, cipolle 60, aglio 0.4, vino_rosso 80, farina 6, burro 6, timo 0.5, alloro 0.2, patate 180, o4, sp
+Rosola il bacon con l'olio, poi dora il pollo 4 minuti per lato e togli tutto. / Nel fondo cuoci cipolla, aglio e funghi per 8 minuti, poi unisci burro e farina. / Sfuma con il vino, aggiungi erbe, pollo, bacon e poca acqua e cuoci coperto 30 minuti. / Servi con patate lesse.
+
+Zuppa di pesce all'alsaziana|fr|C|40||x|w73
+merluzzo 100, trota 80, scalogno 25, vino_bianco 60, panna 40, burro 8, farina 6, patate 150, dado 3, prezzemolo 4, pane 50, pepe 0.2
+Appassisci lo scalogno nel burro, unisci la farina e poi vino e 300 ml di brodo. / Aggiungi le patate a cubetti e cuoci 15 minuti. / Unisci il pesce a pezzi e cuoci 6 minuti a fuoco dolce. / Finisci con panna e prezzemolo e servi con crostini.
+
+Cassoulet veloce|fr|C|60|f|k|w575
+fagioli_cannellini 240, salsiccia 80, cosce_pollo 90, cipolle 50, carote 40, passata 60, aglio 0.8, pangrattato 12, timo 0.5, alloro 0.2, o6, sp
+Rosola salsiccia a pezzi e pollo nell'olio per 8 minuti e mettili da parte. / Nel fondo cuoci cipolla, carota e aglio, unisci passata, erbe, fagioli e un bicchiere d'acqua e cuoci 10 minuti. / [F190] / Versa tutto in pirofila, copri con il pangrattato e cuoci 30 minuti, finché si forma la crosta.
+
+Coq au vin|fr|C|65||ck|w873
+cosce_pollo 180, vino_rosso 120, funghi 80, carote 60, cipolle 60, bacon 15, farina 6, aglio 0.4, timo 0.5, burro 5, pane 80, o5, sp
+Infarina il pollo con sale e pepe. / Rosola il bacon, poi il pollo nell'olio finché è ben dorato. / Aggiungi verdure e aglio e cuoci 6 minuti, versa il vino e il timo e fai sobbollire coperto 40 minuti. / Lucida la salsa con il burro e servi con il pane.
+
+Stroganoff di funghi con tagliatelle|fr|PC|25|||p190
+tagliatelle 80, funghi 180, cipolle 40, aglio 0.4, burro 8, farina 4, senape 4, paprika_aff 1, formaggio_fresco 40, prezzemolo 4, dado 2, sp
+Rosola i funghi nel burro a fuoco vivo per 7 minuti, unisci cipolla e aglio e cuoci altri 4. / Stempera farina, senape e paprika in 150 ml di brodo e versale sui funghi. / Unisci il formaggio e addensa 2 minuti. / [pasta] / Condisci e completa con prezzemolo.
+
+Zuppa di cipolle gratinata|fr|C|60|f|ck|p250
+cipolle 300, burro 12, farina 5, vino_bianco 30, dado 5, baguette 60, emmental 50, timo 0.5, alloro 0.2, pepe 0.2
+Affetta sottili le cipolle e cuocile nel burro a fuoco dolce per 35 minuti, finché sono color miele. / Unisci farina, sfuma con il vino e aggiungi 400 ml di brodo, timo e alloro; cuoci 12 minuti. / [F220] / Versa in ciotole da forno, copri con pane e formaggio e gratina 8 minuti.
+
+Gratin di patate e prosciutto|fr|C|60|f|k|w2762
+patate 260, panna 60, latte 60, emmental 35, prosciutto_cotto 50, aglio 0.4, noce_moscata 0.2, insalata 50, sp
+[F190] / Affetta le patate sottilissime e scaldale 8 minuti in latte e panna con aglio, noce moscata, sale e pepe. / Alternale in pirofila con prosciutto e formaggio. / Cuoci 40 minuti, finché sono morbide e dorate. / Servi con l'insalata.
+
+Tartiflette|fr|C|50|f|k|w3542
+patate 260, bacon 35, cipolle 70, vino_bianco 25, brie 70, insalata 50, burro 5, pepe 0.2
+Lessa le patate 18 minuti, sbucciale e tagliale a fette. / Rosola bacon e cipolla nel burro per 8 minuti e sfuma con il vino. / [F200] / Alterna patate e condimento in pirofila e copri con il formaggio a fette, crosta verso l'alto. / Cuoci 18 minuti e servi con l'insalata.
+
+Quiche al formaggio e noce moscata|fr|PC|50|f|c|w2851
+brisee 58, uova 1.2, panna 50, latte 30, emmental 45, noce_moscata 0.2, valeriana 40, pepe 0.2
+[F190] / Fodera uno stampo con la brisée e bucherella il fondo. / Sbatti uova, panna, latte, noce moscata e pepe. / Distribuisci il formaggio, versa il composto e cuoci 35 minuti. / Lascia intiepidire e servi con la valeriana.
+
+Ratatouille con uovo e pane|fr|PC|45||ca|w2890
+melanzane 130, zucchine 130, peperoni 90, pomodori 160, cipolle 60, aglio 0.7, erbe_provenza 1, o16, uova 1.5, pane 80, s2
+Rosola separatamente melanzane, zucchine e peperoni a cubi in poco olio, 5 minuti ciascuno. / Appassisci cipolla e aglio, unisci i pomodori e le erbe e cuoci 10 minuti. / Rimetti tutte le verdure e cuoci coperto 15 minuti. / Servi con l'uovo al tegamino e il pane.
+
+Bouillabaisse di casa|fr|C|45||x|w413
+merluzzo 90, misto_mare 90, gamberi 50, pelati 120, finocchi 70, patate 120, cipolle 40, aglio 0.7, zafferano 0.05, arance 20, dado 3, baguette 60, o12
+Appassisci cipolla, finocchio e aglio nell'olio per 8 minuti. / Unisci pelati, scorza d'arancia, zafferano, patate e 400 ml di brodo e cuoci 18 minuti. / Aggiungi mare e gamberi, poi il merluzzo, e cuoci 7 minuti. / Servi con baguette tostata strofinata d'aglio.
+
+Croque monsieur|fr|P|20|f|ck|w950
+pancarre 66, prosciutto_cotto 50, emmental 45, latte 60, farina 6, burro 8, senape 4, noce_moscata 0.1, insalata 50
+[F210] / Prepara una besciamella con burro, farina e latte e profumala con noce moscata. / Spalma il pane di senape e farciscilo con prosciutto e metà formaggio. / Copri con besciamella e formaggio e cuoci 10 minuti. / Servi con l'insalata.
+
+Flammkuchen|fr|PC|25|f|c|p398
+pasta_pizza 130, bacon 40, cipolle 60, yogurt_greco 50, formaggio_fresco 30, insalata 40, pepe 0.2, noce_moscata 0.1
+[F250] / Stendi l'impasto sottilissimo su carta forno. / Spalma yogurt e formaggio mescolati con pepe e noce moscata. / Copri con cipolla a velo e bacon a listarelle e cuoci 11 minuti, finché i bordi sono bruniti. / Servi con l'insalata.
+
+Insalata nizzarda|fr|PC|25||c|w2416
+tonno 80, uova 1, patate 140, fagiolini 100, pomodorini 100, olive 20, acciughe 6, lattuga 50, senape 4, aceto 4, o14, pepe 0.2
+Lessa le patate a cubetti 10 minuti; aggiungi i fagiolini e cuoci altri 7 minuti. / Rassoda l'uovo per 9 minuti. / Emulsiona senape, aceto e olio. / Componi il piatto con lattuga, verdure tiepide, tonno, uovo, olive e acciughe e condisci.
+
+Boeuf bourguignon|fr|C|150||cka|w389
+spezzatino_manzo 170, vino_rosso 130, carote 70, funghi 70, cipolle 60, bacon 15, farina 5, concentrato 5, aglio 0.4, timo 0.5, alloro 0.2, patate 200, o6, sp
+Asciuga la carne, infarinala e rosolala nell'olio a piccole porzioni con il bacon. / Unisci cipolla, carote e aglio, poi concentrato, vino, erbe e acqua a coprire. / Fai sobbollire coperto 2 ore, aggiungendo i funghi rosolati negli ultimi 20 minuti. / Servi con patate lesse. Il giorno dopo è ancora più buono.
+
+Pollo alla normanna con mele|fr|C|35||
+petto_pollo 150, mele 120, cipolle 50, panna 50, senape 5, burro 8, dado 2, basmati 60, timo 0.5, sp
+Rosola il pollo nel burro 4 minuti per lato e toglilo. / Nella stessa padella cuoci cipolla e mele a spicchi per 6 minuti. / Unisci 100 ml di brodo, senape, panna e timo, rimetti il pollo e cuoci 8 minuti. / [basmati] / Servi insieme.
+
+Omelette soufflé alle erbe con insalata|fr|PC|15||x
+uova 2.5, emmental 30, erba_cipollina 3, burro 8, valeriana 50, pane 70, o5, sp
+Monta gli albumi a neve e incorporali ai tuorli sbattuti con erba cipollina, sale e pepe. / Cuoci nel burro a fuoco dolce, coperto, per 5 minuti. / Aggiungi il formaggio, ripiega e servi subito con insalata e pane.
+
+Vichyssoise tiepida con uovo|fr|PC|35|r|
+patate 200, porri 150, latte 100, panna 30, dado 4, burro 8, uova 1, erba_cipollina 2, pane 50, pepe 0.2
+Appassisci i porri nel burro per 8 minuti senza farli colorire. / Aggiungi patate e 350 ml di brodo e cuoci 20 minuti. / Unisci latte e panna e frulla. / Servi tiepida o fredda con uovo sodo, erba cipollina e pane tostato.
+
+Lenticchie alla francese con caprino|fr|PC|35|||
+lenticchie 75, carote 60, scalogno 25, caprino 55, noci 12, senape 5, aceto 5, valeriana 40, o12, sp
+Cuoci le lenticchie con la carota a dadini in acqua per 25 minuti e salale alla fine. / Emulsiona senape, aceto, olio e scalogno tritato. / Condisci le lenticchie tiepide. / Servi con valeriana, caprino e noci.
+
+Spezzatino alla birra delle Fiandre|be|C|130||cka|w3393
+spezzatino_manzo 170, birra 180, cipolle 120, pane 25, senape 8, farina 5, timo 0.5, alloro 0.2, zucchero_canna 3, patatine 150, burro 8, sp
+Infarina la carne e rosolala nel burro; toglila e dora le cipolle per 10 minuti. / Rimetti la carne, versa la birra, unisci erbe e zucchero e copri con il pane spalmato di senape. / Cuoci coperto a fuoco dolcissimo per 1 ora e 45 minuti, mescolando a metà. / Servi con le patatine al forno.
+
+Waterzooi di pesce|be|C|35|||w3790
+merluzzo 170, porri 90, carote 70, patate 180, panna 50, uova 0.4, burro 8, dado 4, alloro 0.2, prezzemolo 3, pepe 0.2
+Appassisci porro e carote a bastoncini nel burro. / Unisci patate a cubetti, alloro e 400 ml di brodo e cuoci 15 minuti. / Aggiungi il pesce e cuoci 7 minuti. / Fuori dal fuoco lega con panna e tuorlo sbattuti e servi con prezzemolo.
+
+Stoemp di carote con salsiccia|be|C|35||k|p267
+patate 230, carote 130, salsiccia 110, latte 40, burro 8, noce_moscata 0.2, senape 5, sp
+Lessa patate e carote a pezzi in acqua salata per 20 minuti. / Rosola la salsiccia bucherellata per 15 minuti. / Schiaccia le verdure lasciandole un po' rustiche con latte, burro e noce moscata. / Servi con la salsiccia e la senape.
+
+Cozze e patatine|be|C|25||c|w2234
+cozze 700, patatine 180, cipolle 50, sedano 40, vino_bianco 60, burro 10, prezzemolo 5, maionese 12, pepe 0.2
+Cuoci le patatine in forno o friggitrice ad aria come da confezione. / Pulisci bene le cozze. / Appassisci cipolla e sedano nel burro, aggiungi cozze e vino e copri a fuoco vivo 5 minuti, finché si aprono. / Scarta quelle chiuse e servi con prezzemolo, patatine e maionese.
+
+Hutspot con prosciutto|nl|C|35||k|w1645
+patate 230, carote 150, cipolle 80, prosciutto_cotto 80, emmental 25, burro 8, sp
+Lessa patate, carote e cipolle a pezzi in acqua salata per 22 minuti. / Scola e schiaccia grossolanamente con burro e formaggio. / Unisci il prosciutto rosolato a cubetti e pepa.
+
+Zuppa olandese di piselli|nl|C|40||ka|w1174
+piselli 220, patate 130, carote 50, porri 50, sedano_rapa 60, wurstel 60, pane_segale 45, dado 4, o6, pepe 0.2
+Rosola porro, carota e sedano rapa a dadini nell'olio. / Unisci patate, piselli e 450 ml di brodo e cuoci 25 minuti. / Schiaccia una parte per addensare. / Aggiungi i würstel a rondelle, scalda 3 minuti e servi con il pane di segale.
+
+Älplermagronen|ch|C|35||k|p410
+penne 65, patate 110, cipolle 90, bacon 20, emmental 45, latte 80, mele 100, burro 5, pepe 0.2
+Lessa insieme patate a cubetti e pasta in acqua salata, aggiungendo la pasta quando le patate sono a metà cottura. / Rosola bacon e cipolle nel burro per 12 minuti. / Scola, mescola con latte e formaggio finché fila e copri con cipolle e bacon. / Servi con la mela cotta in padella con un goccio d'acqua per 6 minuti.
+
+Sminuzzato alla zurighese con rösti|ch|C|45||c|p73
+fettine_manzo 140, funghi 90, cipolle 40, vino_bianco 50, panna 50, farina 4, patate 230, burro 12, prezzemolo 4, sp
+Lessa le patate 12 minuti, sbucciale, grattugiale e compatta un disco in padella con metà burro: 8 minuti per lato. / Rosola la carne a striscioline nel burro rimasto 2 minuti e toglila. / Cuoci cipolla e funghi 6 minuti, spolvera di farina, sfuma con il vino e aggiungi la panna. / Rimetti la carne, scalda e servi con i rösti e il prezzemolo.
+
+Rösti con uovo e formaggio|ch|PC|35||c|p364
+patate 280, uova 1, emmental 30, burro 14, cetriolini 20, valeriana 40, sp
+Lessa le patate 12 minuti, falle raffreddare e grattugiale. / Sala, pepa e compatta un disco nel burro caldo: cuoci 9 minuti per lato, finché è croccante. / Copri con il formaggio, aggiungi l'uovo al tegamino e servi con cetriolini e valeriana.
+
+Fonduta con pane, patate e verdure|ch|C|30||ck|w1251
+emmental 60, fontina 50, vino_bianco 60, maizena 4, aglio 0.3, pane 90, patate 120, broccoli 100, cetriolini 20, noce_moscata 0.1
+Lessa patate e broccoli a bocconi. / Strofina un pentolino con l'aglio, scalda il vino e unisci i formaggi grattugiati mescolati alla maizena, poco per volta. / Mescola a fuoco dolce finché è liscia e profuma con noce moscata. / Intingi pane e verdure.
+
+Polpette svedesi con purè|se|C|45||cb|w3452
+macinato_misto 130, pangrattato 12, latte 60, cipolle 30, uova 0.3, panna 40, farina 4, dado 2, patate 200, burro 10, mirtilli_rossi 12, noce_moscata 0.1, sp
+Impasta carne, pangrattato bagnato con metà latte, cipolla grattugiata e uovo. / Forma polpettine e rosolale in metà burro per 10 minuti. / Nel fondo sciogli la farina, aggiungi 120 ml di brodo e panna e addensa. / Prepara il purè con patate lesse, latte e burro rimasti e servi con i mirtilli rossi.
+
+Zuppa di salmone finlandese|fi|PC|30||c|p38
+salmone 130, patate 180, carote 50, porri 70, panna 50, burro 6, dado 4, aneto 2, pane_segale 45, pepe 0.2
+Appassisci il porro nel burro per 5 minuti. / Unisci patate e carote a cubetti e 400 ml di brodo e cuoci 14 minuti. / Aggiungi il salmone a cubi e la panna e cuoci 5 minuti senza far bollire forte. / Completa con aneto e servi con il pane.
+
+Würstel alla Stroganoff|se|C|25||bk|p135
+wurstel 110, cipolle 50, concentrato 15, panna 50, latte 40, senape 5, soia 5, basmati 75, o4
+[basmati] / Taglia i würstel a bastoncini e rosolali con la cipolla nell'olio per 8 minuti. / Aggiungi il concentrato e cuoci un minuto. / Unisci panna, latte, senape e soia, fai sobbollire 5 minuti e servi con il riso.
+
+Kroppkakor di patate e pancetta|se|C|60||x|w1849
+patate 260, farina 45, uova 0.3, pancetta 30, prosciutto_cotto 25, cipolle 40, burro 8, mirtilli_rossi 12, sp
+Lessa le patate, schiacciale e impastale con uovo, farina e sale. / Rosola pancetta, prosciutto e cipolla e fai raffreddare. / Forma delle palline con il ripieno al centro. / Lessale in acqua salata finché vengono a galla, più altri 4 minuti, e servi con burro fuso e mirtilli rossi.
+
+Smørrebrød al salmone e uovo|dk|P|15||c
+pane_segale 90, salmone_affumicato 60, uova 1, formaggio_fresco 30, cetrioli 60, ravanelli 25, aneto 1, limoni 0.15, pepe 0.2
+Rassoda l'uovo per 9 minuti. / Spalma il pane con il formaggio. / Copri una fetta con salmone, cetriolo e aneto e l'altra con uovo e ravanelli. / Completa con limone e pepe.
+
+Frikadeller danesi con cavolo viola|dk|C|40||
+macinato_misto 130, pane 25, uova 0.4, cipolle 30, cavolo_viola 150, mele 50, aceto_mele 6, patate 160, burro 10, senape 4, sp
+Impasta carne, pane ammollato, uovo, cipolla grattugiata, senape, sale e pepe. / Stufa il cavolo a striscioline con mela, aceto e mezzo bicchiere d'acqua per 25 minuti. / Rosola le polpette schiacciate nel burro 5 minuti per lato. / Servi con patate lesse.
+
+Insalata danese di patate e aringa finta|dk|PC|30||x
+sgombro 100, patate 200, barbabietola 100, cetriolini 20, cipolla_rossa 15, yogurt_greco 60, senape 4, aneto 1, pane_segale 35, pepe 0.2
+Lessa le patate a cubetti per 12 minuti. / Mescola yogurt, senape, aneto e un cucchiaio di acqua dei cetriolini. / Unisci patate, barbabietola, cipolla e cetriolini. / Aggiungi lo sgombro sgocciolato a pezzi e servi con il pane.
+
+Cullen skink|gb|PC|35||ck|w975
+merluzzo 130, salmone_affumicato 30, patate 200, porri 80, latte 220, burro 8, alloro 0.2, prezzemolo 3, pane 45, pepe 0.2
+Cuoci il merluzzo nel latte con l'alloro per 7 minuti; tieni il latte e sfalda il pesce. / Appassisci il porro nel burro, unisci patate a cubetti e un bicchiere d'acqua e cuoci 14 minuti. / Schiaccia una parte delle patate, versa il latte e aggiungi pesce e salmone affumicato. / Scalda, pepa e servi con prezzemolo e pane.
+
+Irish stew|ie|C|90||cka|w1708
+agnello 170, patate 260, carote 90, cipolle 80, timo 0.5, prezzemolo 4, dado 3, sp
+Disponi in pentola a strati patate, cipolle, carote e carne, iniziando e finendo con le patate, con timo, sale e pepe. / Versa 400 ml di brodo, copri e fai sobbollire a fuoco bassissimo per 1 ora e 20 minuti. / Servi con prezzemolo tritato.
+
+Coddle di Dublino|ie|C|55||k|w851
+salsiccia 110, bacon 30, patate 260, cipolle 90, dado 3, prezzemolo 5, pane 30, pepe 0.2
+Rosola salsicce e bacon a pezzi in pentola per 6 minuti. / Aggiungi cipolle a fette spesse e patate a pezzi. / Versa 350 ml di brodo, copri e cuoci 40 minuti a fuoco dolce. / Completa con molto prezzemolo e servi con il pane.
+
+Shepherd's pie|gb|C|60|f|ckb|w3144
+macinato_agnello 110, patate 260, carote 60, piselli 40, cipolle 50, farina 4, worcester 5, dado 2, latte 40, burro 8, cheddar 15, sp
+Rosola cipolla, carota e carne per 8 minuti. / Unisci farina, Worcester, piselli e 150 ml di brodo e cuoci 12 minuti. / Prepara un purè con patate lesse, latte e burro. / [F200] / Versa la carne in pirofila, copri con il purè rigato con la forchetta e il formaggio e cuoci 22 minuti.
+
+Cottage pie di lenticchie|gb|C|55|f|a
+lenticchie_scatola 180, patate 230, carote 70, sedano 40, cipolle 50, concentrato 12, funghi 60, soia 5, cheddar 20, burro 6, latte 30, o6, sp
+Rosola cipolla, carota, sedano e funghi tritati nell'olio per 10 minuti. / Unisci concentrato, soia, lenticchie e un bicchiere d'acqua e cuoci 10 minuti. / Copri con il purè di patate, latte e burro. / [F200] / Aggiungi il formaggio e cuoci 20 minuti.
+
+Scouse di Liverpool|gb|C|55||k|p134
+macinato_manzo 120, patate 230, carote 90, cipolle 60, cavolo_viola 60, aceto 5, alloro 0.2, worcester 5, dado 3, o4, pepe 0.2
+Rosola cipolla e carne nell'olio. / Aggiungi patate, carote, alloro, Worcester e 400 ml di brodo e cuoci 35 minuti, finché le patate si disfano in parte. / Affetta sottile il cavolo e condiscilo con l'aceto. / Servi lo stufato con il cavolo.
+
+Fish and chips al forno|gb|C|45|f|cb|w1225
+merluzzo 170, patate 250, farina 15, uova 0.5, panko 25, piselli 90, limoni 0.25, menta 1, maionese 12, o14, s2
+[F220] / Asciuga le patate a bastoncini, condiscile con metà olio e cuocile 35 minuti, girandole. / Passa il pesce in farina, uovo e panko, ungilo e cuocilo negli ultimi 18 minuti. / Lessa i piselli e schiacciali con la menta. / Servi con limone e maionese.
+
+Cavolfiore al formaggio con pancetta|gb|C|45|f|k|w578
+cavolfiore 300, latte 160, burro 10, farina 12, cheddar 40, senape 4, pancetta 25, pangrattato 8, pane 50, noce_moscata 0.1
+Lessa il cavolfiore a cimette per 6 minuti. / Prepara una besciamella con burro, farina e latte e unisci senape, noce moscata e quasi tutto il formaggio. / [F200] / Mescola in pirofila con la pancetta rosolata, copri con pangrattato e formaggio e cuoci 22 minuti. / Servi con il pane.
+
+Kedgeree|gb|PC|30||c|w1797
+basmati 75, merluzzo 80, salmone_affumicato 30, uova 1, cipolle 50, piselli 40, curry 3, burro 10, prezzemolo 4, limoni 0.25, s1
+[basmati] / Rassoda l'uovo per 9 minuti. / Rosola cipolla e curry nel burro per 6 minuti, unisci il merluzzo a cubetti e cuoci 5 minuti. / Aggiungi riso, piselli e salmone e scalda. / Servi con uovo a spicchi, prezzemolo e limone.
+
+Fish pie|gb|C|60|f|k|w1227
+salmone 70, merluzzo 70, gamberi 40, patate 240, latte 140, panna 20, burro 12, farina 10, porri 50, emmental 20, alloro 0.2, noce_moscata 0.1, sp
+Cuoci i pesci nel latte con l'alloro per 6 minuti e tieni il latte. / Appassisci il porro in metà burro, unisci farina, latte filtrato e panna e addensa. / Unisci pesci a pezzi e gamberi in pirofila. / Copri con il purè fatto con patate lesse, burro e noce moscata, poi con il formaggio. / [F200] / Cuoci 25 minuti.
+
+Pasticcio di manzo e birra|gb|C|130|f|cka|w3356
+spezzatino_manzo 150, birra 120, cipolle 60, carote 60, funghi 60, farina 6, worcester 6, senape 3, timo 0.5, alloro 0.2, sfoglia 55, uova 0.1, dado 2, o6, sp
+Infarina e rosola la carne nell'olio, poi aggiungi cipolla, carota e funghi. / Unisci birra, Worcester, senape, erbe e 100 ml di brodo e cuoci coperto 1 ora e 30. / [F200] / Trasferisci in pirofila, copri con la sfoglia, incidila e spennella con l'uovo. / Cuoci 25 minuti.
+
+Colazione inglese a cena|gb|C|25||ck|p180
+uova 2, salsiccia 60, bacon 20, fagioli_cannellini 100, passata 50, pomodori 100, funghi 80, pane 60, o4, worcester 3
+Rosola salsiccia e bacon, poi nella stessa padella funghi e pomodori a metà. / Scalda i fagioli con passata e Worcester per 8 minuti. / Cuoci le uova e servi tutto con il pane tostato.
+
+Bangers and mash con salsa alle cipolle|gb|C|40||ck|w246
+salsiccia 120, patate 250, cipolle 100, farina 4, dado 2, worcester 4, latte 40, burro 10, senape 4, sp
+Rosola le salsicce a fuoco medio per 18 minuti e toglile. / Nel fondo cuoci le cipolle affettate 12 minuti, unisci farina, Worcester e 150 ml di brodo e addensa. / Prepara il purè con patate, latte e burro. / Servi con salsa e senape.
+
+Jacket potato con tonno e mais|gb|PC|60|f|b|w204
+patate 320, tonno 70, mais 60, yogurt_greco 40, maionese 8, cipollotti 10, cheddar 20, burro 5, sp
+[F200] / Lava le patate, bucale, ungile e cuocile intere 55 minuti. / Mescola tonno, mais, yogurt, maionese e cipollotto. / Apri le patate, aggiungi burro, sale e pepe, farciscile e completa con il formaggio.
+
+Coronation chicken in panino|gb|P|20|||w902
+petto_pollo 120, yogurt_greco 50, maionese 10, curry 2, uvetta 10, mango 50, mandorle 8, lattuga 40, ciabatta 100, s1
+Lessa il pollo per 12 minuti, fallo raffreddare e sfilaccialo. / Mescola yogurt, maionese e curry e unisci pollo, uvetta, mango a cubetti e mandorle. / Farcisci il pane con lattuga e pollo.
+
+Pollo alla paprika con gnocchetti|hu|C|50||ck|w2571
+cosce_pollo 170, cipolle 90, peperoni 50, paprika 5, yogurt_greco 60, farina 60, uova 0.6, o10, prezzemolo 3, s2
+Appassisci le cipolle nell'olio per 8 minuti, togli dal fuoco e unisci la paprika. / Aggiungi pollo, peperone e un bicchiere d'acqua e cuoci coperto 35 minuti. / Mescola farina, uovo, sale e poca acqua in una pastella densa e falla cadere a pezzetti in acqua bollente; scola quando viene a galla. / Fuori dal fuoco lega la salsa con lo yogurt e servi con gli gnocchetti.
+
+Gulasch di manzo|hu|C|120||cka|w1428
+spezzatino_manzo 170, cipolle 150, paprika 6, concentrato 10, patate 200, peperoni 60, aglio 0.5, cumino 0.5, alloro 0.2, aceto 3, o10, s2
+Cuoci le cipolle nell'olio per 12 minuti. / Fuori dal fuoco unisci paprika, cumino e aglio, poi carne, concentrato, aceto e acqua a filo. / Copri e cuoci 1 ora e 15 a fuoco dolce. / Aggiungi patate e peperone a pezzi e cuoci 25 minuti.
+
+Zuppa di gulasch veloce|hu|C|50||k|w1429
+macinato_manzo 110, patate 180, cipolle 80, paprika 4, peperoni 60, passata 80, cumino 0.5, origano 0.5, dado 4, pane 50, o6
+Rosola carne e cipolla nell'olio, poi unisci paprika e cumino fuori dal fuoco. / Aggiungi patate a cubetti, peperone, passata, origano e 500 ml di brodo. / Cuoci 30 minuti e servi con il pane.
+
+Gulasch di Szeged con crauti|hu|C|80||ka|w3500
+spezzatino_maiale 150, crauti 180, cipolle 70, concentrato 10, paprika 3, aglio 0.4, alloro 0.2, yogurt_greco 50, patate 180, o6, pepe 0.2
+Rosola la carne nell'olio e toglila. / Appassisci cipolla e aglio, unisci paprika, concentrato, alloro e carne con un bicchiere d'acqua e cuoci 40 minuti. / Aggiungi i crauti sciacquati e cuoci 25 minuti. / Servi con patate lesse e yogurt.
+
+Rakott krumpli|hu|C|55|f|k|w2756
+patate 250, uova 1.5, salame_piccante 30, yogurt_greco 90, burro 6, pangrattato 6, paprika 1, cetriolini 20, s2
+Lessa le patate 18 minuti e rassoda le uova per 9 minuti; affetta tutto. / [F190] / Alterna in pirofila patate, uova, salame e yogurt salato. / Copri con pangrattato, paprika e burro e cuoci 25 minuti. / Servi con i cetriolini.
+
+Bigos di verza e crauti|pl|C|80||cka|w349
+crauti 130, verza 120, salsiccia 70, spezzatino_maiale 70, bacon 15, funghi_secchi 4, cipolle 40, mele 50, alloro 0.2, pane_segale 50, o4, pepe 0.2
+Ammolla i funghi in acqua calda. / Rosola bacon, salsiccia e carne nell'olio, poi la cipolla. / Unisci verza a striscioline, crauti sciacquati, mela, funghi con la loro acqua filtrata e alloro. / Copri e cuoci 1 ora a fuoco dolce, aggiungendo acqua se serve. Servi con il pane.
+
+Pierogi alle patate e ricotta|pl|C|60||c|w2672
+farina 75, patate 130, ricotta 50, cipolle 70, burro 12, bacon 15, yogurt_greco 30, sp
+Impasta farina, sale e acqua tiepida fino a un panetto morbido e fallo riposare 20 minuti. / Mescola patate lesse schiacciate, ricotta e metà cipolla rosolata. / Stendi la pasta sottile, ricava dischi, farcisci e chiudi bene. / Lessa finché vengono a galla, più 3 minuti, e condisci con burro, bacon e il resto della cipolla. Servi con lo yogurt.
+
+Zuppa polacca ai cetriolini|pl|PC|45||x|w3889
+ali_pollo 120, patate 170, carote 70, sedano_rapa 50, porri 50, cetriolini 60, panna 20, aneto 1, alloro 0.2, burro 5, pane 40, sp
+Copri il pollo di acqua fredda con alloro, sale e pepe e cuoci 25 minuti; spolpalo. / Aggiungi al brodo le verdure a cubetti e cuoci 15 minuti. / Grattugia i cetriolini, rosolali nel burro e uniscili con pollo e panna. / Completa con aneto e servi con il pane.
+
+Placki di patate con salmone|pl|PC|30||
+patate 240, cipolle 30, uova 0.6, farina 12, yogurt_greco 60, salmone_affumicato 50, erba_cipollina 2, o14, s1
+Grattugia patate e cipolla e strizzale benissimo in un canovaccio. / Unisci uovo, farina e sale. / Friggi piccole frittelle nell'olio 4 minuti per lato. / Servi con yogurt, salmone ed erba cipollina.
+
+Borsch ucraino|ua|PC|55||cka|w409
+barbabietola 150, patate 130, cavolo_cappuccio 90, carote 50, cipolle 50, fagioli_cannellini 80, concentrato 10, aceto_mele 5, dado 4, aneto 1, yogurt_greco 50, pane_segale 50, o8
+Rosola cipolla e carota nell'olio, poi unisci concentrato e barbabietola a bastoncini con l'aceto. / Aggiungi patate, cavolo e 600 ml di brodo e cuoci 25 minuti. / Unisci i fagioli e scalda. / Servi con yogurt, aneto e pane di segale.
+
+Varenyky ai funghi|ua|C|60||x|p209
+farina 75, patate 130, funghi 90, cipolle 60, burro 12, yogurt_greco 40, aneto 1, sp
+Impasta farina, sale e acqua tiepida e fai riposare 20 minuti. / Rosola cipolla e funghi tritati in metà burro finché sono asciutti e mescolali alle patate lesse schiacciate. / Farcisci dischetti di pasta, chiudili bene e lessali finché vengono a galla, più 3 minuti. / Servi con burro, yogurt e aneto.
+
+Zuppa di cavolo kapusniak|ua|PC|50||a|w3718
+crauti 100, patate 160, carote 60, sedano 40, cipolle 50, pancetta 25, aglio 0.4, alloro 0.2, dado 4, pane 60, o4, pepe 0.2
+Rosola pancetta, cipolla, aglio, sedano e carote nell'olio. / Unisci patate, alloro e 550 ml di brodo e cuoci 15 minuti. / Aggiungi i crauti sciacquati e cuoci altri 15 minuti. / Servi con il pane.
+
+Borsch freddo lituano|lt|P|25||ca|p48
+kefir 300, barbabietola 160, cetrioli 100, uova 1, patate 220, ravanelli 25, aneto 2, erba_cipollina 2, burro 5, s2
+Grattugia barbabietole e cetriolo e mescolali con kefir, erbe, ravanelli e sale. / Raffredda in frigo. / Lessa le patate e l'uovo. / Servi la zuppa fredda con l'uovo e le patate calde al burro a parte.
+
+Cotolette Pozharsky|ru|C|40||cb|p303
+macinato_pollo 150, pane 55, latte 30, burro 14, uova 0.4, cipolle 25, patate 160, cetrioli 80, yogurt_greco 30, o4, sp
+Riduci il pane in briciole e bagnane un terzo con il latte. / Impasta pollo, pane bagnato, cipolla grattugiata e metà del burro freddo a dadini. / Forma cotolette, passale nell'uovo e nelle briciole e cuocile nel burro e olio 6 minuti per lato, a fuoco medio. / Servi con patate lesse e cetriolo allo yogurt.
+
+Okroshka|ru|P|25||x|p132
+kefir 300, patate 170, uova 1, prosciutto_cotto 50, cetrioli 110, ravanelli 30, cipollotti 15, aneto 2, pane_segale 40, s2
+Lessa patate e uovo e taglia tutto a cubetti. / Mescola con cetriolo, ravanelli, cipollotto, prosciutto e aneto. / Versa il kefir freddo, allungato con un po' di acqua frizzante se ti piace. / Sala e servi con il pane.
+
+Manzo alla Stroganoff|ru|C|30||ck|w3655
+fettine_manzo 140, funghi 100, cipolle 60, panna 40, yogurt_greco 30, senape 5, paprika 1, farina 4, burro 10, dado 2, tagliatelle 70, sp
+Taglia la carne a striscioline, infarinala e rosolala nel burro 2 minuti; toglila. / Cuoci cipolla e funghi 8 minuti con la paprika. / Unisci 120 ml di brodo, senape e panna e fai addensare. / Rimetti la carne, togli dal fuoco e aggiungi lo yogurt. / Servi con le tagliatelle.
+
+Grano saraceno del mercante|ru|C|40||a|p372
+saraceno 70, spezzatino_maiale 120, carote 70, cipolle 60, concentrato 20, aglio 0.6, curcuma 0.5, alloro 0.2, prezzemolo 4, farina 4, o8, s2
+Infarina la carne a pezzetti e rosolala nell'olio. / Aggiungi cipolla, carota e aglio, poi curcuma e concentrato. / Unisci il grano saraceno, l'alloro e due volumi e mezzo di acqua calda. / Copri e cuoci 22 minuti, fai riposare 5 minuti e completa con prezzemolo.
+
+Plov uzbeko|uz|C|60||ck
+basmati 80, spezzatino_manzo 120, carote 120, cipolle 70, ceci 50, cumino 1.5, aglio 1, uvetta 8, o14, s2
+Rosola la carne nell'olio finché è scura, poi aggiungi la cipolla. / Unisci carote a bastoncini, cumino e sale, copri d'acqua e cuoci 30 minuti. / Distribuisci ceci, uvetta e riso sciacquato, senza mescolare, infila l'aglio e versa acqua un dito sopra. / Copri e cuoci 18 minuti, poi fai riposare 10 minuti.
+
+Insalata di patate tedesca con würstel|de|PC|35||c|w1382
+patate 260, bacon 20, wurstel 70, cipolla_rossa 25, aceto_mele 10, senape 5, dado 2, erba_cipollina 3, o8, pepe 0.2
+Lessa le patate, sbucciale tiepide e affettale. / Rosola bacon e cipolla, unisci aceto, senape, olio e 80 ml di brodo caldo. / Versa sulle patate e lascia assorbire 10 minuti. / Servi con i würstel lessati ed erba cipollina.
+
+Stufato di lenticchie e würstel|de|C|45||ka|w1928
+lenticchie 75, wurstel 75, patate 130, carote 60, cipolle 50, sedano 30, concentrato 6, aceto 6, alloro 0.2, senape 4, o6, s1
+Rosola cipolla, carota e sedano nell'olio. / Unisci lenticchie, alloro, concentrato e 500 ml di acqua e cuoci 15 minuti. / Aggiungi le patate a cubetti e cuoci altri 18 minuti. / Unisci würstel, aceto e senape e scalda 4 minuti.
+
+Königsberger Klopse|de|C|45||c|w1381
+macinato_misto 130, pane 20, uova 0.3, acciughe 4, cipolle 30, capperi 8, panna 40, farina 6, burro 6, limoni 0.2, dado 4, patate 200, pepe 0.2
+Impasta carne, pane ammollato, uovo, cipolla e acciughe tritate e forma polpette. / Cuocile in 500 ml di brodo fremente per 12 minuti. / Sciogli burro e farina, allunga con 200 ml del brodo, unisci panna, capperi e limone. / Rimetti le polpette e servi con patate lesse.
+
+Schnitzel di maiale con insalata di patate|at|C|40||cb|p311
+lonza 130, farina 10, uova 0.5, pangrattato 25, patate 200, cipolla_rossa 15, aceto_mele 6, senape 3, limoni 0.25, o16, s2
+Lessa le patate, affettale e condiscile con aceto, senape, cipolla e un terzo dell'olio. / Batti la carne sottile, passala in farina, uovo e pangrattato senza premere. / Friggila nell'olio caldo 2-3 minuti per lato, muovendo la padella. / Asciuga e servi con limone.
+
+Käsespätzle|at|C|35||ck|w621
+farina 90, uova 1.2, emmental 50, cipolle 100, burro 12, insalata 50, erba_cipollina 2, noce_moscata 0.1, sp
+Dora le cipolle affettate nel burro per 15 minuti. / Mescola farina, uova, noce moscata, sale e poca acqua fino a una pastella elastica. / Falla cadere con una grattugia a fori larghi in acqua bollente e scola quando viene a galla. / Alterna spätzle e formaggio, copri con cipolle ed erba cipollina e servi con l'insalata.
+
+Schinkenfleckerl gratinati|at|C|45|f|kb|p275
+penne 75, prosciutto_cotto 70, yogurt_greco 60, panna 30, uova 0.5, emmental 20, noce_moscata 0.1, insalata 50, sp
+Lessa la pasta al dente. / Mescola yogurt, panna, uovo, noce moscata, sale e pepe e unisci prosciutto a cubetti e pasta. / [F200] / Versa in pirofila, copri con il formaggio e cuoci 25 minuti. / Servi con l'insalata.
+
+Gröstl tirolese|at|C|35||ck|p431
+patate 250, speck 35, lonza 60, cipolla_rossa 60, uova 1, prezzemolo 4, cumino 0.3, burro 10, pepe 0.2
+Lessa le patate con la buccia, sbucciale e affettale spesse. / Rosolale nel burro finché sono croccanti, poi unisci cipolla, carne a cubetti, speck e cumino e cuoci 8 minuti. / Aggiungi il prezzemolo e servi con l'uovo al tegamino sopra.
+
+Canederli di spinaci e formaggio|at|C|45||
+pane 90, spinaci_surg 130, uova 0.8, latte 50, emmental 30, farina 10, cipolle 30, burro 14, parmigiano 8, noce_moscata 0.2, s2
+Taglia il pane a cubetti e bagnalo con latte e uovo. / Rosola la cipolla in poco burro con gli spinaci strizzati e tritati. / Impasta tutto con formaggio, farina e noce moscata e fai riposare 15 minuti. / Forma palle ben compatte, cuocile 14 minuti in acqua fremente e servi con burro fuso e parmigiano.
+
+Tafelspitz di casa|at|C|120||ca|w3506
+spezzatino_manzo 180, patate 200, carote 80, sedano_rapa 60, porri 50, mele 60, rafano 8, alloro 0.2, erba_cipollina 2, burro 5, sp
+Copri la carne di acqua fredda salata con alloro e pepe e fai sobbollire 1 ora e 15, schiumando. / Aggiungi carote, sedano rapa e porro e cuoci altri 30 minuti. / Lessa le patate e condiscile con burro ed erba cipollina. / Mescola mela grattugiata e rafano e servi con carne, verdure e un po' di brodo.
+
+Insalata boeuf rumena|ro|P|40||ca|w3039
+patate 180, carote 60, piselli 60, cetriolini 40, petto_pollo 100, uova 0.5, maionese 20, yogurt_greco 40, senape 4, limoni 0.1, pane 30, s1
+Lessa patate, carote e pollo; cuoci i piselli 5 minuti e rassoda l'uovo. / Taglia tutto a dadini piccoli insieme ai cetriolini. / Condisci con maionese, yogurt, senape e limone e fai riposare in frigo. / Servi con il pane.
+
+Sarmale leggeri|ro|C|80||ka|w3067
+verza 180, macinato_misto 110, riso 35, crauti 80, cipolle 40, passata 90, bacon 12, paprika 1, timo 0.5, polenta 40, yogurt_greco 30, sp
+Sbollenta le foglie di verza. / Impasta carne, riso, cipolla, paprika, timo, sale e pepe e avvolgi il ripieno nelle foglie. / Disponi in pentola crauti, involtini e bacon, copri con passata e acqua e cuoci 1 ora. / Prepara la polenta e servi con lo yogurt.
+
+Moussaka bulgara di patate|bg|C|70|f|k|w2211
+macinato_misto 110, patate 250, pomodori 80, cipolle 50, uova 0.7, yogurt 90, farina 6, paprika 1, prezzemolo 4, o8, sp
+Rosola cipolla e carne nell'olio con la paprika. / Mescola con patate a cubetti piccoli, pomodoro, prezzemolo, sale e pepe. / [F200] / Versa in pirofila con mezzo bicchiere d'acqua e cuoci 45 minuti. / Copri con yogurt, uovo e farina sbattuti e cuoci altri 15 minuti.
+
+Gyuvech di verdure e manzo|bg|C|90|f|ka|w1503
+spezzatino_manzo 130, patate 160, melanzane 90, peperoni 80, pomodori 100, cipolle 50, carote 40, paprika 1, prezzemolo 5, o10, s2
+Rosola la carne nell'olio, coprila d'acqua e cuocila 40 minuti. / [F190] / Unisci in pirofila carne con il suo fondo, verdure a pezzi, paprika e sale. / Copri e cuoci 40 minuti, poi scoperto altri 10. / Completa con prezzemolo.
+
+Peperoni ripieni di feta e uova|bg|PC|45|f|c|w2897
+peperoni 260, feta 70, uova 1.3, pangrattato 20, prezzemolo 4, yogurt_greco 60, pane 60, o10, pepe 0.2
+[F220] / Arrostisci i peperoni 25 minuti, chiudili in un sacchetto e spellali. / Mescola la feta con quasi tutto l'uovo e il prezzemolo e riempi i peperoni. / Passali nell'uovo rimasto e nel pangrattato e rosolali nell'olio 3 minuti per lato. / Servi con yogurt e pane.
+
+Sirene po shopski|bg|PC|30|f|c|w3192
+feta 100, pomodori 150, peperoni 100, uova 1, origano 1, peperoncino 0.2, pane 80, burro 5
+[F200] / Rosola i peperoni a striscioline 6 minuti nel burro. / In una cocotte alterna feta, peperoni, pomodoro e origano. / Cuoci 15 minuti, rompi sopra l'uovo e cuoci altri 6. / Servi con il pane.
+
+Kebapcheta con insalata shopska|bg|C|25||c|w473
+macinato_misto 140, cumino 1, pomodori 130, cetrioli 100, peperoni 50, cipolla_rossa 15, feta 35, pane 60, o8, aceto 3, sp
+Impasta la carne con cumino, sale, pepe e due cucchiai d'acqua e, se puoi, falla riposare in frigo. / Forma dei salsicciotti e cuocili in padella rovente 10 minuti, girandoli. / Taglia le verdure, condiscile e copri con la feta grattugiata. / Servi con il pane.
+
+Supa topcheta|bg|PC|45||k|w474
+macinato_manzo 100, riso 30, carote 60, peperoni 40, pomodori 80, cipollotti 20, uova 0.5, limoni 0.3, paprika 1, dado 4, prezzemolo 4, farina 5, pane 40, pepe 0.2
+Impasta carne, riso, paprika e pepe, forma polpettine e infarinale. / Porta a bollore 600 ml di brodo con le verdure a pezzetti e cuoci 10 minuti. / Aggiungi le polpettine e cuoci 20 minuti. / Sbatti uovo e limone, stemperali con il brodo e uniscili fuori dal fuoco. Servi con prezzemolo e pane.
+
+Bob chorba|bg|PC|35||a|w3801
+fagioli_cannellini 240, carote 60, sedano 30, cipolle 50, pomodori 80, peperoni 50, paprika 1, menta 2, o12, pane 60, s1
+Rosola cipolla, carota e sedano nell'olio per 8 minuti e unisci la paprika. / Aggiungi peperone, pomodoro grattugiato, fagioli scolati e 350 ml d'acqua. / Cuoci 18 minuti, completa con la menta e servi con il pane.
+
+Fagiolini al pomodoro con uova|rs|PC|30|||w1448
+fagiolini 220, pomodori 180, cipolle 60, aglio 0.5, uova 1.5, yogurt_greco 50, pane 80, o12, s2
+Lessa i fagiolini 8 minuti. / Appassisci cipolla e aglio nell'olio, unisci i pomodori e cuoci 10 minuti. / Aggiungi i fagiolini e cuoci 5 minuti. / Servi con uova sode, yogurt e pane.
+
+Ćevapčići con cipolla e pita|rs|C|25||c
+macinato_misto 140, aglio 0.5, paprika 1, bicarbonato 0.5, cipolla_rossa 40, peperoni 80, pane_pita 80, yogurt_greco 50, o5, sp
+Impasta la carne con aglio grattugiato, paprika, bicarbonato, sale e pepe e fai riposare in frigo. / Forma dei cilindretti e cuocili in padella rovente 9 minuti. / Rosola i peperoni nell'olio. / Servi nella pita con cipolla cruda, peperoni e yogurt.

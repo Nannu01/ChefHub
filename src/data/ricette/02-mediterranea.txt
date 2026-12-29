@@ -1,0 +1,391 @@
+Zuppa galiziana di ceci|es|PC|40||a|w1339
+ceci 240, patate 120, carote 50, sedano 30, cipolle 70, piselli 40, aglio 0.5, dado 5, cumino 1, senape 3, zafferano 0.03, aceto 4, o8, s1
+[legumi] / Frulla due terzi dei ceci con 250 ml di brodo. / Rosola cipolla, aglio, carota e sedano a dadini nell'olio per 8 minuti con il cumino. / Aggiungi patate a cubetti, altro brodo, zafferano e senape e cuoci 15 minuti. / Unisci crema di ceci, ceci interi e piselli, cuoci 5 minuti e finisci con l'aceto.
+
+Gambas al ajillo|es|PC|15|||w1341
+gamberi 180, aglio 1.5, o18, paprika 1, limoni 0.25, prezzemolo 4, vino_bianco 20, pane 90, s1
+Scongela e asciuga bene i gamberi. / Scalda l'olio con l'aglio a fettine a fuoco dolce per 2 minuti. / Alza la fiamma, aggiungi gamberi e paprika e cuoci 2 minuti. / Sfuma con vino e limone, unisci il prezzemolo e servi con il pane per la salsa.
+
+Paella di mare|es|PC|50||c|w2538
+riso_insalate 85, misto_mare 150, gamberi 60, peperoni 60, passata 60, aglio 0.5, paprika_aff 1, zafferano 0.06, piselli 30, dado 5, limoni 0.25, o12, s1
+[brodo] / Rosola il peperone a striscioline nell'olio con l'aglio per 5 minuti. / Unisci paprika e passata e asciuga bene il fondo. / Aggiungi il riso, poi tre volte il suo volume di brodo con lo zafferano; distribuisci e non mescolare più. / Dopo 10 minuti aggiungi mare, gamberi e piselli e cuoci altri 8 minuti. / Alza la fiamma un minuto per la crosticina, fai riposare 5 minuti e servi con il limone.
+
+Paella con pollo e fagiolini|es|PC|55||c|w2540
+riso_insalate 85, cosce_pollo 130, fagiolini 70, fagioli_cannellini 60, passata 60, paprika 1, zafferano 0.06, dado 4, rosmarino 1, o12, s2
+Taglia il pollo a pezzi, salalo e doralo nell'olio per 10 minuti. / Aggiungi i fagiolini a pezzi, poi paprika e passata, e cuoci 5 minuti. / Versa 400 ml di brodo con lo zafferano e fai bollire 10 minuti. / Unisci riso, fagioli e rosmarino e cuoci 18 minuti senza mescolare. / Lascia riposare 5 minuti.
+
+Cannellini con vongole allo zafferano|es|C|30||x|w1188
+fagioli_cannellini 240, vongole 300, cipolle 50, aglio 0.7, zafferano 0.05, paprika 1, prezzemolo 5, o12, pane 50
+Lascia le vongole a bagno in acqua salata per spurgarle, poi sciacquale. / Fai appassire cipolla e aglio nell'olio, unisci paprika, fagioli scolati, zafferano e un bicchiere d'acqua e cuoci 10 minuti. / Apri le vongole in un'altra padella coperta, a fuoco vivo. / Uniscile ai fagioli con il loro liquido filtrato e il prezzemolo e servi con il pane.
+
+Gazpacho andaluso con uova e crostini|es|PC|20|r|ca|w1374
+pomodori 300, peperoni 80, cetrioli 80, cipolle 20, aglio 0.3, pane 80, aceto 8, uova 1.5, o15, s2
+Frulla pomodori, peperone, cetriolo, cipolla, aglio e un terzo del pane bagnato con aceto, olio e sale. / Allunga con poca acqua e raffredda in frigo almeno un'ora. / Tosta il resto del pane a cubetti e rassoda le uova per 9 minuti. / Servi freddo con crostini e uova a pezzetti.
+
+Salmorejo con prosciutto|es|PC|20|r|ca|w3044
+pomodori 320, pane 90, aglio 0.4, aceto 6, uova 1, prosciutto_crudo 35, o18, s1
+Frulla i pomodori con l'aglio. / Unisci il pane ammollato e strizzato, aceto, sale e olio a filo, fino a una crema densa. / Raffredda in frigo. / Servi con uovo sodo tritato e prosciutto a listarelle.
+
+Riso al forno alla valenciana|es|PC|60|f|k|p46
+riso_insalate 80, costine 120, ceci 80, patate 80, pomodori 80, passata 40, salame_piccante 15, aglio 1, paprika 1, zafferano 0.04, dado 4, o8
+[F210] / Rosola le costine nell'olio finché sono ben dorate e tienile da parte. / Nello stesso fondo soffriggi salame, aglio, paprika e passata, poi tosta il riso. / Trasferisci in una pirofila con costine e ceci e versa due volumi e mezzo di brodo bollente con lo zafferano. / Copri con patate a fette sottili e pomodoro e cuoci 25 minuti.
+
+Lenticchie alla spagnola|es|PC|45||ak|p272
+lenticchie 80, carote 60, peperoni 60, cipolle 60, pomodori 80, salame_piccante 25, aglio 0.7, paprika_aff 1, alloro 0.3, o8, pane 40, s2
+Rosola cipolla, carota e peperone a dadini nell'olio per 6 minuti. / Aggiungi aglio, salame a pezzetti, paprika e pomodoro. / Unisci le lenticchie sciacquate, l'alloro e acqua a coprire e cuoci 30 minuti. / Regola di sale e servi con il pane.
+
+Ceci e salame piccante al limone|es|PC|15||x|p199
+ceci 240, salame_piccante 40, zenzero 4, aglio 0.7, paprika 2, cumino 1, limoni 0.4, prezzemolo 5, o6, pane 60
+Rosola il salame a pezzetti con aglio e zenzero nell'olio per 3 minuti. / Unisci spezie, ceci scolati, succo di limone e mezzo bicchiere d'acqua. / Fai bollire 6 minuti, aggiungi il prezzemolo e servi con il pane.
+
+Zarangollo di melanzane e uova|es|PC|30|||p259
+melanzane 200, zucchine 100, cipolle 100, uova 2, o14, pane 80, s2
+Affetta la cipolla e taglia le verdure a pezzetti. / Cuocile nell'olio a fuoco medio per 18 minuti, finché sono morbide e dorate. / Rompi le uova nella padella, mescola piano fuori dal fuoco e servi con il pane.
+
+Bacalhau à Gomes de Sá|pt|C|50|f|c|w3048
+baccala 170, patate 230, cipolle 100, uova 1, olive 20, aglio 0.5, prezzemolo 4, o16, pepe 0.2
+Scongela il baccalà, lessalo 8 minuti e sfaldalo togliendo le spine. / Lessa le patate, sbucciale e affettale; rassoda l'uovo. / Appassisci cipolla e aglio nell'olio per 10 minuti e mescolali a pesce e patate. / [F200] / Versa in pirofila e gratina 15 minuti. / Completa con uovo, olive e prezzemolo.
+
+Merluzzo cremoso alla portoghese|pt|C|45|f|k|p122
+merluzzo 150, patate 220, cipolle 60, latte 130, panna 40, farina 6, mozzarella 30, noce_moscata 0.2, o8, s2
+Cuoci il merluzzo nel latte per 8 minuti, scolalo (tieni il latte) e sfaldalo. / Taglia le patate a cubetti e rosolale nell'olio con la cipolla per 15 minuti. / Unisci farina, latte, panna e noce moscata e addensa, poi aggiungi il pesce. / [F200] / Copri con la mozzarella e gratina 12 minuti.
+
+Pollo piri piri con patate|pt|C|50|f|c|w2650
+cosce_pollo 180, patate 230, peperoni 60, cipolle 30, aglio 1, peperoncino 0.7, paprika 2, limoni 0.4, aceto 5, o12, s2
+Frulla o trita finissimi peperone, cipolla, aglio, peperoncino, paprika, limone, aceto, olio e sale. / Massaggia il pollo con metà della salsa e lascialo insaporire mentre scaldi il forno. / [F210] / Disponi in teglia pollo e patate a spicchi e cuoci 40 minuti. / Servi con il resto della salsa scaldata 5 minuti in un pentolino.
+
+Bitoque con salsa alla birra|pt|C|25||k|p428
+bistecca 160, uova 1, patatine 150, insalata 40, birra 50, latte 20, senape 4, aglio 0.7, burro 5, o6, sp
+Cuoci le patatine in forno o friggitrice ad aria come da confezione. / Rosola la bistecca con l'aglio nell'olio, 3 minuti per lato, e tienila in caldo. / Nel fondo fai ridurre birra, latte, senape e burro per 4 minuti. / Servi la carne con uovo al tegamino, salsa, patatine e insalata.
+
+Caldo verde|pt|PC|35||ck
+patate 230, cavolo_nero 100, cipolle 60, aglio 0.5, salame_piccante 35, dado 4, o10, pane 50
+Rosola cipolla e aglio nell'olio, aggiungi le patate a pezzi e copri di brodo. / Cuoci 20 minuti e frulla o schiaccia grossolanamente. / Unisci il cavolo a listarelle sottilissime e cuoci 6 minuti. / Rosola il salame a rondelle e servilo sulla zuppa con il pane.
+
+Moussaka greca|gr|C|80|f|ck|w1441
+melanzane 220, macinato_manzo 120, pelati 130, cipolle 50, vino_rosso 25, latte 130, farina 10, burro 8, parmigiano 15, cannella 0.5, alloro 0.2, o12, s2, noce_moscata 0.2
+[F200] / Affetta le melanzane, spennellale d'olio e cuocile in forno 20 minuti. / Rosola cipolla e carne, sfuma con il vino, unisci pomodoro, cannella e alloro e cuoci 25 minuti. / Prepara una besciamella con burro, farina, latte e noce moscata. / Alterna in pirofila melanzane e ragù, copri con besciamella e parmigiano e cuoci 30 minuti. Lascia riposare 10 minuti.
+
+Pita gyros di pollo|gr|PC|25||c|w667
+petto_pollo 150, pane_pita 80, yogurt_greco 80, cetrioli 60, pomodori 60, cipolla_rossa 20, paprika_aff 1, origano 1, aglio 0.5, limoni 0.2, patatine 80, o10, sp
+Taglia il pollo a striscioline e condiscilo con olio, paprika, origano, metà aglio, sale e pepe. / Mescola yogurt, cetriolo grattugiato e strizzato, limone e il resto dell'aglio. / Cuoci le patatine come da confezione. / Rosola il pollo 7 minuti a fuoco vivo. / Farcisci la pita calda con tutto.
+
+Pollo alla greca con patate al limone|gr|C|55|f|c|w1444
+cosce_pollo 180, patate 250, limoni 0.6, origano 1.5, timo 0.5, aglio 1, dado 2, o14, sp
+[F200] / Taglia le patate a spicchi e disponile in teglia con pollo, aglio, erbe, olio, sale e pepe. / Versa il succo di limone e mezzo bicchiere di brodo. / Cuoci 45 minuti, girando le patate a metà, finché tutto è dorato.
+
+Pollo kapama alla cannella|gr|C|50||x|w820
+cosce_pollo 170, pelati 150, concentrato 10, cipolle 90, vino_rosso 40, cannella 1, alloro 0.3, aglio 0.7, o10, pastina 70, s2
+Dora il pollo nell'olio 4 minuti per lato e toglilo. / Rosola cipolla e aglio per 8 minuti, sfuma con il vino e unisci pomodoro, concentrato, cannella e alloro. / Rimetti il pollo e cuoci coperto 30 minuti. / Servi con la pastina lessata al dente e condita con la salsa.
+
+Polpette greche in brodo al limone|gr|C|45||k|w3865
+macinato_manzo 130, riso 45, uova 1, cipolle 50, limoni 0.5, farina 8, burro 6, dado 4, aneto 1, sp
+Impasta carne, metà riso, mezzo uovo, sale e pepe; forma polpettine e infarinale. / Fai appassire la cipolla nel burro, versa 500 ml di brodo e porta a bollore. / Aggiungi polpettine e riso rimasto e cuoci 25 minuti a fuoco dolce. / Fuori dal fuoco unisci l'uovo rimasto sbattuto con il limone e un mestolo di brodo. Servi con l'aneto.
+
+Insalata greca con pane tostato|gr|PC|15||c|w1442
+pomodori 200, cetrioli 130, peperoni 60, cipolla_rossa 25, olive 30, feta 80, origano 1, o14, aceto 4, pane 80, s1
+Taglia pomodori, cetriolo, peperone e cipolla. / Condiscili con olio, aceto, origano e sale e unisci le olive. / Appoggia sopra la feta a fetta intera e servi con il pane tostato.
+
+Saganaki di feta con pomodorini e pita|gr|PC|20||x|w2553
+feta 100, farina 8, pomodorini 150, miele 6, origano 1, limoni 0.25, pane_pita 80, o10, rucola 30
+Bagna la feta, infarinala e dorala nell'olio 2 minuti per lato. / Togli la feta e nella stessa padella scotta i pomodorini 5 minuti. / Rimetti il formaggio, aggiungi miele, origano e limone. / Servi con rucola e pita calda.
+
+Pasta alla feta con zucchine e olive|gr|PC|30|||p298
+penne 85, feta 60, zucchine 100, broccoli 60, funghi 50, pomodorini 80, olive 20, cipolle 30, aglio 0.5, o10, sp
+[pasta] / Rosola cipolla e aglio, poi funghi, zucchine e broccoli a pezzetti per 10 minuti. / Unisci pomodorini e olive e cuoci 4 minuti. / Aggiungi pasta, metà feta e un po' di acqua di cottura e mescola finché è cremosa. Finisci con la feta rimasta.
+
+Gemista di pomodori e peperoni|gr|PC|75|f|ca
+pomodori 220, peperoni 130, riso 65, cipolle 40, menta 2, prezzemolo 4, pinoli 8, uvetta 8, feta 40, o16, s2
+[F190] / Svuota pomodori e peperoni, tenendo la polpa dei pomodori. / Rosola la cipolla, unisci riso, polpa tritata, erbe, pinoli e uvetta e cuoci 8 minuti. / Farcisci le verdure per tre quarti, irrora d'olio e aggiungi un dito d'acqua in teglia. / Cuoci 50 minuti e servi con la feta.
+
+Briam di verdure con feta|gr|PC|65|f|a
+patate 180, zucchine 130, melanzane 120, pomodori 130, cipolle 50, aglio 0.7, origano 1, feta 60, o16, s2, pane 40
+[F200] / Affetta tutte le verdure alte mezzo centimetro. / Disponile in teglia alternandole, con aglio, origano, olio, sale e mezzo bicchiere d'acqua. / Cuoci 55 minuti, finché sono morbide e dorate. / Completa con la feta e servi con il pane.
+
+Zuppa di ceci al limone e rosmarino|gr|PC|25||
+ceci 240, cipolle 80, limoni 0.5, rosmarino 1, alloro 0.2, aglio 0.5, o14, pane 60, sp
+Appassisci la cipolla nell'olio per 8 minuti con aglio, rosmarino e alloro. / Unisci i ceci scolati e 300 ml d'acqua e cuoci 12 minuti. / Schiaccia una parte dei ceci per addensare. / Finisci con limone e pepe e servi con il pane.
+
+Avgolemono con pollo e riso|gr|PC|35||ck
+petto_pollo 120, riso 55, uova 1, limoni 0.5, carote 40, sedano 30, dado 5, aneto 1, pepe 0.2
+Cuoci il pollo intero in 600 ml di brodo con carota e sedano a dadini per 15 minuti. / Togli il pollo, unisci il riso e cuoci 15 minuti. / Sbatti l'uovo con il limone e stemperalo con un mestolo di brodo. / Fuori dal fuoco unisci uovo e pollo sfilacciato, senza più far bollire. Servi con aneto.
+
+Spanakopita veloce|gr|PC|50|f|c
+fillo 65, spinaci_surg 180, feta 70, ricotta 40, uova 0.5, cipollotti 20, aneto 1, noce_moscata 0.2, o12
+[F190] / Scongela gli spinaci e strizzali benissimo. / Mescolali con feta, ricotta, uovo, cipollotto, aneto e noce moscata. / Fodera una teglia con metà dei fogli di fillo unti d'olio, farcisci e copri con gli altri fogli. / Incidi la superficie e cuoci 30 minuti.
+
+Keftedes con tzatziki e patate|gr|C|45|f|
+macinato_manzo 130, pane 25, uova 0.4, cipolle 30, menta 2, patate 200, yogurt_greco 90, cetrioli 70, aglio 0.4, limoni 0.2, o12, s2
+[F210] / Condisci le patate a spicchi con metà olio e cuocile 35 minuti. / Impasta carne, pane ammollato, uovo, cipolla grattugiata, menta e sale e forma polpette schiacciate. / Rosolale nell'olio rimasto 4 minuti per lato. / Servi con yogurt, cetriolo strizzato, aglio e limone mescolati.
+
+Souvlaki di maiale con pita|gr|PC|30||c
+spezzatino_maiale 150, pane_pita 80, yogurt_greco 80, cetrioli 60, pomodori 80, cipolla_rossa 20, origano 1.5, limoni 0.4, aglio 0.4, o10, s2
+Condisci la carne a cubetti piccoli con olio, limone, origano e sale per almeno 10 minuti. / Infilala su spiedini e cuocila in padella rovente 10 minuti, girando spesso. / Prepara la salsa con yogurt, cetriolo strizzato e aglio. / Servi nella pita con pomodoro e cipolla.
+
+Gamberi saganaki|gr|C|25||x
+gamberi 170, pelati 180, feta 55, cipolle 40, aglio 0.6, peperoncino 0.3, vino_bianco 20, prezzemolo 3, o10, pane 90
+Rosola cipolla, aglio e peperoncino nell'olio per 5 minuti e sfuma con il vino. / Unisci i pelati schiacciati e cuoci 10 minuti. / Aggiungi i gamberi asciutti e cuoci 3 minuti. / Sbriciola la feta, copri un minuto e servi con pane e prezzemolo.
+
+Fava di Santorini con capperi|gr|PC|40||a
+lenticchie_rosse 85, cipolle 60, cipolla_rossa 20, capperi 8, limoni 0.3, alloro 0.2, o16, pane 70, s2
+Cuoci le lenticchie con cipolla, alloro e il triplo del loro volume d'acqua per 20 minuti. / Togli l'alloro e frulla o schiaccia con limone, sale e metà olio. / Stendi la crema nel piatto e copri con cipolla rossa, capperi e l'olio rimasto. Servi con il pane.
+
+Insalata cipriota con halloumi|cy|PC|18|||w986
+halloumi 90, pomodori 150, cetrioli 120, lattuga 60, cipolla_rossa 20, olive 20, limoni 0.3, o10, pane_pita 80
+Taglia le verdure a pezzi e condiscile con olio e limone. / Rosola l'halloumi a fette in padella senza olio, 2 minuti per lato. / Servi il formaggio caldo sull'insalata con olive e pita.
+
+Börek a sigaro con feta|tr|PC|40|f|c|w504
+fillo 65, feta 80, prezzemolo 6, uova 0.4, o10, sesamo 3, pomodori 120, cetrioli 100
+[F200] / Schiaccia la feta con prezzemolo e poco uovo. / Taglia la fillo in strisce unte d'olio, metti il ripieno su un lato e arrotola a sigaro. / Spennella con l'uovo rimasto, cospargi di sesamo e cuoci 18 minuti. / Servi con pomodoro e cetriolo.
+
+Gözleme spinaci e formaggio|tr|PC|30||x|w1505
+piadina 120, spinaci 120, feta 60, cipolle 30, noce_moscata 0.2, o6, yogurt 60
+Appassisci la cipolla nell'olio, unisci gli spinaci e cuoci finché l'acqua è evaporata. / Mescola con feta e noce moscata. / Farcisci mezza piadina, chiudi e tosta in padella 3 minuti per lato premendo leggermente. / Servi con lo yogurt.
+
+Zuppa turca di lenticchie rosse|tr|PC|30||ca|p112
+lenticchie_rosse 80, carote 70, cipolle 60, concentrato 15, cumino 1, paprika 2, menta 1, dado 4, limoni 0.3, o14, pane 60
+Rosola cipolla e carota a dadini in metà olio per 6 minuti. / Unisci concentrato, cumino, lenticchie e 550 ml di brodo e cuoci 18 minuti. / Frulla o schiaccia fino a una crema. / Scalda l'olio rimasto con paprika e menta, versalo sulla zuppa e servi con limone e pane.
+
+Zuppa di yogurt e riso alla menta|tr|PC|30||x|p231
+yogurt_greco 170, riso 60, uova 0.7, farina 6, burro 12, menta 2, dado 3, ceci 80, pane 40
+Cuoci il riso in 450 ml di brodo per 15 minuti. / Mescola yogurt, uovo e farina e stempera con un mestolo di brodo caldo. / Versa nella zuppa con i ceci e scalda 8 minuti a fuoco bassissimo, mescolando, senza far bollire forte. / Sciogli il burro con la menta e versalo sopra. Servi con il pane.
+
+Pollo speziato con patate dolci e riso|tr|PC|40|f|x|p111
+petto_pollo 140, patate_dolci 150, basmati 60, yogurt_greco 60, mandorle 10, paprika 1, cumino 1, cannella 0.3, limoni 0.3, prezzemolo 4, o12, s2
+[F210] / Cuoci le patate dolci a cubetti con metà olio per 25 minuti. / [basmati] / Strofina il pollo con spezie e sale e rosolalo nell'olio rimasto 6 minuti per lato. / Mescola yogurt e limone. / Servi riso, patate e pollo a fette con salsa, mandorle e prezzemolo.
+
+Pilaf turco con pinoli e uvetta|tr|PC|30||x|w3693
+basmati 80, cipolle 60, pinoli 12, uvetta 15, cannella 1, menta 2, burro 12, ceci 120, yogurt_greco 80, sp
+Rosola cipolla e pinoli nel burro per 6 minuti. / Aggiungi il riso sciacquato, cannella, uvetta, sale e pepe e tosta 2 minuti. / Versa una volta e mezza il volume di acqua, unisci i ceci, copri e cuoci 12 minuti. / Fai riposare, aggiungi la menta e servi con lo yogurt.
+
+Kebab in padella con bulgur|tr|PC|30||
+macinato_agnello 130, bulgur 65, cipolla_rossa 40, prezzemolo 6, cumino 1, paprika 1, pomodori 100, yogurt_greco 60, limoni 0.3, o8, s2
+[bulgur] / Impasta la carne con metà cipolla grattugiata, cumino, paprika e sale e forma dei salsicciotti. / Rosolali in padella 10 minuti, girandoli. / Condisci il bulgur con pomodoro, cipolla, prezzemolo, limone e olio. / Servi con lo yogurt.
+
+Köfte di lenticchie e bulgur|tr|PC|40||xa
+lenticchie_rosse 55, bulgur 50, concentrato 15, cipolle 40, cumino 1, prezzemolo 8, limoni 0.4, lattuga 80, o14, s2
+Cuoci le lenticchie in 300 ml di acqua per 15 minuti, unisci il bulgur, copri e fai gonfiare 15 minuti. / Rosola cipolla, concentrato e cumino nell'olio per 5 minuti. / Impasta tutto con prezzemolo, limone e sale e forma delle polpettine allungate. / Servile nelle foglie di lattuga.
+
+Imam bayildi|tr|PC|60|f|ca
+melanzane 300, pomodori 150, cipolle 100, aglio 1, prezzemolo 5, o18, bulgur 55, yogurt_greco 60, s2
+[F200] / Taglia la melanzana a metà, incidila e cuocila in forno con poco olio per 25 minuti. / Stufa cipolla, aglio e pomodoro nell'olio rimasto per 12 minuti. / Riempi le melanzane e cuoci altri 20 minuti. / [bulgur] / Servi con bulgur, prezzemolo e yogurt.
+
+Falafel al forno con tahina|lb|PC|40|fr|c|w1191
+ceci 240, cipolle 40, aglio 0.7, prezzemolo 8, cumino 1, coriandolo_semi 1, farina 15, lievito 1, tahina 18, limoni 0.4, pane_pita 60, insalata 40, o10, s2
+Asciuga molto bene i ceci scolati e frullali grossolanamente con cipolla, aglio, prezzemolo, spezie e sale. / Unisci farina e lievito e fai riposare in frigo 10 minuti. / [F210] / Forma polpettine schiacciate, ungile e cuocile 22 minuti, girandole a metà. / Mescola tahina, limone e acqua fino a una salsa e servi con pita e insalata.
+
+Fattoush con ceci|lb|PC|20||c|w1203
+pane_pita 70, lattuga 80, pomodori 130, cetrioli 100, ravanelli 30, cipollotti 15, menta 3, prezzemolo 5, ceci 120, limoni 0.5, melograno 30, o14, s2
+Taglia la pita a pezzetti e tostala in padella con un cucchiaio d'olio. / Taglia le verdure e uniscile a ceci, erbe e melograno. / Condisci con limone, olio e sale. / Aggiungi la pita croccante solo all'ultimo.
+
+Tabbouleh con ceci|lb|PC|25||c|w3501
+bulgur 60, prezzemolo 25, menta 4, pomodori 150, cipollotti 20, limoni 0.6, ceci 120, o16, s2
+[bulgur] / Trita prezzemolo e menta con un coltello ben affilato. / Mescola bulgur freddo, erbe, pomodoro a dadini, cipollotto e ceci. / Condisci con limone, olio e sale e lascia riposare 10 minuti.
+
+Mujaddara|lb|PC|45||ca|w2919
+lenticchie 65, basmati 55, cipolle 150, cumino 1, cardamomo 0.3, cannella 0.3, yogurt_greco 80, o18, s2
+Affetta le cipolle e rosolale nell'olio a fuoco medio per 20 minuti, finché sono brune e croccanti. / Cuoci le lenticchie in acqua per 15 minuti e scolale. / Rimettile in pentola con riso, spezie, sale e una volta e mezza il volume di acqua; copri e cuoci 12 minuti. / Servi con le cipolle e lo yogurt.
+
+Musakhan di pollo e cipolle|ps|PC|50|f|c|w194
+cosce_pollo 160, cipolla_rossa 200, pane_pita 90, pinoli 10, limoni 0.4, paprika 1, cannella 0.3, cumino 1, o16, s2
+[F200] / Rosola il pollo nell'olio e toglilo. / Nello stesso fondo stufa le cipolle affettate con le spezie per 20 minuti; aggiungi limone e sale. / Copri la pita con le cipolle, appoggia sopra il pollo e cuoci in forno 20 minuti. / Completa con i pinoli tostati.
+
+Shawarma di pollo|lb|PC|30||c|p6
+cosce_pollo 160, pane_pita 80, cumino 1, paprika 1, cannella 0.3, curcuma 0.5, limoni 0.4, aglio 0.6, yogurt_greco 60, tahina 8, pomodori 80, cetriolini 20, cavolo_cappuccio 50, o8, s2
+Taglia il pollo a strisce e condiscilo con spezie, limone, olio, sale e metà aglio; se puoi, fallo riposare 30 minuti. / Rosolalo a fuoco vivo 10 minuti finché è ben abbrustolito. / Mescola yogurt, tahina e aglio. / Farcisci la pita con pollo, verdure, cetriolini e salsa.
+
+Sabich|il|PC|35|f|c|w3021
+melanzane 180, uova 1.5, pane_pita 80, hummus 50, tahina 10, pomodori 80, cetrioli 80, limoni 0.3, prezzemolo 4, o12, s2
+[F220] / Taglia le melanzane a fette, ungile e cuocile 22 minuti. / Rassoda le uova per 9 minuti. / Condisci pomodoro e cetriolo a cubetti con limone, prezzemolo e sale. / Farcisci la pita con hummus, melanzane, uova, insalata e tahina allungata con poca acqua.
+
+Kibbeh al forno|lb|C|55|f|x|w1823
+bulgur 55, macinato_manzo 130, cipolle 90, pinoli 12, uvetta 8, cannella 0.5, paprika 0.5, yogurt_greco 80, cetrioli 80, o12, s2
+Ammolla il bulgur in acqua calda 15 minuti e strizzalo. / Rosola metà carne con metà cipolla, pinoli, uvetta e cannella. / Impasta bulgur, carne cruda, cipolla grattugiata e sale. / [F200] / Stendi metà impasto in teglia unta, copri con il ripieno e l'altro impasto, incidi a rombi e cuoci 30 minuti. / Servi con yogurt e cetriolo.
+
+Maqluba veloce|ps|PC|45||k|w2011
+macinato_manzo 110, basmati 75, melanzane 120, cavolfiore 80, cipolle 50, cannella 0.5, curcuma 0.5, cumino 1, mandorle 8, yogurt_greco 60, o14, s2
+Rosola melanzane e cavolfiore a pezzi in metà olio per 10 minuti e mettili da parte. / Nella stessa pentola rosola carne, cipolla e spezie. / Copri con le verdure e poi con il riso sciacquato, senza mescolare. / Versa acqua fino a un dito sopra il riso, copri e cuoci 18 minuti. / Fai riposare, capovolgi sul piatto e servi con mandorle e yogurt.
+
+Polpettine alla menta con salsa allo yogurt|lb|C|30|||w2147
+macinato_manzo 130, riso_int 55, cipolle 30, coriandolo 4, prezzemolo 4, cannella 0.3, cumino 0.5, yogurt_greco 90, aglio 0.3, menta 2, insalata 50, o8, s2
+[riso] / Impasta carne, un terzo del riso, cipolla tritata, erbe e spezie; forma delle polpettine. / Rosolale nell'olio 10 minuti, girandole. / Mescola yogurt, aglio e menta. / Servi con il resto del riso, insalata e salsa.
+
+Bowl di pollo, bulgur e olive|lb|PC|30|f||p90
+petto_pollo 140, bulgur 65, spinaci 50, pomodori 100, olive 25, feta 35, timo 1, sesamo 4, limoni 0.4, aglio 0.4, o10, s2
+[F220] / Condisci il pollo con olio, timo, sesamo, scorza di limone e sale e cuocilo 18 minuti. / Cuoci il bulgur con l'aglio in due volumi d'acqua per 12 minuti. / Condiscilo con spinaci tritati, pomodoro, olive e limone. / Servi con pollo a fette e feta.
+
+Chraime di merluzzo|il|C|40|||w794
+merluzzo 170, patate 160, peperoni 120, pomodori 150, aglio 1, paprika 2, peperoncino 0.3, coriandolo 4, o14, pane 40, s2
+Disponi in un tegame largo patate a fette, peperoni e aglio. / Aggiungi pomodoro, paprika, peperoncino, olio, sale e mezzo bicchiere d'acqua; copri e cuoci 20 minuti. / Appoggia il pesce e cuoci coperto altri 10 minuti. / Completa con coriandolo e servi con il pane.
+
+Ghormeh sabzi veloce|ir|C|60||xa|w1392
+spezzatino_manzo 130, fagioli_rossi 80, spinaci 120, prezzemolo 15, coriandolo 8, porri 50, limoni 0.4, curcuma 1, basmati 70, o10, sp
+Rosola il porro e la carne a pezzetti piccoli nell'olio con la curcuma. / Unisci spinaci ed erbe tritati e fai appassire 5 minuti. / Copri d'acqua, aggiungi mezza scorza di limone e cuoci coperto 45 minuti. / [basmati] / Unisci fagioli e succo di limone, scalda 5 minuti e servi con il riso.
+
+Kebab koobideh con riso e pomodoro|ir|C|30||c|w1773
+macinato_manzo 140, cipolle 50, curcuma 0.5, basmati 75, pomodori 150, burro 8, zafferano 0.03, limoni 0.2, sp
+Grattugia la cipolla, strizzala e impastala con carne, curcuma, sale e pepe. / Forma dei salsicciotti piatti e falli riposare in frigo. / [basmati] / Cuoci i kebab e i pomodori a metà in padella rovente per 10 minuti. / Condisci il riso con burro e zafferano sciolto in poca acqua calda e servi con il limone.
+
+Riso persiano ai pistacchi|ir|PC|35||x|w2652
+basmati 80, pistacchi 30, bevanda_soia 150, uvetta 15, zucchine 100, carote 80, cipolle 30, o10, sp
+[basmati] / Trita i pistacchi, tienine da parte un cucchiaio e falli sobbollire nella bevanda per 10 minuti, finché addensa. / Rosola le verdure a bastoncini nell'olio per 8 minuti. / Mescola il riso con l'uvetta, copri con verdure e salsa e finisci con i pistacchi.
+
+Riso allo zafferano con pollo e mirtilli rossi|ir|PC|40||x|w3874
+petto_pollo 140, basmati 75, mirtilli_rossi 20, cipolle 60, zafferano 0.06, zucchero 3, burro 10, pistacchi 8, o6, s2
+[basmati] / Rosola la cipolla nel burro, unisci mirtilli rossi e zucchero e cuoci 2 minuti a fuoco basso. / Cuoci il pollo a fette nell'olio per 8 minuti e bagnalo con lo zafferano sciolto in poca acqua. / Colora una parte del riso con lo zafferano rimasto. / Servi riso, pollo, mirtilli e pistacchi.
+
+Koshari|eg|PC|45||c|w1846
+riso_insalate 35, lenticchie 35, pastina 35, ceci 60, pelati 150, concentrato 8, cipolle 100, aglio 0.7, cumino 1, cannella 0.3, peperoncino 0.2, aceto 4, o14, s2
+Affetta la cipolla e rosolala nell'olio finché è bruna e croccante. / Cuoci separatamente lenticchie, riso e pasta. / In poco olio scalda aglio e spezie, unisci pomodoro, concentrato e aceto e cuoci 12 minuti. / Componi il piatto a strati e completa con ceci e cipolla.
+
+Kofta egiziana con riso e insalata|eg|C|30|||w1146
+macinato_manzo 135, cipolle 30, aglio 0.4, prezzemolo 5, coriandolo 4, cumino 1, paprika 1, basmati 65, pomodori 100, cetrioli 80, limoni 0.2, o8, s2
+[basmati] / Impasta carne, cipolla, aglio, erbe, spezie e sale e forma delle polpette allungate. / Rosolale in padella 10 minuti. / Condisci pomodoro e cetriolo con limone e olio e servi tutto insieme.
+
+Tajine egiziano di pesce|eg|C|35|||w1142
+merluzzo 170, pelati 180, cipolle 70, aglio 0.7, cumino 1, paprika 1, coriandolo_semi 1, cannella 0.3, limoni 0.3, prezzemolo 4, couscous 70, o12, s2
+Rosola cipolla e aglio nell'olio per 6 minuti con tutte le spezie. / Unisci pomodoro e mezzo bicchiere d'acqua e cuoci 10 minuti. / Adagia il pesce, copri e cuoci 10 minuti. / [couscous] / Servi con limone e prezzemolo.
+
+Sayadeya di merluzzo e riso|eg|PC|40|||w3086
+merluzzo 160, basmati 75, cipolle 100, passata 80, aglio 0.6, cumino 1.5, paprika 1, coriandolo_semi 1, limoni 0.3, prezzemolo 4, o14, s2
+Rosola a lungo la cipolla nell'olio, finché è ben scura. / Unisci aglio, spezie e passata, poi il riso sciacquato e una volta e mezza il volume d'acqua; copri e cuoci 12 minuti. / Rosola il pesce condito con cumino e sale 3 minuti per lato. / Servi il riso con pesce, prezzemolo e limone.
+
+Melanzane ripiene all'egiziana|eg|C|60|f||w1152
+melanzane 300, macinato_manzo 100, riso 45, cipolle 40, concentrato 12, passata 100, menta 2, aneto 1, prezzemolo 4, cumino 1, cannella 0.3, o10, s2
+[F190] / Dividi le melanzane, svuotale e trita la polpa. / Rosola cipolla, carne e polpa, unisci concentrato, spezie, erbe e riso lessato per metà tempo. / Farcisci, copri con la passata allungata con acqua e cuoci coperto 40 minuti, poi 5 scoperto.
+
+Zuppa egiziana di lenticchie e limone|eg|PC|30||a|w1144
+lenticchie_rosse 85, cipolle 60, aglio 0.6, cumino 1, coriandolo_semi 1, curcuma 0.3, dado 4, limoni 0.4, prezzemolo 4, o12, pane_pita 60
+Rosola cipolla e aglio nell'olio per 6 minuti. / Unisci spezie, lenticchie e 550 ml di brodo e cuoci 20 minuti. / Schiaccia fino a renderla vellutata, aggiungi il limone e servi con pita tostata e prezzemolo.
+
+Ta'ameya di fave|eg|PC|45|fr|c|w3545
+fave 220, cipolle 40, aglio 0.6, prezzemolo 8, coriandolo 6, aneto 1, cumino 1, farina_ceci 25, sesamo 6, tahina 12, limoni 0.3, pane_pita 70, pomodori 80, o10, s2
+Lessa le fave 5 minuti, scolale, sbucciale e asciugale. / Frullale con cipolla, aglio, erbe, cumino e sale e aggiungi la farina di ceci. / [F210] / Forma dischetti, passali nel sesamo, ungili e cuocili 22 minuti. / Servi nella pita con pomodoro e tahina mescolata al limone.
+
+Hawawshi|eg|PC|40|f|k|w1539
+pane_pita 100, macinato_manzo 130, peperoni 60, cipolle 60, aglio 0.4, cumino 1, paprika 1, coriandolo_semi 0.5, insalata 50, o8, s2
+[F200] / Trita finissimi cipolla, peperone e aglio e impastali con carne, spezie e sale. / Apri la pita e farciscila con uno strato sottile e uniforme. / Spennella d'olio e cuoci 22 minuti, girando a metà, finché è croccante e la carne è cotta. / Servi con l'insalata.
+
+Couscous al pollo e sette verdure|ma|PC|50||c|w2208
+couscous 70, cosce_pollo 120, carote 60, zucchine 60, zucca 60, cavolo_cappuccio 40, ceci 60, cipolle 40, pomodori 60, cumino 1, curcuma 0.5, zenzero_polv 0.5, cannella 0.3, o12, s2
+Dora il pollo nell'olio con cipolla e spezie. / Unisci carote, cavolo e pomodoro, copri d'acqua e cuoci 20 minuti. / Aggiungi zucca, zucchine e ceci e cuoci altri 15 minuti. / Prepara il couscous con il brodo delle verdure al posto dell'acqua. / Servi con carne e verdure sopra e il brodo a parte.
+
+Tajine di pollo, limone e olive|ma|C|45||c|w691
+cosce_pollo 170, cipolle 90, olive_verdi 30, limoni 0.5, zenzero 3, aglio 0.6, curcuma 0.5, cumino 1, farina 5, coriandolo 4, couscous 65, o10, s2
+Infarina il pollo con sale e curcuma e doralo nell'olio. / Aggiungi cipolla, aglio, zenzero e cumino e cuoci 5 minuti. / Versa un bicchiere d'acqua, la scorza di limone a striscioline e le olive; copri e cuoci 25 minuti. / [couscous] / Completa con succo di limone e coriandolo.
+
+Bessara di fave|ma|PC|30|r|a|w340
+fave 250, aglio 0.8, cumino 1.5, paprika 1, limoni 0.4, o16, pane 90, s2
+Cuoci le fave con l'aglio in acqua salata per 15 minuti. / Frullale con un po' della loro acqua, cumino, limone e metà olio. / Servi la crema calda con paprika, olio e pane tostato.
+
+Tajine di verdure, ceci e albicocche|ma|PC|45||x
+ceci 130, carote 80, patate_dolci 120, zucchine 80, albicocche_secche 24, cipolle 50, passata 80, cannella 0.5, cumino 1, zenzero_polv 0.5, mandorle 10, couscous 50, o10, s2
+Rosola la cipolla nell'olio con le spezie. / Unisci carote, patate dolci, passata, albicocche e un bicchiere d'acqua; copri e cuoci 20 minuti. / Aggiungi zucchine e ceci e cuoci 12 minuti. / [couscous] / Servi con le mandorle tostate.
+
+Harira|ma|PC|50||ca
+lenticchie 40, ceci 80, spezzatino_manzo 70, pelati 150, sedano 40, cipolle 50, pastina 20, coriandolo 5, zenzero_polv 0.5, curcuma 0.5, cannella 0.3, limoni 0.3, farina 5, o8, datteri 16, s2
+Rosola carne a pezzettini, cipolla e sedano nell'olio con le spezie. / Unisci pomodoro, lenticchie e un litro scarso d'acqua per due porzioni e cuoci 35 minuti. / Aggiungi ceci, pastina e la farina sciolta in poca acqua e cuoci 8 minuti. / Finisci con coriandolo e limone e accompagna con i datteri, come da tradizione.
+
+Pastilla di pollo in fillo|ma|C|60|f|x
+fillo 60, petto_pollo 130, cipolle 80, uova 1, mandorle 18, cannella 0.7, zenzero_polv 0.5, zafferano 0.03, prezzemolo 5, zucchero_velo 3, burro 10, s2
+Stufa il pollo con cipolla, spezie e poca acqua per 20 minuti, poi sfilaccialo. / Unisci l'uovo al fondo e rapprendilo mescolando; aggiungi prezzemolo e mandorle tostate tritate. / [F190] / Farcisci i fogli di fillo spennellati di burro e chiudi a fagotto. / Cuoci 22 minuti e spolvera appena di zucchero e cannella.
+
+Polpette alla marocchina con uova|ma|C|35||c
+macinato_manzo 110, uova 1, pelati 200, cipolle 50, aglio 0.5, cumino 1, paprika 1, cannella 0.2, coriandolo 5, pane 80, o10, s2
+Impasta carne, metà cipolla tritata, metà spezie e sale e forma polpettine piccole. / Rosola il resto della cipolla e l'aglio, unisci pomodoro e spezie e cuoci 10 minuti. / Aggiungi le polpettine e cuoci 12 minuti. / Rompi le uova nella salsa, copri 4 minuti e servi con coriandolo e pane.
+
+Zaalouk di melanzane con uovo e pane|ma|PC|35||a
+melanzane 300, pomodori 200, aglio 1, cumino 1, paprika 1, coriandolo 4, limoni 0.2, o14, pane 90, uova 1.5, s2
+Lessa le melanzane a pezzi in acqua salata per 12 minuti e scolale. / Cuoci pomodori, aglio e spezie nell'olio per 10 minuti. / Unisci le melanzane, schiaccia tutto e asciuga 8 minuti. / Condisci con limone e coriandolo e servi con uova sode e pane.
+
+Couscous algerino di agnello|dz|C|60||c|w56
+agnello 150, couscous 70, patate 80, carote 60, zucchine 80, cipolle 50, pomodori 80, harissa 4, curcuma 0.5, burro 5, o8, sp
+Rosola le costolette con la cipolla nell'olio, 3 minuti per lato, e toglile. / Nello stesso tegame cuoci patate, carote, pomodoro, curcuma e harissa con acqua a coprire per 20 minuti. / Unisci zucchine e carne e cuoci 15 minuti. / Prepara il couscous con il brodo bollente e il burro e servi.
+
+Chtitha batata|dz|PC|40|||w801
+patate 280, concentrato 20, aglio 1.2, cumino 1, paprika 2, peperoncino 0.2, ceci 120, coriandolo 4, o14, pane 40, s2
+Pesta aglio, cumino, paprika, peperoncino e sale con l'olio. / Scalda la pasta di spezie in pentola 2 minuti e unisci il concentrato. / Aggiungi patate a pezzi e acqua a filo e cuoci 25 minuti. / Unisci i ceci, scalda 5 minuti e servi con coriandolo e pane.
+
+Chakchouka maghrebina|tn|PC|25||c|w588
+uova 2, peperoni 150, pelati 180, cipolle 50, aglio 0.5, cumino 1, paprika 1, harissa 3, o12, pane 90, s2
+Rosola cipolla, peperoni e aglio nell'olio per 8 minuti. / Unisci pomodoro, spezie e harissa e cuoci 10 minuti. / Fai delle conche, rompi le uova, copri e cuoci 5 minuti. / Servi con il pane.
+
+Maaqouda con insalata|dz|PC|45||b|w59
+patate 260, uova 1, pangrattato 20, aglio 0.4, cipolle 25, cumino 0.5, curcuma 0.3, prezzemolo 4, o14, pomodori 100, lattuga 60, yogurt_greco 50, s2
+Lessa le patate con la buccia, sbucciale e schiacciale. / Unisci uovo, pangrattato, aglio, cipolla, spezie e prezzemolo. / Forma delle frittelle e rosolale nell'olio 4 minuti per lato. / Servi con insalata, pomodoro e yogurt.
+
+Couscous libico di verdure|ly|PC|35|||w909
+couscous 75, carote 50, zucchine 70, peperoni 60, fagiolini 50, ceci 100, pomodori 80, cipolle 40, cumino 1, coriandolo_semi 1, curcuma 0.5, paprika 0.5, o14, s2
+Rosola cipolla e verdure a cubetti nell'olio per 8 minuti. / Unisci spezie, pomodoro, ceci e un bicchiere d'acqua e cuoci 12 minuti. / [couscous] / Servi il couscous con le verdure e il loro sugo.
+
+Tajine di pesce alla libica|ly|C|30|||w3520
+platessa 170, pomodori 180, concentrato 8, cipolle 60, aglio 0.6, cumino 1, paprika 1, coriandolo_semi 0.5, limoni 0.2, prezzemolo 4, pane 90, o12, s2
+Rosola cipolla e aglio nell'olio, aggiungi spezie, pomodoro, concentrato e mezzo bicchiere d'acqua. / Cuoci 10 minuti. / Adagia i filetti scongelati, copri e cuoci 8 minuti. / Servi con prezzemolo, limone e pane.
+
+Sharba di manzo e verdure|ly|C|60||ka|w3138
+spezzatino_manzo 100, patate 80, carote 50, sedano 30, peperoni 40, zucchine 50, ceci 60, concentrato 12, pastina 30, cumino 0.5, cannella 0.2, menta 1, limoni 0.2, o8, s2
+Rosola la carne a pezzetti con sedano e carote nell'olio. / Unisci concentrato, spezie e acqua a coprire e cuoci 30 minuti. / Aggiungi patate, peperone e zucchine e cuoci 15 minuti. / Unisci ceci e pastina e cuoci 8 minuti. Finisci con menta e limone.
+
+Shakshuka con manzo|ly|C|30|||w3135
+macinato_manzo 100, uova 1.5, peperoni 120, pomodori 180, cipolle 50, aglio 0.5, cumino 1, paprika 1, prezzemolo 4, pane 80, o8, s2
+Rosola cipolla, aglio e carne nell'olio per 6 minuti. / Unisci peperoni e spezie, poi i pomodori, e cuoci 12 minuti. / Rompi le uova nel sugo, copri e cuoci 5 minuti. / Servi con prezzemolo e pane.
+
+Mafrum in teglia|ly|C|60|f|k|w2002
+patate 250, macinato_manzo 120, pelati 150, cipolle 50, aglio 0.6, cumino 1, paprika 1, cannella 0.2, prezzemolo 4, o12, s2
+Sbollenta le patate a fette spesse per 5 minuti. / Rosola cipolla, aglio, carne e spezie nell'olio. / [F200] / Alterna in teglia patate e carne e copri con i pelati schiacciati. / Cuoci 35 minuti e servi con prezzemolo.
+
+Tajine tunisino di patate, tonno e uova|tn|PC|40|f|a|p44
+uova 1.5, patate 150, tonno 60, emmental 30, cipolle 40, prezzemolo 8, olive 15, o8, lattuga 60, pepe 0.2
+Rosola patate a dadini piccoli e cipolla nell'olio per 12 minuti. / [F180] / Mescola uova, tonno sgocciolato, formaggio, olive, prezzemolo e patate. / Versa in pirofila unta e cuoci 20 minuti. / Servi a quadrotti con l'insalata.
+
+Tajine maadnous al pollo|tn|PC|45|f|a|p79
+petto_pollo 90, uova 1.5, patate 120, prezzemolo 15, emmental 25, cipolle 40, cumino 0.5, coriandolo_semi 0.5, curcuma 0.5, paprika 0.5, o10, insalata 50, s2
+Rosola cipolla, pollo a dadini e metà spezie nell'olio per 6 minuti. / Aggiungi patate a dadini e poca acqua e cuoci 12 minuti, finché è asciutto. / [F180] / Mescola con uova, formaggio, prezzemolo e resto delle spezie. / Cuoci in pirofila 20 minuti e servi con l'insalata.
+
+Insalata méchouia con tonno|tn|PC|35|f|c
+peperoni 200, pomodori 180, cipolle 50, aglio 0.5, tonno 80, uova 1, olive 15, capperi 4, limoni 0.2, o10, pane 80, s1
+[F230] / Arrostisci peperoni, pomodori, cipolla e aglio per 25 minuti. / Spellali e tritali grossolanamente, poi condisci con limone, olio e sale. / Completa con tonno, uovo sodo, olive e capperi e servi con il pane.
+
+Involtini di cavolo alla croata|hr|C|70||ka|w126
+verza 180, macinato_misto 120, pancetta 15, riso 35, cipolle 50, passata 120, aglio 0.4, cannella 0.1, limoni 0.1, patate 120, o6, sp
+Sbollenta le foglie di verza 3 minuti. / Impasta carne, pancetta, cipolla, aglio, riso, scorza di limone, cannella, sale e pepe. / Avvolgi il ripieno nelle foglie e disponi gli involtini stretti in pentola. / Copri con passata e acqua e cuoci 50 minuti a fuoco dolce. Servi con patate lesse.
+
+Pollo in salsa di noci|al|C|35||x|w47
+petto_pollo 150, noci 28, uova 0.5, farina 6, burro 8, aglio 0.4, basmati 65, sp
+Cuoci il pollo coperto con un bicchiere d'acqua salata per 12 minuti e tieni il liquido. / Tosta la farina finché imbiondisce, unisci burro, liquido, aglio e noci tritate e addensa 5 minuti. / Fuori dal fuoco aggiungi il tuorlo stemperato. / [basmati] / Affetta il pollo, copri con la salsa e servi con il riso.
+
+Tavë kosi di agnello allo yogurt|al|C|75|f|ck|w197
+agnello 170, yogurt 180, uova 1, riso 40, farina 8, burro 8, aglio 0.4, origano 0.5, lattuga 60, sp
+[F190] / Rosola l'agnello nel burro e trasferiscilo in pirofila con aglio, riso, origano e un bicchiere d'acqua. / Cuoci coperto 30 minuti. / Mescola yogurt, uovo, farina, sale e pepe e versali sulla carne. / Cuoci altri 30 minuti, finché è gonfio e dorato. Servi con l'insalata.
+
+Fërgesë di peperoni e feta|al|PC|30|||w3601
+peperoni 200, pomodori 200, feta 60, ricotta 50, farina 4, burro 8, peperoncino 0.2, o8, pane 100
+Rosola peperoni e pomodori a pezzetti nell'olio per 12 minuti. / In un altro pentolino sciogli il burro con la farina, unisci feta e ricotta e mescola fino a una crema. / Unisci le verdure, cuoci 5 minuti e servi con il pane.
+
+Zuppa della vedova maltese|mt|PC|35|||w3239
+uova 1.5, ricotta 70, patate 100, zucchine 60, cavolfiore 60, piselli 60, pelati 100, concentrato 10, cipolle 40, dado 3, o8, pane 60
+Rosola la cipolla nell'olio, unisci tutte le verdure a pezzi, pomodoro, concentrato e 450 ml di brodo. / Cuoci 20 minuti. / Rompi le uova nella zuppa, copri e cuoci 4 minuti. / Aggiungi la ricotta a cucchiaiate e servi con il pane.
+
+Aljotta di pesce|mt|PC|35||x|p332
+merluzzo 140, pomodori 180, cipolle 60, aglio 1.2, riso 50, limoni 0.4, menta 2, origano 0.5, o12, dado 3, pane 40
+Rosola cipolla e aglio nell'olio, unisci i pomodori e cuoci 8 minuti. / Aggiungi 500 ml di brodo, riso e origano e cuoci 13 minuti. / Unisci il pesce a pezzi e cuoci altri 5 minuti. / Finisci con menta e limone e servi con il pane.
+
+Ross il-forn|mt|PC|60|f|k|w2923
+riso_insalate 80, macinato_misto 80, bacon 15, pelati 150, concentrato 10, uova 0.5, parmigiano 25, cipolle 30, aglio 0.4, o5, sp
+Rosola cipolla, bacon e aglio nell'olio, poi la carne. / Unisci concentrato e pelati e cuoci 12 minuti. / [F200] / Mescola in pirofila riso crudo, sugo, uovo sbattuto, metà parmigiano e due volumi di acqua. / Copri con il parmigiano rimasto e cuoci 40 minuti, finché ha assorbito tutto ed è dorato.
+
+Froga maltese di patate e formaggio|mt|PC|30|||w1313
+patate 180, uova 2, cheddar 30, cipollotti 20, prezzemolo 5, o10, pomodori 120, sp
+Lessa le patate e schiacciale. / Mescolale con cipollotto, formaggio, prezzemolo e uova. / Cuoci a cucchiaiate nell'olio, 3 minuti per lato, e servi con i pomodori conditi.
+
+Pasta con fagioli e yogurt alla levantina|lb|PC|20||x
+penne 80, yogurt_greco 120, ceci 100, aglio 0.4, pinoli 8, burro 10, paprika_aff 1, menta 1, s2
+[pasta] / Mescola lo yogurt a temperatura ambiente con aglio, sale e due cucchiai di acqua di cottura. / Tosta pinoli e ceci nel burro con la paprika per 4 minuti. / Condisci la pasta con lo yogurt e versa sopra ceci, burro e menta.
+
+Pide di carne|tr|PC|35|f|
+pasta_pizza 130, macinato_manzo 90, peperoni 60, pomodori 70, cipolle 40, cumino 1, paprika 1, prezzemolo 5, limoni 0.2, o5, s1
+[F230] / Trita finissime le verdure e mescolale con carne, spezie e sale. / Stendi la pasta in ovali, copri con il ripieno e ripiega i bordi a barchetta. / Cuoci 15 minuti e servi con prezzemolo e limone.
+
+Insalata di arance, finocchi e olive con sgombro|ma|PC|15||x
+arance 180, finocchi 120, olive 20, cipolla_rossa 15, sgombro 80, pane 80, o8, cumino 0.3, sp
+Pela le arance a vivo e tagliale a fette. / Affetta sottili finocchio e cipolla. / Condisci con olio, cumino, sale e pepe, unisci olive e sgombro e servi con il pane.

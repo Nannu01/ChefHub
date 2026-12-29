@@ -1,0 +1,179 @@
+Fajitas di manzo|mx|PC|25||c|w310
+bistecca 130, tortillas 80, peperoni 120, cipolle 60, lime 0.5, soia 8, cumino 0.5, peperoncino 0.2, zucchero_canna 3, coriandolo 4, yogurt_greco 40, o9
+Marina la carne a strisce con lime, soia, cumino, peperoncino, zucchero e un cucchiaio d'olio. / Rosola peperoni e cipolla in padella rovente per 7 minuti e toglili. / Cuoci la carne sgocciolata 3 minuti a fuoco vivo. / Servi nelle tortillas calde con yogurt e coriandolo.
+
+Fajitas di gamberi|mx|PC|20|||p103
+gamberi 160, tortillas 85, peperoni 120, cipolla_rossa 50, lime 0.6, aglio 0.6, paprika_aff 1, soia 4, avocado 50, coriandolo 4, o8
+Condisci i gamberi con metà lime, aglio, paprika e soia. / Rosola peperoni e cipolla nell'olio a fuoco vivo per 8 minuti. / Aggiungi i gamberi e cuoci 3 minuti. / Servi nelle tortillas con avocado, coriandolo e lime.
+
+Quesadilla di fagioli neri e formaggio|mx|PC|15||b|w2850
+tortillas 90, cheddar 45, fagioli_neri 100, pomodori 80, cipollotti 12, coriandolo 4, lime 0.3, yogurt_greco 40, o4
+Schiaccia metà dei fagioli e mescolali con gli altri, cipollotto e metà coriandolo. / Farcisci mezza tortilla con fagioli e formaggio e chiudila. / Tostala in padella unta 3 minuti per lato, finché il formaggio fila. / Servi con pomodoro condito con lime e yogurt.
+
+Quesadilla di spinaci e funghi|mx|PC|20||
+tortillas 90, mozzarella 60, spinaci 80, funghi 90, cipolle 30, cumino 0.5, avocado 40, lime 0.3, o7, s1
+Rosola funghi e cipolla nell'olio per 7 minuti, unisci spinaci e cumino e asciuga bene. / Farcisci le tortillas con verdure e mozzarella ben sgocciolata e chiudile. / Tostale 3 minuti per lato. / Servi con avocado schiacciato con lime e sale.
+
+Tacos di manzo speziato|mx|PC|20||cb|w3512
+macinato_manzo 120, taco_shell 45, cipolle 40, cumino 1, paprika 1, peperoncino 0.2, concentrato 8, lattuga 40, pomodori 80, cheddar 20, yogurt_greco 30, s1
+Rosola la carne in padella calda finché è ben colorita e aggiungi la cipolla. / Unisci spezie, concentrato, sale e mezzo bicchiere d'acqua e cuoci 7 minuti. / Scalda i gusci di taco. / Farcisci con carne, lattuga, pomodoro, formaggio e yogurt.
+
+Enchiladas rosse di salsiccia e uova|mx|C|50|f|k|w1163
+tortillas 85, salsiccia 70, uova 0.5, passata 150, peperoncino 0.4, paprika 1.5, cipolle 40, aglio 0.4, panna 20, pecorino 10, lattuga 50, o4
+Rosola cipolla e aglio nell'olio, unisci passata, paprika e peperoncino, cuoci 12 minuti e lega con uovo e panna fuori dal fuoco. / Rosola la salsiccia sbriciolata e mescolala con due cucchiai di salsa. / [F190] / Farcisci e arrotola le tortillas, copri con salsa e pecorino e cuoci 15 minuti. / Servi con la lattuga.
+
+Enchiladas al formaggio|mx|C|40|f|k|w612
+tortillas 85, cheddar 55, cipolle 50, passata 130, farina 5, paprika 2, cumino 0.5, peperoncino 0.2, dado 1, insalata 60, o8
+Scalda farina e spezie nell'olio, versa passata e 100 ml di brodo e cuoci 8 minuti. / Farcisci le tortillas con formaggio e cipolla tritata e arrotolale. / [F190] / Copri con la salsa e il formaggio rimasto e cuoci 18 minuti. / Servi con l'insalata.
+
+Enchiladas verdi di pollo|mx|C|45|fr|x
+tortillas 85, petto_pollo 110, zucchine 100, peperoncino_fresco 5, coriandolo 8, lime 0.6, cipolle 40, yogurt_greco 60, mozzarella 40, o7, s2
+Lessa il pollo 12 minuti e sfilaccialo. / Rosola zucchine, cipolla e peperoncino nell'olio e frullali con coriandolo, lime, sale e yogurt. / [F200] / Farcisci le tortillas con pollo e un po' di salsa, arrotolale, copri con il resto e la mozzarella e cuoci 18 minuti.
+
+Chilaquiles con uovo|mx|BP|20||c|w708
+nachos 45, uova 1.5, passata 130, peperoncino 0.2, aglio 0.3, cipolla_rossa 10, feta 20, coriandolo 3, lime 0.2, avocado 40, o4
+Cuoci passata, aglio e peperoncino nell'olio per 8 minuti. / Aggiungi i nachos, mescola velocemente e togli dal fuoco prima che si ammorbidiscano troppo. / Servi con uova al tegamino, feta, avocado, cipolla, coriandolo e lime.
+
+Cochinita pibil all'arancia|mx|C|120||cka|p40
+spezzatino_maiale 170, arance 120, limoni 0.3, paprika 2, cumino 1, origano 0.5, cannella 0.1, aglio 0.8, concentrato 5, tortillas 75, cipolla_rossa 30, aceto 6, o5, sp
+Mescola succo d'arancia e limone, spezie, aglio, concentrato, sale e pepe e versali sulla carne. / Rosola nell'olio, unisci la marinata e un bicchiere d'acqua, copri e cuoci a fuoco dolcissimo per 1 ora e 45 minuti. / Marina la cipolla con aceto e un pizzico di sale. / Sfilaccia la carne nella sua salsa e servi nelle tortillas con la cipolla.
+
+Carnitas di maiale|mx|C|100||ca|p273
+spezzatino_maiale 170, dado 2, cumino 1, origano 0.5, aglio 0.8, peperoncino 0.3, alloro 0.2, tortillas 80, cavolo_viola 60, lime 0.4, coriandolo 4, avocado 35, o4
+Metti in pentola carne, 250 ml di brodo, aglio e spezie, copri e cuoci 80 minuti. / Togli il coperchio, fai evaporare e rosola la carne nell'olio finché i bordi sono croccanti. / Sfilacciala e bagnala con lime. / Servi nelle tortillas con cavolo a striscioline, avocado e coriandolo.
+
+Zuppa di tortilla e pollo|mx|PC|30||c|w3649
+petto_pollo 120, nachos 35, pelati 150, concentrato 6, cipolle 50, aglio 0.4, cumino 0.5, mais 50, avocado 45, coriandolo 4, lime 0.4, dado 4, o6
+Rosola cipolla e aglio nell'olio, unisci cumino, pelati, concentrato e 450 ml di brodo. / Aggiungi il pollo intero e cuoci 14 minuti, poi sfilaccialo. / Unisci il mais e scalda. / Servi con nachos sbriciolati, avocado, coriandolo e lime.
+
+Zuppa messicana di pomodoro e mais|mx|PC|25|||w2129
+passata 200, peperoni 90, pomodori 80, mais 110, cipolle 70, dado 3, fagioli_neri 80, coriandolo 3, tortillas 40, o11, zucchero 1
+Rosola la cipolla nell'olio, poi i peperoni a dadini per 6 minuti. / Unisci pomodori, passata, zucchero e 250 ml di brodo e cuoci 10 minuti. / Aggiungi mais e fagioli e cuoci 4 minuti. / Servi con coriandolo e strisce di tortilla tostate.
+
+Riso rosso messicano con uova|mx|PC|30|||w2124
+riso_insalate 75, uova 1.5, cipolle 50, peperoni 60, pomodori 110, cumino 0.5, fagioli_neri 70, coriandolo 3, lime 0.2, o11, s2
+Tosta il riso nell'olio finché è dorato, mescolando. / Unisci cipolla, peperone e cumino e cuoci 3 minuti. / Aggiungi pomodori tritati, fagioli e due volumi d'acqua salata, copri e cuoci 17 minuti. / Servi con uova al tegamino, coriandolo e lime.
+
+Riso messicano ricco|mx|PC|30||b|p284
+riso_insalate 70, macinato_manzo 80, piselli 40, mais 50, fagioli_neri 70, concentrato 15, cipolle 40, paprika_aff 1, peperoncino 0.2, o7, s2
+Cuoci il riso al dente e scolalo. / Rosola cipolla e carne nell'olio per 7 minuti con paprika e peperoncino. / Unisci concentrato e poca acqua, poi piselli, mais e fagioli. / Aggiungi il riso e salta 4 minuti.
+
+Chili colorado di manzo|mx|C|130||ka|w712
+spezzatino_manzo 170, paprika 4, peperoncino 0.4, passata 80, cipolle 70, aglio 0.6, farina 6, cumino 0.5, origano 0.5, dado 2, riso_int 60, o8
+Infarina la carne e rosolala nell'olio. / Unisci cipolla e aglio, poi paprika, cumino, origano e peperoncino. / Versa passata e 350 ml di brodo, copri e cuoci 1 ora e 45 minuti a fuoco dolce. / [riso] / Servi insieme.
+
+Chili verde di maiale|mx|C|60|||w2264
+macinato_misto 120, peperoni 150, peperoncino_fresco 6, pelati 80, cipolle 60, origano 0.5, cumino 1, coriandolo_semi 1, dado 3, tortillas 60, burro 5, farina 4, coriandolo 4
+Rosola la carne con la cipolla nel burro finché è dorata e spolvera di farina. / Unisci peperoni a pezzetti, peperoncino, spezie, pelati e 350 ml di brodo. / Cuoci 35 minuti a fuoco dolce. / Servi con coriandolo e tortillas calde.
+
+Tacos di bistecca e cipolla|mx|PC|15||c|w3366
+bistecca 140, tortillas 90, cipolle 30, coriandolo 6, lime 0.6, ravanelli 25, avocado 45, o6, sp
+Cuoci la bistecca unta e salata in padella rovente 2-3 minuti per lato e lasciala riposare. / Scalda le tortillas in padella asciutta. / Taglia la carne a dadini e mescolala con lime. / Farcisci con cipolla cruda tritata, coriandolo, ravanelli e avocado.
+
+Tacos di pollo sfilacciato alle cipolle rosse|mx|PC|45||a|p413
+petto_pollo 140, cipolla_rossa 100, paprika 2, cumino 0.5, lime 0.6, tortillas 85, emmental 20, lattuga 40, pomodori 60, coriandolo 3, dado 1, o6
+Disponi in casseruola le cipolle affettate con l'olio e appoggia sopra il pollo coperto di spezie. / Aggiungi mezzo lime e mezzo bicchiere di brodo, copri e cuoci 25 minuti a fuoco dolce. / Sfilaccia il pollo e mescolalo con le cipolle. / Servi nelle tortillas con formaggio, lattuga, pomodoro, coriandolo e lime.
+
+Chimichanga al forno|mx|C|40|f|b|p309
+tortillas 85, macinato_manzo 100, peperoni 70, pomodori 70, cipolle 50, cumino 1, paprika 1, cheddar 25, yogurt_greco 40, insalata 50, o6, s1
+Rosola cipolla, peperone e carne in metà olio con le spezie, poi unisci i pomodori e asciuga 6 minuti. / [F210] / Farcisci le tortillas con carne e formaggio, piegale a pacchetto e ungile. / Cuocile 16 minuti, girandole a metà, finché sono croccanti. / Servi con yogurt e insalata.
+
+Chalupas ai fagioli|mx|PC|20||x|w590
+tortillas 70, fagioli_borlotti 160, feta 35, lattuga 50, pomodori 90, cipolla_rossa 15, cumino 0.5, lime 0.3, coriandolo 3, o10
+[F200] / Ungi le tortillas e cuocile 8 minuti, finché sono croccanti. / Schiaccia i fagioli scolati e scaldali in padella con olio e cumino. / Spalma le tortillas con i fagioli e copri con lattuga, pomodoro, cipolla, feta, coriandolo e lime.
+
+Taco salad di pollo|mx|P|25||a|w3510
+petto_pollo 120, fagioli_rossi 100, lattuga 90, pomodori 90, avocado 45, cheddar 15, nachos 25, cipolla_rossa 15, cumino 0.5, paprika 1, yogurt_greco 40, salsa_piccante 3, lime 0.4, o5, s1
+Rosola il pollo a dadini nell'olio con cumino, paprika e sale per 7 minuti. / Mescola yogurt, lime e salsa piccante. / Componi l'insalata con lattuga, fagioli, pomodoro, cipolla, avocado e formaggio. / Aggiungi pollo, salsa e nachos sbriciolati all'ultimo.
+
+Tacos vegetariani di tofu speziato|mx|PC|25||x|w3756
+tofu 150, tortillas 85, fagioli_borlotti 80, cipolle 40, aglio 0.4, paprika 2, cumino 1, peperoncino 0.2, concentrato 8, lattuga 40, pomodori 60, lime 0.3, o9, s1
+Sbriciola il tofu ben asciutto e rosolalo nell'olio 8 minuti, finché è dorato. / Unisci cipolla, aglio, spezie, concentrato e tre cucchiai d'acqua. / Schiaccia i fagioli e scaldali. / Farcisci le tortillas con fagioli, tofu, lattuga, pomodoro e lime.
+
+Nachos gratinati con manzo|mx|C|25|f|bk|w1093
+nachos 60, macinato_manzo 90, cheddar 30, fagioli_neri 70, peperoni 50, pomodori 80, cipollotti 12, jalapeno 8, cumino 0.5, yogurt_greco 40, lime 0.2
+Rosola la carne con il cumino in padella calda e unisci fagioli e peperone per 5 minuti. / [F200] / Disponi i nachos in teglia, copri con carne e formaggio e cuoci 8 minuti. / Completa con pomodoro, cipollotto, jalapeño, yogurt e lime.
+
+Polpettone messicano ai fagioli neri|mx|C|65|f|a|p101
+macinato_manzo 110, fagioli_neri 60, mais 30, passata 80, pangrattato 14, cumino 1, paprika 1, cipolle 30, patate 180, coriandolo 3, o6, s2
+[F190] / Mescola carne, fagioli, mais, tre quarti della passata, pangrattato, cipolla, spezie e sale. / Forma il polpettone in uno stampo, copri con la passata rimasta e circondalo con patate a spicchi unte. / Cuoci 50 minuti, lascia riposare 10 minuti e servi con coriandolo.
+
+Fagioli borrachos con riso|mx|PC|35||a|p399
+fagioli_borlotti 200, birra 80, pomodori 100, cipolle 60, aglio 0.8, origano 0.5, cumino 0.5, paprika 2, bacon 20, riso_int 50, coriandolo 4, o5, s1
+Rosola bacon e cipolla nell'olio, poi l'aglio. / Unisci pomodori, spezie, birra e fagioli scolati e cuoci 20 minuti scoperto. / [riso] / Servi con coriandolo.
+
+Tostadas di fagioli rifritti e uovo|mx|BP|20||k|p366
+fagioli_borlotti 120, tortillas 50, uova 1, burro 6, cipolle 25, aglio 0.4, cumino 0.5, paprika 0.5, feta 15, lime 0.2, o3
+Rosola cipolla e aglio in burro e olio per 3 minuti. / Unisci fagioli, spezie e due cucchiai d'acqua e schiaccia fino a una crema. / Tosta le tortillas finché sono rigide. / Servi con fagioli, uovo al tegamino, feta e lime.
+
+Ceviche di gamberi con avocado|mx|P|25||x|w3158
+gamberi 180, lime 1.5, cipolla_rossa 25, pomodori 90, cetrioli 80, avocado 60, coriandolo 6, peperoncino_fresco 4, mais 50, nachos 30, s1
+Lessa i gamberi in acqua salata per 2 minuti e raffreddali in acqua fredda. / Tagliali a pezzi e condiscili con il succo di lime e il sale per 10 minuti. / Unisci cipolla, pomodoro, cetriolo, peperoncino, mais e coriandolo. / Completa con avocado e servi con i nachos.
+
+Pollo croccante alla paprika affumicata|mx|C|45|f|x|w731
+cosce_pollo 170, polenta 25, lime 0.5, paprika_aff 3, aglio_polv 1, peperoncino 0.3, passata 20, mais 80, cavolo_cappuccio 80, maionese 6, yogurt_greco 30, o10, sp
+Marina il pollo con lime, passata, metà paprika e sale. / [F210] / Passalo nella farina di mais mescolata con il resto delle spezie, irroralo d'olio e cuoci 35 minuti. / Condisci cavolo e mais con yogurt e maionese e servi insieme.
+
+Pollo al lime e miele alla griglia|mx|PC|25|||w733
+petto_pollo 150, lime 0.7, miele 7, paprika_aff 1.5, peperoncino 0.2, aglio 0.4, mais 80, fagioli_neri 80, pomodori 80, coriandolo 4, riso_int 40, o9, s2
+[riso] / Mescola metà lime, miele, paprika, peperoncino, aglio, sale e metà olio e condisci il pollo. / Cuocilo su piastra calda 5-6 minuti per lato. / Mescola mais, fagioli, pomodoro, coriandolo, lime e olio rimasti e servi con riso e pollo.
+
+Quesadilla di gamberi con salsa di mango|mx|PC|25||x|w916
+tortillas 85, gamberi 110, mozzarella 45, peperoni 60, mango 90, pomodori 40, cipolla_rossa 15, lime 0.5, coriandolo 4, o6, s1
+Mescola mango, pomodoro e cipolla a dadini con lime e coriandolo. / Rosola peperone e gamberi a pezzetti nell'olio per 4 minuti. / Farcisci le tortillas con gamberi e mozzarella e tostale 3 minuti per lato. / Servi con la salsa di mango.
+
+Salmone con salsa di mango e menta|mx|PC|20|||w1480
+salmone 140, mango 110, lime 0.6, peperoncino_fresco 3, menta 3, miele 3, cipolla_rossa 10, riso_int 70, valeriana 40, o7, s2
+[riso] / Mescola mango a dadini, lime, peperoncino, menta, miele, cipolla e un pizzico di sale. / Cuoci il salmone unto in padella calda 4 minuti per lato. / Servi con riso, valeriana e salsa.
+
+Burger di salmone piccante|mx|PC|25||x|w726
+salmone 130, panini_burger 70, peperoncino_fresco 3, salsa_bbq 12, maionese 8, lime 0.3, lattuga 30, cetrioli 50, paprika_aff 1, pangrattato 6, o4, s1
+Trita il salmone a coltello con pangrattato, peperoncino, paprika, lime e sale e forma un burger compatto. / Raffreddalo in frigo 10 minuti. / Cuocilo nell'olio 3-4 minuti per lato e spennellalo di salsa barbecue. / Servi nel panino tostato con maionese, lattuga e cetriolo.
+
+Taco casserole|mx|C|40|f|bk|w3508
+macinato_manzo 110, tortillas 65, cheddar 30, passata 130, cumino 1, paprika 1.5, aglio 0.4, peperoncino 0.2, mais 50, lattuga 60, yogurt_greco 30, o3, s1
+Rosola la carne nell'olio con le spezie, unisci passata, aglio e mais e cuoci 8 minuti. / [F200] / Alterna in pirofila tortillas a pezzi, carne e formaggio. / Cuoci 15 minuti e servi con lattuga e yogurt.
+
+Tamale pie di verdure e tofu|mx|C|45|f|x|w3618
+tofu 120, polenta 45, cheddar 25, cipolle 40, sedano 30, peperoni 60, carote 50, passata 120, mais 50, paprika 1, cumino 1, o9, s2
+Rosola cipolla, sedano, peperone e carota nell'olio, poi il tofu sbriciolato e le spezie. / Unisci passata e mais e cuoci 8 minuti. / Prepara una polenta morbida con quattro volumi d'acqua salata. / [F200] / Versa il ripieno in pirofila, copri con polenta e formaggio e cuoci 22 minuti.
+
+Burrito di maiale ai peperoni|mx|PC|60||a|w2731
+spezzatino_maiale 130, tortillas 90, peperoni 100, cipolle 50, aglio 0.5, passata 60, lime 0.4, coriandolo 5, cipollotti 15, cumino 1, riso_int 25, yogurt_greco 30, o4, s2
+Rosola la carne a pezzetti nell'olio con cipolla e aglio. / Unisci peperoni, passata, cumino e mezzo bicchiere d'acqua e cuoci coperto 40 minuti. / [riso] / Condisci la carne con lime, coriandolo e cipollotto. / Farcisci le tortillas con riso, carne e yogurt e arrotola.
+
+Chili vegano ai tre fagioli|mx|PC|35||ca|w711
+fagioli_rossi 90, fagioli_neri 80, fagioli_cannellini 60, mais 40, pelati 160, concentrato 8, peperoni 70, cipolle 60, aglio 0.6, cumino 1.5, paprika 1, peperoncino 0.3, cacao 2, riso_int 35, o11, s1
+Rosola cipolla, aglio e peperone nell'olio per 7 minuti con le spezie. / Unisci pelati, concentrato, cacao e un bicchiere d'acqua e cuoci 10 minuti. / Aggiungi fagioli e mais e cuoci 14 minuti. / [riso] / Servi insieme.
+
+Zuppa di fagioli neri e salsa verde|mx|PC|25|r|a|w368
+fagioli_neri 240, dado 3, cumino 1, coriandolo 8, lime 0.6, peperoncino_fresco 4, cipolle 40, aglio 0.4, yogurt_greco 50, tortillas 45, o10
+Rosola cipolla e aglio in metà olio con il cumino. / Unisci fagioli scolati e 300 ml di brodo, cuoci 10 minuti e frulla. / Frulla coriandolo, peperoncino, lime e olio rimasto per la salsa verde. / Servi con salsa, yogurt e tortillas tostate.
+
+Quesadilla di pollo teriyaki|mx|PC|25||x|w681
+petto_pollo 110, tortillas 85, peperoni 80, cipolle 40, teriyaki 15, sesamo 3, mozzarella 40, aglio 0.3, coriandolo 3, olio_sesamo 5
+Rosola cipolla, peperoni e aglio nell'olio di sesamo per 7 minuti. / Aggiungi il pollo a striscioline, cuocilo 5 minuti e glassalo con la salsa teriyaki e il sesamo. / Farcisci le tortillas con pollo, verdure e mozzarella. / Tosta 3 minuti per lato e servi con coriandolo.
+
+Peperoni ripieni alla messicana con noci|mx|C|55|f|x|w710
+peperoni 260, macinato_manzo 100, mele 40, pere 40, uvetta 8, noci 15, latte 60, primo_sale 25, cannella 0.2, cipolle 30, melograno 15, riso_int 30, o5, s2
+Rosola cipolla e carne nell'olio, poi mela e pera a dadini, uvetta, cannella e il riso già lessato. / [F200] / Farcisci i peperoni e cuocili con poca acqua 35 minuti. / Frulla o trita noci, latte e formaggio fino a una salsa. / Servi con la salsa fredda e il melograno.
+
+Arroz con pollo e lime|mx|C|40||b
+cosce_pollo 150, riso_insalate 75, peperoni 70, cipolle 50, pelati 90, piselli 40, paprika 1, cumino 1, dado 3, lime 0.4, coriandolo 4, o7
+Dora il pollo nell'olio e toglilo. / Rosola cipolla e peperone, unisci spezie e riso e tosta 2 minuti. / Aggiungi pelati e due volumi di brodo, rimetti il pollo, copri e cuoci 20 minuti. / Unisci i piselli, fai riposare 5 minuti e servi con lime e coriandolo.
+
+Tacos al pastor in padella|mx|PC|30||c
+lonza 140, ananas 80, tortillas 85, paprika 2, cumino 0.5, origano 0.5, aceto 5, aglio 0.5, cipolla_rossa 20, coriandolo 5, lime 0.4, peperoncino 0.2, o8, s1
+Marina la carne a fettine con paprika, cumino, origano, aceto, aglio, peperoncino, sale e metà olio. / Rosola l'ananas a pezzetti finché è caramellato e toglilo. / Cuoci la carne a fuoco vivo per 6 minuti e tagliala piccola. / Servi nelle tortillas con ananas, cipolla, coriandolo e lime.
+
+Elote bowl, mais arrostito e pollo|mx|PC|20||x
+mais 150, petto_pollo 120, feta 25, yogurt_greco 40, maionese 6, lime 0.5, paprika_aff 1, coriandolo 5, avocado 40, riso_int 40, o5
+[riso] / Tosta il mais asciutto in padella rovente finché prende colore. / Rosola il pollo a striscioline nell'olio con metà paprika per 7 minuti. / Mescola yogurt, maionese e lime. / Componi la ciotola con riso, mais, pollo, salsa, feta, avocado e coriandolo.
+
+Sopa seca di spaghetti|mx|PC|25||x
+spaghetti 85, pelati 170, peperoncino_fresco 4, aglio 0.4, cipolle 40, dado 3, feta 25, avocado 40, coriandolo 4, lime 0.2, o10
+Spezza gli spaghetti e tostali nell'olio finché sono bruni, poi toglili. / Frulla o schiaccia pelati, aglio, cipolla e peperoncino e cuoci la salsa 5 minuti. / Unisci gli spaghetti e 300 ml di brodo e cuoci finché il liquido è assorbito. / Servi con feta, avocado, coriandolo e lime.
+
+Patate dolci ripiene alla tex-mex|mx|PC|50|f|x
+patate_dolci 280, fagioli_neri 120, mais 40, cheddar 25, yogurt_greco 40, cipollotti 12, cumino 0.5, paprika 1, lime 0.3, coriandolo 3, o6, s1
+[F200] / Buca le patate dolci e cuocile intere 45 minuti. / Scalda fagioli e mais nell'olio con le spezie. / Apri le patate, farciscile con fagioli e formaggio e rimettile in forno 5 minuti. / Servi con yogurt, cipollotto, coriandolo e lime.

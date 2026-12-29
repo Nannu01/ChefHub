@@ -1,7 +1,6 @@
-import { RAW_RECIPES } from './recipes.raw';
 import { ING, type Ingredient } from './ingredients';
 
-export type Cuisine = 'it' | 'me' | 'as' | 'mx' | 'in' | 'mo';
+export type Cuisine = 'it' | 'me' | 'eu' | 'am' | 'as' | 'mx' | 'in' | 'mo';
 export type MealType = 'B' | 'P' | 'C';
 export type Tool = 'f' | 'a' | 'r' | 'm';
 
@@ -10,6 +9,8 @@ export interface Recipe {
   id: string;
   name: string;
   cuisine: Cuisine;
+  /** paese d'origine (ISO a due lettere), se ne ha uno preciso */
+  from?: string;
   meals: MealType[];
   time: number;
   tools: Tool[];
@@ -18,17 +19,21 @@ export interface Recipe {
   ings: RecipeIng[];
   steps: string[];
   photo?: string;
+  /** pagina da cui la ricetta è importata oppure tradotta e adattata */
   source?: string;
+  sourceName?: string;
   user?: boolean;
 }
 
 export const CUISINES: Record<Cuisine, { name: string; emoji: string; ex: string }> = {
   it: { name: 'Italiana', emoji: '🍝', ex: 'Pasta, risotti, comfort food' },
-  me: { name: 'Mediterranea', emoji: '🐟', ex: 'Pesce, bowl, insalate' },
-  as: { name: 'Asiatica', emoji: '🍜', ex: 'Saltati in padella, noodles' },
-  mx: { name: 'Messicana', emoji: '🌮', ex: 'Tacos, fajitas, chili' },
+  me: { name: 'Mediterranea', emoji: '🫒', ex: 'Grecia, Spagna, Marocco, Libano' },
+  eu: { name: 'Europea', emoji: '🥘', ex: 'Francia, Germania, Nord ed Est' },
+  as: { name: 'Asiatica', emoji: '🍜', ex: 'Saltati in padella, noodles, bowl' },
   in: { name: 'Indiana', emoji: '🍛', ex: 'Curry, dal, spezie' },
-  mo: { name: 'Dal mondo', emoji: '🌍', ex: 'Piatti semplici e internazionali' },
+  mx: { name: 'Messicana', emoji: '🌮', ex: 'Tacos, fajitas, chili' },
+  am: { name: 'Americana', emoji: '🍔', ex: 'Stati Uniti, Caraibi, Sudamerica' },
+  mo: { name: 'Creativa', emoji: '🌍', ex: 'Incontri di sapori e idee nuove' },
 };
 export const MEALS: Record<MealType, { name: string; emoji: string; hint: string }> = {
   B: { name: 'Colazione', emoji: '🥣', hint: "Porridge, toast, yogurt" },
@@ -42,17 +47,7 @@ export const TOOLS: Record<Tool, { name: string; emoji: string }> = {
   m: { name: 'Microonde', emoji: '📡' },
 };
 
-export const RECIPES: Recipe[] = RAW_RECIPES.trim().split(/\n\s*\n/).map((b) => {
-  const [head, ings, steps] = b.trim().split('\n');
-  const [id, name, cuisine, meals, time, tools, tags] = head.split('|');
-  return {
-    id, name, cuisine: cuisine as Cuisine, meals: [...meals] as MealType[], time: +time,
-    tools: [...tools] as Tool[], tags: tags ? tags.split(',') : [],
-    ings: ings.split(',').map((x) => { const [i, q] = x.trim().split(' '); return { id: i, qty: +q }; }),
-    steps: steps.split(' / ').map((s) => s.trim()),
-    photo: `ricette/${id}.webp`,
-  };
-});
+export { RECIPES } from './catalogo';
 
 export type Lookup = (id: string) => Ingredient | undefined;
 export const baseLookup: Lookup = (id) => ING[id];
