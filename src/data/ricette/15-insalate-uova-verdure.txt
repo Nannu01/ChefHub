@@ -1,0 +1,295 @@
+Panzanella toscana|it|P|20||ca
+pane 100, pomodori 200, cetrioli 90, cipolla_rossa 25, basilico 5, aceto 8, tonno 40, o12, s2
+Bagna il pane raffermo in acqua e aceto, strizzalo e sbriciolalo. / Taglia pomodori, cetriolo e cipolla sottili. / Condisci tutto con olio, sale e basilico. / Unisci il tonno e fai riposare in frigo almeno 20 minuti.
+
+Insalata di farro, tonno e pomodorini|it|P|30||ab
+farro 70, tonno 65, pomodorini 130, mais 35, olive 12, basilico 4, cetrioli 60, o8, s1
+[farro] / Raffredda il farro con un filo d'olio. / Taglia pomodorini e cetriolo. / Mescola tutto con tonno, mais, olive, basilico, olio e sale.
+
+Insalata di farro, zucchine e gamberi|it|P|35||a
+farro 65, gamberi 110, zucchine 130, limoni 0.4, menta 1.5, mandorle 10, o11, s2
+[farro] / Rosola le zucchine a dadini in metà olio per 6 minuti e unisci i gamberi per altri 3. / Emulsiona il resto dell'olio con limone e sale. / Mescola tutto con menta e mandorle e servi tiepido o freddo.
+
+Insalata di farro, pesche e prosciutto|it|P|30||xa
+farro 65, pesche 120, prosciutto_crudo 30, rucola 40, feta 30, aceto_bals 5, noci 6, o8
+[farro] / Raffredda il farro. / Taglia le pesche a spicchi sottili e il prosciutto a listarelle. / Mescola tutto con rucola e feta. / Condisci con olio, aceto balsamico e noci.
+
+Insalata d'orzo con verdure e pesto|it|P|40||a
+orzo 70, pesto 20, zucchine 80, pomodorini 100, mozzarella 50, fagiolini 60, o3, s1
+[orzo] / Lessa i fagiolini a pezzetti con l'orzo per gli ultimi 8 minuti. / Rosola le zucchine a dadini nell'olio. / Fai raffreddare, poi mescola con pesto, pomodorini, mozzarella e sale.
+
+Insalata di pollo, sedano e grana|it|P|25||c
+petto_pollo 140, sedano 70, insalata 70, parmigiano 16, noci 10, limoni 0.3, senape 4, pane 75, o10, s1
+Cuoci il pollo su piastra 6 minuti per lato e taglialo a strisce. / Emulsiona olio, limone, senape e sale. / Condisci insalata, sedano e pollo. / Completa con scaglie di parmigiano e noci e servi con il pane.
+
+Insalata di pollo, avocado e arance|it|P|20||x
+petto_pollo 135, avocado 60, arance 120, valeriana 60, melograno 20, semi_zucca 8, pane 65, limoni 0.2, o6, s1
+Cuoci il pollo su piastra 6 minuti per lato e affettalo. / Pela l'arancia a vivo e taglia l'avocado. / Condisci la valeriana con olio, limone e sale. / Componi con pollo, frutta e semi e servi con il pane.
+
+Insalata di pollo, mele e gorgonzola|it|P|20||x
+petto_pollo 130, mele 100, gorgonzola 25, radicchio 60, sedano 40, noci 10, aceto_mele 6, miele 3, pane 65, o8
+Cuoci il pollo su piastra 6 minuti per lato e taglialo a cubetti. / Emulsiona olio, aceto e miele. / Condisci radicchio, sedano e mela a fettine. / Completa con pollo, gorgonzola e noci e servi con il pane.
+
+Insalata di tacchino, fagiolini e patate|it|P|30||a
+fesa_tacchino 130, patate 200, fagiolini 120, pomodorini 80, senape 5, aceto 5, basilico 3, o12, s2
+Lessa le patate a cubi con i fagiolini per 12 minuti. / Cuoci il tacchino su piastra e taglialo a strisce. / Emulsiona olio, senape, aceto e sale. / Condisci tutto con pomodorini e basilico.
+
+Insalata di manzo, rucola e pere|it|P|15||x
+bistecca 130, rucola 50, pere 100, pecorino 14, noci 8, aceto_bals 6, pane 70, o8, sp
+Cuoci la carne su piastra rovente 2-3 minuti per lato e falla riposare. / Affetta la pera e condiscila con rucola, olio e aceto balsamico. / Aggiungi la carne a fettine, sale, pepe, pecorino e noci. / Servi con il pane.
+
+Insalata di bresaola, carciofi e grana|it|P|15||
+bresaola 60, carciofi 1.5, parmigiano 18, limoni 0.5, rucola 30, pane 95, o13, pepe 0.2
+Pulisci i carciofi, affettali sottilissimi e condiscili subito con limone e metà olio. / Disponi bresaola e rucola nel piatto. / Copri con carciofi e scaglie di parmigiano. / Finisci con olio e pepe e servi con il pane.
+
+Insalata di fagioli, tonno e cipolla|it|P|10||ca
+fagioli_cannellini 200, tonno 70, cipolla_rossa 25, prezzemolo 5, aceto 5, pomodorini 80, pane 45, o8, pepe 0.2
+Affetta la cipolla sottile e lasciala in acqua e aceto per 5 minuti. / Scola i fagioli e il tonno. / Mescola tutto con pomodorini, prezzemolo, olio, aceto e pepe. / Servi con il pane.
+
+Insalata di borlotti, radicchio e speck|it|P|15||
+fagioli_borlotti 200, radicchio 80, speck 30, cipolla_rossa 15, aceto_mele 6, pane 50, rosmarino 0.2, o11
+Rosola lo speck a listarelle in un cucchiaino d'olio finché è croccante. / Scalda i fagioli nella stessa padella con il rosmarino. / Condisci il radicchio con olio, aceto e cipolla. / Unisci fagioli e speck e servi con il pane.
+
+Insalata di ceci, rucola e uova|it|P|15||
+ceci 190, uova 1.3, rucola 45, pomodorini 100, cipolla_rossa 12, limoni 0.3, pane 45, o9, s1
+Rassoda le uova per 8 minuti. / Scola i ceci e condiscili con olio, limone, sale e cipolla. / Unisci pomodorini e rucola. / Completa con le uova a spicchi e servi con il pane.
+
+Insalata di ceci, zucca e feta|it|PC|35|f|a
+ceci 160, zucca 200, feta 45, spinaci 50, cipolla_rossa 25, semi_zucca 8, paprika_aff 0.5, limoni 0.3, o9
+[F210] / Cuoci in teglia zucca a cubetti e cipolla con metà olio e paprika per 24 minuti. / Unisci i ceci negli ultimi 5 minuti. / Emulsiona il resto dell'olio con limone. / Mescola tutto con spinaci, feta e semi.
+
+Insalata di lenticchie, feta e barbabietola|it|P|15||a
+lenticchie_scatola 190, barbabietola 110, feta 45, noci 10, valeriana 40, aceto_bals 5, senape 3, pane 40, o8
+Taglia la barbabietola a cubetti. / Emulsiona olio, aceto balsamico e senape. / Condisci le lenticchie scolate. / Unisci barbabietola, valeriana, feta e noci e servi con il pane.
+
+Insalata di lenticchie, salmone affumicato e finocchi|it|P|15||x
+lenticchie_scatola 170, salmone_affumicato 50, finocchi 120, arance 80, aneto 0.5, limoni 0.2, pane 55, o9
+Affetta il finocchio sottilissimo e pela l'arancia a vivo. / Condisci le lenticchie con olio e limone. / Unisci finocchio, arancia e aneto. / Copri con il salmone e servi con il pane.
+
+Insalata nizzarda all'italiana|it|P|25||c
+tonno 70, uova 1, patate 170, fagiolini 100, pomodorini 100, olive 15, acciughe 4, insalata 50, aceto 5, o7
+Lessa patate a pezzi e fagiolini per 12 minuti e l'uovo per 9 minuti. / Disponi l'insalata nel piatto. / Aggiungi patate, fagiolini, pomodorini, tonno, uovo, olive e acciughe. / Condisci con olio e aceto.
+
+Insalata di patate, fagiolini e uova|it|PC|30||ca
+patate 230, fagiolini 150, uova 1.5, cipolla_rossa 15, prezzemolo 4, aceto 7, tonno 30, o11, s2
+Lessa patate a cubi e fagiolini per 12 minuti e rassoda le uova. / Emulsiona olio, aceto e sale. / Condisci le verdure tiepide con cipolla e prezzemolo. / Completa con uova a spicchi e tonno.
+
+Insalata tiepida di calamari e ceci|it|P|25||
+calamari 170, ceci 130, sedano 50, pomodorini 90, limoni 0.5, prezzemolo 5, pane 45, o11, s1
+Scotta i calamari ad anelli in acqua bollente salata per 2 minuti. / Scalda appena i ceci. / Mescola tutto con sedano, pomodorini, prezzemolo, olio, limone e sale. / Servi con il pane.
+
+Insalata di gamberi, avocado e pompelmo|it|P|15||x
+gamberi 160, avocado 70, pompelmo 130, lattuga 70, yogurt_greco 35, maionese 7, limoni 0.2, erba_cipollina 2, pane 70, o3, s1
+Scotta i gamberi in padella con l'olio per 3 minuti. / Pela il pompelmo a vivo e taglia l'avocado. / Mescola yogurt, maionese, limone, sale ed erba cipollina. / Componi con la lattuga, condisci e servi con il pane.
+
+Insalata di finocchi, arance e sgombro|it|P|10||c
+finocchi 190, arance 130, sgombro 80, olive 18, cipolla_rossa 10, pane 80, o7, pepe 0.2
+Affetta i finocchi molto sottili. / Pela le arance a vivo e tagliale a spicchi. / Unisci olive, cipolla e sgombro sgocciolato. / Condisci con olio e pepe e servi con il pane.
+
+Insalata di cavolo cappuccio, speck e mele|it|P|15||x
+cavolo_cappuccio 160, speck 35, mele 90, aceto_mele 8, cumino 0.3, pane_segale 85, formaggio_fresco 40, o10, s1
+Affetta il cavolo sottilissimo e massaggialo con sale e aceto. / Rosola lo speck a listarelle finché è croccante. / Unisci mela a fiammifero, cumino, olio e speck. / Servi con pane di segale e formaggio.
+
+Insalata di spinaci, pere e formaggio di capra|it|P|10||x
+spinaci 80, pere 120, caprino 50, nocciole 15, aceto_bals 5, miele 3, pane 80, o8, s1
+Emulsiona olio, aceto balsamico, miele e sale. / Condisci gli spinaci con la pera a fettine. / Tosta il pane e spalmane metà con il caprino. / Completa con caprino a fiocchi e nocciole tritate.
+
+Insalata di anguria, feta e olive|it|P|10||x
+anguria 280, feta 65, olive 20, menta 2, cipolla_rossa 15, cetrioli 80, pane 85, o9, limoni 0.2
+Taglia anguria e cetriolo a cubi. / Unisci cipolla sottile, olive e menta. / Condisci con olio e limone. / Completa con feta sbriciolata e servi con il pane.
+
+Prosciutto e melone con bruschetta|it|P|10||cb
+prosciutto_crudo 60, melone 280, pane 80, pomodorini 90, mozzarella 40, basilico 2, o6
+Taglia il melone a fette e avvolgilo con il prosciutto. / Tosta il pane. / Condisci i pomodorini con olio e basilico e mettili sul pane. / Servi con la mozzarella.
+
+Quinoa con zucchine, ceci e limone|it|P|25||a
+quinoa 65, zucchine 130, ceci 90, limoni 0.5, menta 1.5, mandorle 10, feta 25, o8, s1
+[quinoa] / Rosola le zucchine a dadini in metà olio per 6 minuti. / Unisci ceci e quinoa e scalda. / Condisci con limone, menta, mandorle, feta, olio e sale.
+
+Quinoa con salmone, asparagi e piselli|it|PC|25||
+quinoa 60, salmone 100, asparagi 110, piselli 70, limoni 0.3, aneto 0.5, yogurt_greco 40, o6, s2
+[quinoa] / Lessa asparagi a pezzi e piselli per 5 minuti. / Cuoci il salmone in padella con un filo d'olio 4 minuti per lato e sfaldalo. / Mescola tutto con olio, limone, aneto e sale e servi con lo yogurt.
+
+Bulgur con pomodorini, tonno e capperi|it|P|15||a
+bulgur 75, tonno 70, pomodorini 150, capperi 6, olive 12, basilico 4, limoni 0.3, o8
+[bulgur] / Taglia i pomodorini e condiscili con olio, limone e basilico. / Unisci bulgur, tonno, capperi e olive. / Fai riposare 10 minuti prima di servire.
+
+Bulgur con pollo, peperoni e yogurt|it|PC|30||
+bulgur 65, petto_pollo 120, peperoni 130, yogurt_greco 60, menta 1.5, limoni 0.3, paprika 1, o10, s2
+[bulgur] / Rosola i peperoni a dadini in metà olio per 9 minuti. / Unisci il pollo a cubetti con paprika e sale e cuoci 8 minuti. / Mescola con il bulgur e il resto dell'olio. / Servi con yogurt, limone e menta.
+
+Couscous con verdure estive e mozzarella|it|P|20||ab
+couscous 75, zucchine 90, peperoni 80, pomodorini 90, mozzarella 55, basilico 4, o11, s2
+[couscous] / Rosola zucchine e peperoni a dadini nell'olio per 9 minuti. / Mescola con il couscous, i pomodorini e il basilico. / Fai intiepidire, aggiungi mozzarella e sale.
+
+Couscous alla trapanese veloce|it|C|40||c
+couscous 75, merluzzo 110, gamberi 60, pomodori 100, cipolle 40, aglio 0.4, mandorle 10, cannella 0.1, dado 2, prezzemolo 4, o11
+Rosola cipolla e aglio nell'olio, unisci pomodori, cannella e 350 ml di brodo e cuoci 12 minuti. / Aggiungi merluzzo a pezzi e gamberi e cuoci 6 minuti. / Usa parte del brodo bollente per gonfiare il couscous, coperto, per 5 minuti. / Servi con pesce, mandorle tostate e prezzemolo.
+
+Couscous con salsiccia e zucca|it|C|30||k
+couscous 70, salsiccia 60, zucca 160, cipolle 35, uvetta 8, rosmarino 0.3, dado 1, o6
+Rosola la salsiccia sbriciolata e toglila. / Cuoci cipolla e zucca a dadini nell'olio con rosmarino e un bicchiere di brodo per 12 minuti. / [couscous] / Mescola tutto con uvetta e salsiccia.
+
+Frittata di patate e cipolle|it|PC|35||ck
+uova 2, patate 180, cipolle 70, parmigiano 10, insalata 70, pane 30, o12, sp
+Rosola patate a fettine sottili e cipolle nell'olio per 15 minuti, coperte. / Sbatti uova, parmigiano, sale e pepe e versale sulle verdure. / Cuoci 5 minuti per lato a fuoco dolce. / Servi con insalata e pane.
+
+Frittata al forno con asparagi e pecorino|it|PC|35|f|b
+uova 2, asparagi 150, pecorino 14, latte 25, menta 0.5, pane 75, o8, pepe 0.2, s1
+[F190] / Lessa gli asparagi a rondelle per 4 minuti. / Sbatti uova, latte, pecorino, menta, sale e pepe. / Versa tutto in una pirofila unta e cuoci 20 minuti. / Servi con il pane.
+
+Frittata di ricotta e spinaci al forno|it|PC|35|f|ab
+uova 1.7, ricotta 70, spinaci_surg 120, parmigiano 10, noce_moscata 0.1, pane 70, o5, s1
+[F190] / Asciuga gli spinaci in padella con metà olio. / Sbatti uova, ricotta, parmigiano, noce moscata e sale e unisci gli spinaci. / Versa in teglia unta e cuoci 22 minuti. / Servi con il pane.
+
+Frittata con carciofi|it|PC|35||c
+uova 2, carciofi 1.5, aglio 0.3, prezzemolo 4, pecorino 8, pane 80, limoni 0.2, o9, sp
+Pulisci i carciofi, tagliali a spicchi sottili e tienili in acqua e limone. / Rosolali nell'olio con l'aglio e un goccio d'acqua per 12 minuti. / Unisci le uova sbattute con pecorino, prezzemolo, sale e pepe. / Cuoci 5 minuti per lato e servi con il pane.
+
+Frittata di bietole e scamorza|it|PC|25||
+uova 2, bietole 170, scamorza 30, aglio 0.3, pane 75, o7, sp
+Lessa le bietole 5 minuti, strizzale e tritale. / Rosolale nell'olio con l'aglio. / Unisci le uova sbattute con sale e pepe e la scamorza a dadini. / Cuoci 5 minuti per lato e servi con il pane.
+
+Frittata di funghi e speck|it|PC|25||
+uova 2, funghi 130, speck 20, erba_cipollina 2, pane 75, insalata 50, o9, pepe 0.2
+Rosola i funghi a fettine nell'olio per 8 minuti e unisci lo speck a listarelle. / Sbatti le uova con pepe ed erba cipollina e versale in padella. / Cuoci 4-5 minuti per lato. / Servi con insalata e pane.
+
+Frittatine arrotolate con prosciutto e formaggio|it|PC|20||cb
+uova 2, prosciutto_cotto 30, formaggio_fresco 40, rucola 20, latte 15, pane 70, pomodorini 80, o5
+Sbatti le uova con il latte. / Cuoci due frittatine sottili in padella unta, 2 minuti per lato. / Spalmale di formaggio, aggiungi prosciutto e rucola e arrotolale. / Tagliale a fette e servi con pomodorini e pane.
+
+Uova al tegamino con asparagi e pane|it|PC|20||c
+uova 2, asparagi 200, burro 8, fontina 15, cipollotti 15, pane 85, pepe 0.2, o3, s1
+Lessa gli asparagi per 7 minuti. / Sciogli burro e olio in padella con il cipollotto, adagia gli asparagi e rompi sopra le uova. / Copri con la fontina a fettine e il coperchio e cuoci 4 minuti. / Finisci con sale e pepe e servi con pane tostato.
+
+Uova strapazzate ai funghi|it|PC|15||x
+uova 2.2, funghi_misti 130, burro 6, pane 85, erba_cipollina 2, parmigiano 8, o5, sp
+Rosola i funghi nell'olio a fuoco vivo per 7 minuti e salali. / Abbassa la fiamma, aggiungi il burro e le uova sbattute e mescola piano finché sono cremose. / Finisci con parmigiano, pepe ed erba cipollina. / Servi su pane tostato.
+
+Uova in cocotte con spinaci e fontina|it|C|25|f|
+uova 1.8, spinaci_surg 130, fontina 25, panna 20, noce_moscata 0.1, pane 85, o4, s1
+[F190] / Asciuga gli spinaci in padella con olio, noce moscata e sale. / Distribuiscili in ciotole da forno, versa la panna e rompi sopra le uova. / Copri con la fontina e cuoci 12 minuti. / Servi con pane tostato.
+
+Uova con piselli e pomodoro|it|PC|20||c
+uova 2, piselli 130, passata 130, cipolle 30, basilico 3, pane 60, o8, s2
+Rosola la cipolla nell'olio, unisci passata e sale e cuoci 6 minuti. / Aggiungi i piselli e cuoci 6 minuti. / Rompi le uova nel sugo, copri e cuoci 4-5 minuti. / Servi con basilico e pane.
+
+Uova ripiene di tonno con insalata di patate|it|P|30||cab
+uova 1.6, tonno 40, maionese 9, capperi 3, patate 220, fagiolini 80, prezzemolo 3, aceto 5, o6, s1
+Rassoda le uova per 9 minuti e lessa patate e fagiolini a pezzi per 12 minuti. / Dividi le uova e mescola i tuorli con tonno, maionese e capperi. / Farcisci gli albumi con la crema. / Condisci le verdure con olio, aceto, sale e prezzemolo e servi insieme.
+
+Caponata siciliana con uova|it|PC|45||ca
+melanzane 230, sedano 60, cipolle 50, pomodori 100, olive_verdi 20, capperi 6, aceto 9, zucchero 4, pinoli 5, uova 1, pane 55, o14
+Rosola le melanzane a cubetti in due terzi dell'olio e toglile. / Cuoci cipolla e sedano nel resto dell'olio, unisci pomodori, olive e capperi e cuoci 10 minuti. / Aggiungi melanzane, aceto e zucchero e fai evaporare; finisci con i pinoli. / Servi tiepida con uovo sodo e pane.
+
+Peperonata con uova e pane|it|PC|40||ca
+peperoni 240, cipolle 70, passata 100, uova 1.6, basilico 3, pane 80, aglio 0.3, o9, s2
+Rosola cipolla e aglio nell'olio per 6 minuti. / Unisci i peperoni a strisce, copri e cuoci 12 minuti. / Aggiungi passata e sale e cuoci altri 12 minuti. / Rompi le uova nella peperonata, copri 5 minuti e servi con basilico e pane.
+
+Ciambotta con provola|it|PC|45||ca
+melanzane 120, peperoni 110, zucchine 110, patate 150, pomodori 110, cipolle 40, scamorza 40, basilico 4, pane 40, o14, s2
+Rosola la cipolla nell'olio, unisci patate e peperoni a pezzi e cuoci 10 minuti. / Aggiungi melanzane e zucchine e cuoci 8 minuti. / Unisci pomodori e sale, copri e cuoci 16 minuti. / Spegni, aggiungi scamorza a dadini e basilico e servi con il pane.
+
+Melanzane alla pizzaiola|it|PC|30|f|cb
+melanzane 280, passata 130, mozzarella 65, origano 0.5, capperi 3, basilico 3, pane 80, o11, s1
+[F210] / Cuoci in teglia le melanzane a fette spesse unte e salate per 16 minuti. / Copri ogni fetta con passata, capperi, origano e mozzarella. / Cuoci altri 8 minuti. / Servi con basilico e pane.
+
+Melanzane ripiene di riso e pomodoro|it|C|60|f|a
+melanzane 290, riso_int 45, pomodorini 120, scamorza 35, capperi 4, basilico 4, parmigiano 8, aglio 0.3, o13, s1
+Lessa il riso al dente. / [F200] / Svuota le melanzane e cuoci i gusci unti per 15 minuti. / Rosola la polpa a dadini con aglio, pomodorini e capperi in padella per 9 minuti. / Mescola con riso, scamorza, basilico e sale, farcisci, copri di parmigiano e cuoci 18 minuti.
+
+Peperoni ripieni di tonno e pane|it|C|45|f|ca
+peperoni 290, tonno 65, pane 45, capperi 5, olive 12, uova 0.4, prezzemolo 4, parmigiano 8, passata 60, o7
+Bagna il pane, strizzalo e mescolalo con tonno, capperi, olive, uovo, prezzemolo e parmigiano. / [F190] / Farcisci i peperoni tagliati a metà. / Mettili in pirofila con passata, olio e poca acqua. / Cuoci 35 minuti.
+
+Zucchine ripiene di ricotta e menta|it|PC|45|f|b
+zucchine 310, ricotta 100, uova 0.4, parmigiano 12, menta 1.5, pangrattato 14, limoni 0.2, pane 60, o9, s1
+Taglia le zucchine a metà, svuotale e trita la polpa. / Rosola la polpa in metà olio e mescolala con ricotta, uovo, parmigiano, menta, scorza di limone e sale. / [F200] / Farcisci le zucchine, copri con pangrattato e olio e cuoci 28 minuti. / Servi con il pane.
+
+Cipolle ripiene al forno|it|C|65|f|ck
+cipolle 260, macinato_misto 70, pane 25, uova 0.4, parmigiano 12, noce_moscata 0.1, prezzemolo 3, patate 100, o9, sp
+Lessa le cipolle intere 12 minuti, tagliale a metà e togli il cuore. / Trita i cuori e mescolali con carne, pane bagnato, uovo, parmigiano, prezzemolo, noce moscata, sale e pepe. / [F190] / Farcisci le cipolle e mettile in teglia con patate a fettine e olio. / Cuoci 38 minuti.
+
+Funghi ripieni con insalata di farro|it|C|45|f|
+funghi 210, farro 45, salsiccia 45, pangrattato 14, parmigiano 8, prezzemolo 4, aglio 0.3, rucola 30, pomodorini 60, o8
+[farro] / Trita i gambi dei funghi e rosolali con salsiccia sbriciolata e aglio. / Unisci pangrattato, parmigiano e prezzemolo. / [F200] / Farcisci le cappelle, ungile e cuocile 18 minuti. / Servi con farro condito con rucola e pomodorini.
+
+Patate ripiene con broccoli e formaggio|it|C|65|f|kb
+patate 300, broccoli 110, fontina 35, yogurt_greco 40, speck 15, erba_cipollina 2, o6, s1
+[F200] / Buca le patate e cuocile intere 50 minuti, oppure 10 minuti in microonde. / Lessa i broccoli per 6 minuti. / Svuota le patate, schiaccia la polpa con yogurt, sale e metà formaggio e unisci i broccoli. / Farcisci, copri con fontina e speck e gratina 8 minuti.
+
+Gateau di patate|it|C|65|f|cab
+patate 270, prosciutto_cotto 30, scamorza 30, uova 0.5, parmigiano 10, latte 30, pangrattato 8, burro 8, noce_moscata 0.1, insalata 60, o2
+Lessa le patate e schiacciale con latte, metà burro, parmigiano, uova e noce moscata. / [F200] / Stendi metà purè in una pirofila unta con pangrattato, copri con prosciutto e scamorza e poi con il resto. / Finisci con pangrattato e burro e cuoci 28 minuti. / Servi con l'insalata.
+
+Crocchette di patate e tonno al forno|it|PC|45|f|ab
+patate 240, tonno_nat 65, uova 0.5, pangrattato 25, prezzemolo 4, parmigiano 8, insalata 70, o12, s1
+Lessa le patate e schiacciale. / Mescolale con tonno, metà uovo, parmigiano, prezzemolo e sale e forma le crocchette. / [F210] / Passale in uovo e pangrattato, ungile e cuocile 22 minuti. / Servi con l'insalata.
+
+Sformato di patate, porri e salsiccia|it|C|60|f|k
+patate 250, porri 110, salsiccia 60, latte 60, uova 0.5, emmental 15, noce_moscata 0.1, o5, s1
+Affetta le patate sottili e sbollentale 5 minuti. / Rosola porri e salsiccia sbriciolata nell'olio per 10 minuti. / [F190] / Alterna in pirofila patate e porri, versa uova e latte sbattuti con noce moscata e sale e copri con emmental. / Cuoci 32 minuti.
+
+Sformato di cavolfiore e prosciutto|it|C|50|f|b
+cavolfiore 280, prosciutto_cotto 35, uova 1, latte 60, emmental 20, pangrattato 10, noce_moscata 0.1, pane 45, o6, s1
+Lessa il cavolfiore per 10 minuti e schiaccialo in modo grossolano. / [F190] / Mescola con uova, latte, prosciutto a dadini, metà formaggio, noce moscata e sale. / Versa in pirofila unta e copri con emmental e pangrattato. / Cuoci 28 minuti e servi con il pane.
+
+Sformato di carote e ricotta|it|PC|55|fr|b
+carote 240, ricotta 100, uova 1, parmigiano 14, noce_moscata 0.1, pangrattato 8, pane 50, o7, s1
+Lessa le carote a rondelle per 13 minuti e frullale. / [F180] / Unisci ricotta, uova, parmigiano, noce moscata e sale. / Versa in uno stampo unto con pangrattato. / Cuoci 34 minuti e servi con il pane.
+
+Finocchi gratinati con prosciutto|it|C|45|f|cb
+finocchi 300, latte 140, farina 10, burro 9, prosciutto_cotto 35, parmigiano 10, noce_moscata 0.1, pane 65, s1
+Lessa i finocchi a spicchi per 10 minuti. / Prepara la besciamella con burro, farina, latte, noce moscata e sale. / [F200] / Avvolgi i finocchi nel prosciutto, disponili in pirofila e copri con besciamella e parmigiano. / Cuoci 18 minuti e servi con il pane.
+
+Radicchio al forno con speck, provola e polenta|it|C|35|f|k
+radicchio 220, speck 25, scamorza 45, polenta 60, aceto_bals 4, timo 0.2, o9, s1
+[F200] / Condisci il radicchio a spicchi con olio, aceto balsamico, timo e sale. / Cuocilo in teglia 14 minuti. / Copri con speck e scamorza e cuoci altri 6 minuti. / Servi con la polenta istantanea.
+
+Broccoli e ceci al forno con tahina|it|PC|35|f|x
+broccoli 230, ceci 160, tahina 12, limoni 0.4, aglio 0.3, paprika_aff 1, couscous 40, o9, s2
+[F210] / Condisci broccoli a cimette e ceci asciutti con olio, paprika e metà sale. / Cuoci in teglia 22 minuti. / [couscous] / Mescola tahina, limone, aglio, sale e poca acqua. / Servi le verdure sul couscous con la salsa.
+
+Cavolfiore arrosto con uvetta, pinoli e acciughe|it|PC|40|f|x
+cavolfiore 290, uvetta 12, pinoli 10, acciughe 7, pangrattato 14, prezzemolo 4, ceci 80, pane 35, o11
+[F220] / Condisci il cavolfiore a fette e i ceci con metà olio e cuocili 26 minuti, girandoli. / Sciogli le acciughe nel resto dell'olio, unisci pangrattato, pinoli e uvetta e tosta 3 minuti. / Copri il cavolfiore con il condimento e il prezzemolo e servi con il pane.
+
+Verza stufata con fagioli e scamorza|it|PC|35||k
+verza 220, fagioli_borlotti 150, scamorza 35, cipolle 40, passata 40, rosmarino 0.3, dado 1, pane 45, o9
+Rosola cipolla e rosmarino nell'olio. / Unisci la verza a strisce, la passata e un bicchiere di brodo e cuoci coperto 18 minuti. / Aggiungi i fagioli e cuoci 6 minuti. / Spegni, unisci la scamorza a dadini e servi con il pane.
+
+Lenticchie in umido con uovo in camicia|it|PC|40||a
+lenticchie 75, carote 40, sedano 30, cipolle 40, concentrato 12, alloro 0.2, uova 1, dado 2, pane 35, o9, aceto 3
+[trito] / Unisci lenticchie, concentrato, alloro e 500 ml di brodo e cuoci 28 minuti. / Cuoci l'uovo in acqua che sobbolle con l'aceto per 3 minuti. / Servi le lenticchie con l'uovo sopra e il pane.
+
+Ceci in umido con spinaci e pomodoro|it|PC|25||a
+ceci 220, spinaci 120, passata 110, cipolle 40, aglio 0.4, paprika 0.5, pane 55, o11, s1
+Rosola cipolla e aglio nell'olio con la paprika. / Unisci passata e sale e cuoci 7 minuti. / Aggiungi ceci e mezzo bicchiere d'acqua e cuoci 8 minuti. / Unisci gli spinaci per 3 minuti e servi con il pane.
+
+Polpette di ceci e spinaci|it|PC|35|r|ab
+ceci 190, spinaci_surg 80, pangrattato 24, uova 0.4, parmigiano 10, passata 110, limoni 0.2, pane 25, o10, s1
+Asciuga gli spinaci in padella. / Frulla i ceci e mescolali con spinaci, pangrattato, uovo, parmigiano, scorza di limone e sale. / Forma le polpette e rosolale nell'olio. / Scalda la passata, tuffa le polpette per 5 minuti e servi con il pane.
+
+Polpette di melanzane|it|PC|45||cb
+melanzane 260, pane 45, uova 0.6, pecorino 16, pangrattato 18, basilico 3, aglio 0.3, passata 90, o12, s1
+Cuoci le melanzane a cubetti in padella con metà olio e l'aglio finché sono morbide. / Schiacciale con pane bagnato, uovo, pecorino, basilico e sale. / Forma le polpette, passale nel pangrattato e rosolale nel resto dell'olio. / Servi con la passata calda.
+
+Polpette di zucchine e feta|it|PC|35||x
+zucchine 230, feta 50, uova 0.6, pangrattato 28, menta 1.5, yogurt_greco 60, limoni 0.2, insalata 50, pane 30, o10
+Grattugia le zucchine, salale appena e strizzale bene. / Mescolale con feta, uovo, pangrattato e menta. / Forma delle polpette e rosolale nell'olio 4 minuti per lato. / Servi con yogurt al limone, insalata e pane.
+
+Burger di lenticchie e carote|it|PC|35|r|a
+lenticchie_scatola 180, carote 60, pangrattato 22, uova 0.4, curcuma 0.3, panini_burger 65, valeriana 30, yogurt_greco 35, senape 4, o8, s1
+Frulla metà delle lenticchie e mescolale con le altre, carota grattugiata, pangrattato, uovo, curcuma e sale. / Forma il burger e fallo rassodare in frigo. / Cuocilo nell'olio 4 minuti per lato. / Servi nel panino con yogurt alla senape e valeriana.
+
+Tofu alla pizzaiola|it|PC|25||x
+tofu 180, passata 150, capperi 5, olive 12, origano 0.5, aglio 0.4, pane 75, o9
+Asciuga il tofu e taglialo a fette. / Rosolalo nell'olio 3 minuti per lato e toglilo. / Scalda aglio, passata, capperi, olive e origano per 9 minuti. / Rimetti il tofu nel sugo per 5 minuti e servi con il pane.
+
+Tempeh in agrodolce con peperoni|it|PC|30||x
+tempeh 120, peperoni 150, cipolla_rossa 50, aceto_bals 8, miele 4, soia 7, riso_int 60, o8
+[riso] / Rosola il tempeh a cubetti in metà olio finché è dorato e toglilo. / Cuoci cipolla e peperoni nel resto dell'olio per 10 minuti. / Unisci aceto balsamico, miele, soia e tempeh e lucida 3 minuti.
+
+Seitan alla cacciatora|it|PC|35||x
+seitan 130, pomodori 150, olive 18, cipolle 40, sedano 30, carote 40, rosmarino 0.4, vino_rosso 30, polenta 55, o11, s1
+Rosola cipolla, sedano e carota a dadini nell'olio. / Unisci il seitan a fette, rosolalo e sfuma con il vino. / Aggiungi pomodori, olive, rosmarino e sale e cuoci 16 minuti. / Servi con la polenta istantanea.

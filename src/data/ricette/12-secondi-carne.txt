@@ -1,0 +1,271 @@
+Pollo arrosto con patate e rosmarino|it|C|60|f|cb
+cosce_pollo 190, patate 260, rosmarino 1, aglio 0.6, limoni 0.2, o10, sp
+[F200] / Condisci pollo e patate a spicchi con olio, rosmarino, aglio, sale e pepe. / Disponi tutto in teglia senza sovrapporre e cuoci 50 minuti, girando le patate a metà. / Bagna con il limone e fai riposare 5 minuti.
+
+Pollo ai peperoni alla romana|it|C|50||c
+cosce_pollo 180, peperoni 200, pomodori 110, aglio 0.6, vino_bianco 30, pane 70, origano 0.3, o7, sp
+Rosola il pollo nell'olio finché è dorato e sfuma con il vino. / Unisci aglio e pomodori a pezzi e cuoci 10 minuti. / Aggiungi i peperoni a strisce, sale, pepe e origano, copri e cuoci 25 minuti. / Servi con il pane.
+
+Pollo alla diavola con insalata|it|C|45|f|c
+cosce_pollo 200, peperoncino 0.4, paprika 1, limoni 0.4, rosmarino 0.5, insalata 90, pane 70, o8, s2
+Schiaccia il pollo e condiscilo con peperoncino, paprika, rosmarino, limone, sale e metà olio. / [F220] / Cuocilo su una griglia sopra la teglia per 35 minuti, girandolo una volta. / Servi con insalata e pane.
+
+Pollo al latte e salvia|it|C|35||kb
+petto_pollo 160, latte 130, farina 8, salvia 1, burro 7, noce_moscata 0.1, riso_int 60, carote 90, o4, sp
+[riso] / Infarina il pollo a bocconi e rosolalo in burro e olio con la salvia. / Aggiungi le carote a rondelle sottili e il latte e cuoci 16 minuti a fuoco dolce. / Regola con sale, pepe e noce moscata e servi con il riso.
+
+Pollo alle olive e capperi|it|C|35||
+petto_pollo 160, olive_verdi 25, capperi 6, pomodorini 140, vino_bianco 30, origano 0.3, aglio 0.4, couscous 60, o8
+Rosola il pollo a pezzi nell'olio con l'aglio e sfuma con il vino. / Unisci pomodorini, olive, capperi e origano e cuoci 15 minuti. / [couscous] / Servi insieme.
+
+Pollo all'arancia e finocchi in teglia|it|C|45|f|x
+cosce_pollo 170, finocchi 180, arance 120, patate 180, olive 15, semi_finocchio 0.4, miele 4, o9, sp
+[F200] / Condisci pollo, patate a cubetti e finocchi a spicchi con olio, semi di finocchio, sale e pepe. / Cuoci 25 minuti. / Aggiungi arancia a fette, olive e miele e cuoci altri 15 minuti.
+
+Pollo in porchetta con patate|it|C|60|f|c
+cosce_pollo 170, pancetta 15, semi_finocchio 0.6, rosmarino 0.6, aglio 0.6, patate 240, vino_bianco 20, o7, sp
+Trita rosmarino, aglio, semi di finocchio, sale e pepe e strofina il pollo. / [F200] / Avvolgi il pollo nella pancetta e mettilo in teglia con le patate a spicchi e l'olio. / Cuoci 50 minuti, bagnando con il vino a metà.
+
+Pollo alla mediterranea in teglia|it|C|45|f|ab
+petto_pollo 160, zucchine 110, peperoni 100, pomodorini 100, patate 170, olive 15, origano 0.5, o12, sp
+[F210] / Taglia patate e verdure a pezzi piccoli e condiscile con due terzi dell'olio, sale e origano. / Cuocile 18 minuti. / Unisci il pollo a cubi condito con il resto dell'olio e pepe, le olive e i pomodorini e cuoci 20 minuti.
+
+Pollo ripieno di spinaci e scamorza|it|C|40|f|
+petto_pollo 160, spinaci_surg 70, scamorza 25, patate_dolci 200, aglio 0.3, timo 0.3, o9, sp
+Asciuga gli spinaci in padella con l'aglio. / Apri il pollo a tasca, farciscilo con spinaci e scamorza e chiudilo con uno stecchino. / [F200] / Rosolalo 2 minuti per lato in un po' d'olio. / Finisci in forno con patate dolci a cubetti, olio, timo, sale e pepe per 24 minuti.
+
+Pollo al pesto e pomodorini in teglia|it|C|35|f|b
+petto_pollo 160, pesto 20, pomodorini 150, mozzarella 35, pane 70, zucchine 100, o3, s1
+[F200] / Metti in pirofila zucchine a rondelle e pomodorini con olio e sale. / Appoggia il pollo, spalmalo di pesto e cuoci 20 minuti. / Copri con la mozzarella sgocciolata, cuoci altri 5 minuti e servi con il pane.
+
+Involtini di pollo, prosciutto e fontina|it|C|30||cb
+petto_pollo 140, prosciutto_cotto 25, fontina 20, salvia 0.5, farina 5, vino_bianco 30, fagiolini 150, patate 150, o8, sp
+Lessa patate a pezzi e fagiolini per 12 minuti. / Farcisci il pollo sottile con prosciutto, fontina e salvia, arrotola e ferma con uno stecchino. / Infarina e rosola nell'olio 8 minuti, poi sfuma con il vino e copri 5 minuti. / Servi con le verdure condite.
+
+Spiedini di pollo, zucchine e pancetta|it|C|30||b
+petto_pollo 140, zucchine 130, pancetta 15, pomodorini 80, rosmarino 0.5, limoni 0.3, pane 80, o7, sp
+Alterna sugli spiedini pollo a cubi avvolto in poca pancetta, zucchine e pomodorini. / Condisci con olio, rosmarino, sale e pepe. / Cuoci su piastra calda per 14 minuti, girando spesso. / Servi con limone e pane.
+
+Polpette di pollo e zucchine|it|C|35||b
+macinato_pollo 140, zucchine 100, pane 25, uova 0.4, parmigiano 8, menta 1, patate 200, limoni 0.2, o10, sp
+Lessa le patate a pezzi. / Grattugia e strizza la zucchina e impastala con carne, pane bagnato, uovo, parmigiano, menta, sale e pepe. / Forma delle polpette e cuocile nell'olio 10 minuti, girandole. / Servi con patate e limone.
+
+Polpette di tacchino e ricotta al sugo|it|C|40||b
+fesa_tacchino 120, ricotta 45, pangrattato 15, uova 0.3, parmigiano 8, passata 170, basilico 3, aglio 0.3, pane 65, o8, sp
+Trita il tacchino e impastalo con ricotta, pangrattato, uovo, parmigiano, sale e pepe. / Scalda aglio, olio e passata per 8 minuti. / Tuffa le polpette nel sugo e cuoci coperto 18 minuti. / Servi con basilico e pane.
+
+Fesa di tacchino tonnata|it|P|30||ca
+fesa_tacchino 140, tonno_nat 50, yogurt_greco 40, maionese 8, capperi 5, acciughe 3, limoni 0.3, insalata 70, pane 80, o4
+Lessa il tacchino intero in acqua salata che sobbolle per 20 minuti e fallo raffreddare nel liquido. / Frulla tonno, yogurt, maionese, capperi, acciughe e limone. / Affetta la carne sottile e coprila con la salsa. / Servi con insalata condita e pane.
+
+Arrosto di tacchino alle mele|it|C|70|f|a
+fesa_tacchino 160, mele 120, cipolle 50, vino_bianco 40, salvia 0.6, patate 200, burro 6, dado 1, o7, sp
+Rosola il tacchino intero nell'olio con salvia, sale e pepe. / [F180] / Mettilo in teglia con mele, cipolle e patate a spicchi, bagna con vino e mezzo bicchiere di brodo. / Cuoci 50 minuti e fai riposare. / Frulla qualche mela con il fondo e il burro per la salsa.
+
+Straccetti di tacchino zucchine e curcuma|it|PC|25||
+fesa_tacchino 150, zucchine 180, curcuma 0.7, limoni 0.3, farina 5, riso_int 65, prezzemolo 3, o11, sp
+[riso] / Infarina il tacchino a striscioline e rosolalo in metà olio per 5 minuti. / Toglilo e cuoci le zucchine a bastoncini nel resto dell'olio per 6 minuti. / Riunisci tutto con curcuma, limone, sale, pepe e mezzo bicchiere d'acqua e cuoci 3 minuti; finisci con prezzemolo.
+
+Scaloppine al limone|it|PC|20||cb
+fettine_manzo 140, farina 10, limoni 0.5, burro 9, prezzemolo 4, insalata 80, pane 80, o7, sp
+Infarina la carne e rosolala in olio e metà burro 1-2 minuti per lato, poi salala. / Togli la carne, versa limone e mezzo bicchiere d'acqua e fai restringere con il resto del burro. / Rimetti la carne con prezzemolo e pepe per un minuto. / Servi con insalata e pane.
+
+Scaloppine al vino bianco e funghi|it|C|25||c
+lonza 140, funghi 130, farina 8, vino_bianco 40, prezzemolo 3, polenta 55, burro 6, o7, sp
+Prepara la polenta istantanea. / Rosola i funghi in metà olio per 7 minuti e toglili. / Infarina la carne e rosolala in burro e olio 2 minuti per lato. / Sfuma con il vino, rimetti i funghi con sale, pepe e prezzemolo e servi con la polenta.
+
+Scaloppine alla pizzaiola|it|PC|25||cb
+fettine_manzo 140, passata 150, capperi 4, origano 0.5, mozzarella 30, aglio 0.4, pane 75, insalata 60, o9
+Scalda aglio, olio, passata, origano e capperi per 10 minuti. / Unisci la carne e cuocila 3 minuti per lato nel sugo. / Copri con la mozzarella, metti il coperchio e spegni quando fonde. / Servi con pane e insalata.
+
+Bistecca ai ferri con verdure grigliate|it|PC|25||
+bistecca 160, zucchine 120, peperoni 100, melanzane 100, aceto_bals 5, aglio 0.3, prezzemolo 3, pane 70, o11, sp
+Griglia le verdure a fette su piastra calda, poche per volta. / Condiscile con olio, aceto balsamico, aglio e prezzemolo. / Asciuga la carne e cuocila su piastra rovente 2-3 minuti per lato, poi salala e pepala. / Fai riposare 3 minuti e servi con il pane.
+
+Tagliata con rucola e pomodorini|it|PC|20||c
+bistecca 170, rucola 40, pomodorini 120, parmigiano 12, aceto_bals 6, rosmarino 0.4, pane 80, o8, sp
+Porta la carne a temperatura ambiente. / Cuocila su piastra rovente 3 minuti per lato e falla riposare 5 minuti. / Scalda appena l'olio con il rosmarino. / Affetta la carne, condiscila con olio, sale e pepe e servi con rucola, pomodorini, scaglie di parmigiano, aceto balsamico e pane.
+
+Spezzatino di manzo con patate e piselli|it|C|120||cak
+spezzatino_manzo 160, patate 200, piselli 60, carote 40, cipolle 40, passata 50, vino_rosso 40, dado 2, alloro 0.2, o9
+Rosola la cipolla nell'olio, poi la carne finché è ben colorita. / Sfuma con il vino, unisci passata, alloro e 400 ml di brodo e cuoci coperto 75 minuti. / Aggiungi patate e carote a pezzi e cuoci 25 minuti. / Unisci i piselli negli ultimi 6 minuti.
+
+Brasato al vino rosso con polenta|it|C|170||cak
+spezzatino_manzo 170, vino_rosso 100, carote 50, sedano 30, cipolle 50, alloro 0.2, chiodi_garofano 0.05, rosmarino 0.3, concentrato 8, dado 2, polenta 55, burro 5, o6
+Rosola la carne nell'olio su tutti i lati. / Unisci le verdure tritate e falle appassire, poi versa il vino e lascia evaporare l'alcol. / Aggiungi concentrato, erbe, spezie e 300 ml di brodo, copri e cuoci 2 ore e 20 a fuoco minimo. / Prepara la polenta istantanea con il burro e servi insieme.
+
+Peposo dell'Impruneta|it|C|180||cak
+spezzatino_manzo 180, vino_rosso 120, aglio 1.2, pepe 1, concentrato 8, fagioli_cannellini 130, pane 40, salvia 0.5, o9, s2
+Metti in casseruola carne, aglio, pepe pestato, concentrato, sale e vino, tutto a freddo. / Copri e cuoci a fuoco minimo 2 ore e 45, unendo acqua se serve. / Scalda i fagioli con olio e salvia. / Servi con pane tostato.
+
+Goulash triestino|it|C|130||cak
+spezzatino_manzo 170, cipolle 150, paprika 4, concentrato 8, cumino 0.3, alloro 0.2, dado 2, gnocchi 110, o9
+Cuoci le cipolle affettate nell'olio per 15 minuti. / Unisci la carne e rosolala, poi paprika, cumino e concentrato. / Versa 350 ml di brodo, copri e cuoci 1 ora e 40. / Lessa gli gnocchi e servili con la carne.
+
+Cotoletta alla milanese con rucola e pomodorini|it|PC|25||cb
+fettine_manzo 130, uova 0.6, pangrattato 25, rucola 40, pomodorini 120, burro 10, limoni 0.3, pane 40, o9, s2
+Passa la carne nell'uovo sbattuto e poi nel pangrattato, premendo bene. / Friggila in burro e olio caldi 2-3 minuti per lato e asciugala. / Sala alla fine. / Servi con rucola, pomodorini, limone e pane.
+
+Arista di maiale al latte|it|C|80||ck
+lonza 170, latte 200, cipolle 40, salvia 0.5, rosmarino 0.3, noce_moscata 0.05, patate 200, burro 5, o5, sp
+Rosola la carne in un pezzo unico in burro e olio con la cipolla. / Unisci latte caldo, erbe, noce moscata, sale e pepe e cuoci semicoperto a fuoco dolce 55 minuti, girandola. / Lessa le patate. / Frulla il fondo per ottenere una crema, affetta la carne e servi.
+
+Arista alle prugne|it|C|65|f|xa
+lonza 160, prugne_secche 30, vino_bianco 40, cipolle 40, rosmarino 0.4, patate 200, o9, sp
+Pratica dei tagli nella carne e infila metà delle prugne. / Rosolala nell'olio con cipolla e rosmarino, sala e pepa. / [F180] / Mettila in teglia con patate, vino, prugne rimaste e mezzo bicchiere d'acqua e cuoci 45 minuti. / Fai riposare 10 minuti e affetta.
+
+Filetto di maiale al pepe verde e mele|it|C|30||
+filetto_maiale 160, mele 100, panna 25, senape 5, pepe 0.5, vino_bianco 25, riso_int 60, burro 5, o5, s2
+[riso] / Taglia il filetto a medaglioni, pepali e rosolali nell'olio 3 minuti per lato, poi toglili. / Cuoci le mele a fettine nel burro per 4 minuti e sfuma con il vino. / Unisci panna e senape, rimetti la carne, sala e cuoci 3 minuti.
+
+Filetto di maiale in crosta di erbe|it|C|40|f|x
+filetto_maiale 160, pangrattato 14, prezzemolo 5, rosmarino 0.5, senape 6, parmigiano 6, carote 120, patate 170, o11, sp
+[F200] / Taglia patate e carote a bastoncini, condiscile con metà olio e cuocile 15 minuti. / Rosola il filetto nel resto dell'olio e spalmalo di senape. / Coprilo con pangrattato, erbe e parmigiano tritati. / Cuoci tutto altri 20 minuti e fai riposare la carne prima di affettarla.
+
+Costine al forno con patate e salvia|it|C|100|f|k
+costine 210, patate 230, salvia 1, aglio 0.6, vino_bianco 30, o3, sp
+[F180] / Condisci le costine con salvia, aglio, sale e pepe. / Cuocile in teglia 40 minuti. / Aggiungi le patate a spicchi e il vino e cuoci altri 45 minuti, girando ogni tanto. / Alza a 220 °C per 5 minuti finché sono croccanti.
+
+Salsiccia e friarielli|it|PC|30||c
+salsiccia 130, cime_rapa 250, aglio 0.6, peperoncino 0.2, vino_bianco 20, pane 85, o7
+Lava bene le cime di rapa e tieni foglie e cimette. / Rosola la salsiccia bucata in padella per 12 minuti, sfumando con il vino, e toglila. / Nel fondo scalda olio, aglio e peperoncino e ripassa le cime coperte per 12 minuti. / Rimetti la salsiccia e servi con il pane.
+
+Salsiccia, peperoni e patate in teglia|it|C|50|f|ck
+salsiccia 110, peperoni 180, patate 230, cipolla_rossa 60, origano 0.4, o8, sp
+[F200] / Taglia patate a spicchi sottili, peperoni e cipolla a pezzi e condiscili con olio, origano, sale e pepe. / Cuocili 20 minuti. / Aggiungi la salsiccia a tocchi e cuoci altri 22 minuti, mescolando una volta.
+
+Salsiccia e fagioli all'uccelletto|it|PC|35||ck
+salsiccia 100, fagioli_cannellini 210, passata 130, salvia 0.8, aglio 0.6, pane 50, o4, pepe 0.2
+Rosola la salsiccia in padella per 8 minuti e toglila. / Nel fondo scalda olio, aglio e salvia, unisci la passata e cuoci 8 minuti. / Aggiungi fagioli e salsiccia e cuoci 12 minuti. / Servi con pepe e pane.
+
+Salsiccia con verza e mele|it|C|40||kx
+salsiccia 110, verza 230, mele 80, cipolle 40, aceto_mele 6, cumino 0.3, patate 150, o6, s1
+Rosola la salsiccia a tocchi e toglila. / Cuoci cipolla e verza a strisce nell'olio con il cumino e mezzo bicchiere d'acqua per 14 minuti. / Unisci mela a spicchi, aceto e salsiccia e cuoci 8 minuti. / Servi con patate lesse.
+
+Cassoeula veloce|it|C|75||cak
+costine 130, salsiccia 60, verza 260, carote 50, cipolle 40, passata 30, dado 1, polenta 45, o3
+Rosola costine e salsiccia in casseruola con l'olio e togli un po' di grasso. / Unisci cipolla e carota tritate, passata e un bicchiere di brodo e cuoci coperto 35 minuti. / Aggiungi la verza a pezzi e cuoci 25 minuti. / Servi con polenta istantanea.
+
+Polenta con salsiccia al sugo|it|C|40||ck
+polenta 65, salsiccia 90, passata 160, cipolle 35, vino_rosso 25, rosmarino 0.3, parmigiano 10, o4
+Rosola cipolla e salsiccia a pezzi nell'olio e sfuma con il vino. / Unisci passata e rosmarino e cuoci 25 minuti. / Prepara la polenta istantanea in quattro volumi d'acqua salata. / Servi la polenta con il sugo e il parmigiano.
+
+Polenta e spezzatino di maiale ai funghi|it|C|90||ka
+spezzatino_maiale 140, funghi 120, funghi_secchi 3, polenta 60, cipolle 40, vino_bianco 30, dado 2, alloro 0.2, o9
+Ammolla i funghi secchi. / Rosola cipolla e carne nell'olio e sfuma con il vino. / Unisci funghi secchi con la loro acqua filtrata, alloro e 300 ml di brodo e cuoci coperto 55 minuti. / Aggiungi i funghi freschi e cuoci 15 minuti. / Servi con la polenta istantanea.
+
+Polenta pasticciata al forno|it|C|55|f|ckb
+polenta 60, macinato_misto 70, passata 120, latte 90, farina 6, burro 5, fontina 20, parmigiano 8, cipolle 25, o3, s1
+Prepara la polenta istantanea soda, stendila e falla raffreddare. / Rosola cipolla e carne nell'olio, unisci passata e sale e cuoci 15 minuti. / Prepara una besciamella con burro, farina e latte. / [F200] / Alterna polenta a fette, ragù, besciamella e formaggi e cuoci 22 minuti.
+
+Pollo alla veneziana con cipolle e polenta|it|C|30||x
+cosce_pollo 150, cipolle 180, vino_bianco 30, aceto 4, salvia 0.6, burro 7, polenta 60, o5, sp
+Stufa le cipolle affettate in burro e olio con salvia e poca acqua per 18 minuti. / Alza la fiamma, unisci il pollo a striscioline e rosolalo 7 minuti. / Sfuma con vino e aceto e regola di sale e pepe. / Servi con la polenta istantanea.
+
+Hamburger di manzo con cipolle caramellate e taleggio|it|C|30||kx
+macinato_manzo 130, cipolla_rossa 100, taleggio 25, aceto_bals 5, zucchero_canna 2, panini_burger 70, rucola 25, o6, sp
+Cuoci le cipolle nell'olio con zucchero e aceto balsamico per 16 minuti, a fuoco dolce. / Forma l'hamburger, salalo, pepalo e cuocilo in padella rovente 4 minuti per lato. / Copri con il taleggio nell'ultimo minuto. / Farcisci i panini con carne, cipolle e rucola.
+
+Hamburger di manzo e verdure per bambini|it|PC|25||b
+macinato_manzo 100, carote 50, zucchine 50, pangrattato 12, uova 0.3, parmigiano 6, patate 200, latte 30, burro 5, o6, s2
+Grattugia e strizza carote e zucchine e mescolale a carne, pangrattato, uovo, parmigiano e metà sale. / Forma piccoli hamburger. / Lessa le patate e schiacciale con latte e burro. / Cuoci gli hamburger nell'olio 4 minuti per lato e servi con il purè.
+
+Polpettone di manzo con uova e spinaci|it|C|70|f|cab
+macinato_misto 120, pane 20, latte 25, uova 0.8, spinaci_surg 60, parmigiano 8, patate 200, rosmarino 0.4, o8, sp
+Rassoda mezzo uovo per porzione. / Impasta carne, pane bagnato nel latte, il resto delle uova, parmigiano, sale e pepe. / Stendi l'impasto, copri con spinaci strizzati e uova sode e arrotola. / [F190] / Cuoci con patate a spicchi, olio e rosmarino per 50 minuti e fai riposare.
+
+Polpette al limone|it|PC|30||cb
+macinato_misto 120, pane 22, latte 25, uova 0.3, parmigiano 8, limoni 0.6, farina 6, piselli 120, prezzemolo 3, o7, sp
+Impasta carne, pane bagnato nel latte, uovo, parmigiano, scorza di limone, sale e pepe. / Forma delle polpettine, infarinale e rosolale nell'olio. / Versa succo di limone e un bicchiere d'acqua, copri e cuoci 10 minuti. / Unisci i piselli, cuoci 5 minuti e finisci con prezzemolo.
+
+Polpette di melanzane e manzo al forno|it|C|50|f|
+macinato_manzo 90, melanzane 180, pangrattato 25, uova 0.4, pecorino 10, menta 1, passata 110, aglio 0.3, pane 30, o8, s1
+Cuoci le melanzane a cubetti in padella con metà olio e l'aglio e schiacciale. / Impasta con carne, pangrattato, uovo, pecorino, menta e sale. / [F200] / Forma le polpette, ungile e cuocile 20 minuti. / Scalda la passata, condisci le polpette e servi con il pane.
+
+Zucchine ripiene di carne|it|C|50|f|cb
+zucchine 280, macinato_misto 100, pane 20, uova 0.3, parmigiano 12, passata 100, menta 0.5, riso_int 35, o8, sp
+Taglia le zucchine a metà, svuotale e trita la polpa. / Rosola la polpa in metà olio e mescolala con carne, pane bagnato, uovo, parmigiano, menta, sale e pepe. / [F190] / Farcisci le zucchine, sistemale in pirofila con passata e olio e cuoci 32 minuti. / [riso] / Servi insieme.
+
+Peperoni ripieni di carne e riso|it|C|60|f|cab
+peperoni 280, macinato_misto 90, riso_int 35, passata 80, parmigiano 10, cipolle 30, basilico 3, mozzarella 20, o8, s2
+Lessa il riso a metà cottura. / Rosola cipolla e carne in metà olio, unisci riso, metà passata, parmigiano, basilico e sale. / [F190] / Farcisci i peperoni tagliati a metà, copri con mozzarella, versa la passata sul fondo e cuoci 40 minuti.
+
+Pomodori ripieni di riso con patate|it|C|70|f|ca
+pomodori 330, riso 50, patate 170, basilico 4, aglio 0.3, origano 0.3, primo_sale 45, o14, s2
+Svuota i pomodori, trita la polpa e mescolala con riso crudo, basilico, aglio, origano, sale e metà olio; fai riposare 20 minuti. / [F190] / Farcisci i pomodori e circondali con patate a spicchi condite con il resto dell'olio. / Cuoci 50 minuti. / Servi tiepidi con il formaggio.
+
+Involtini di melanzane con carne e provola|it|C|50|f|
+melanzane 230, macinato_manzo 80, scamorza 25, passata 130, pangrattato 10, basilico 3, pane 40, o10, sp
+Griglia le melanzane a fette. / Rosola la carne con un filo d'olio, sale e pepe e mescolala con pangrattato, basilico e scamorza a dadini. / [F190] / Farcisci le melanzane, arrotolale e sistemale in pirofila con passata e olio. / Cuoci 22 minuti e servi con il pane.
+
+Involtini di verza e salsiccia|it|C|55||ck
+verza 220, salsiccia 70, riso_int 35, parmigiano 8, passata 110, cipolle 35, uova 0.3, pane 35, o6
+Sbollenta le foglie di verza 4 minuti e asciugale. / Lessa il riso e mescolalo con salsiccia sbriciolata, uovo e parmigiano. / Farcisci le foglie e chiudile a pacchetto. / Rosola la cipolla nell'olio, unisci passata, involtini e mezzo bicchiere d'acqua e cuoci coperto 30 minuti. / Servi con il pane.
+
+Agnello al forno con patate|it|C|80|f|c
+agnello 190, patate 250, rosmarino 0.8, aglio 0.6, vino_bianco 30, pecorino 6, pangrattato 6, o5, sp
+Marina l'agnello con rosmarino, aglio, vino, sale e pepe per almeno 20 minuti. / [F190] / Metti in teglia con le patate a spicchi e l'olio e cuoci 55 minuti, girando a metà. / Copri con pangrattato e pecorino e cuoci altri 10 minuti.
+
+Agnello cacio e uova|it|C|65||c
+agnello 170, uova 0.8, pecorino 14, cipolle 40, vino_bianco 30, piselli 100, limoni 0.2, pane 50, o4, pepe 0.2, s1
+Rosola la cipolla nell'olio, poi l'agnello a pezzi, e sfuma con il vino. / Aggiungi un bicchiere d'acqua, copri e cuoci 40 minuti; unisci i piselli alla fine. / Sbatti uova, pecorino, limone e pepe. / Spegni, versa le uova sulla carne e mescola finché sono cremose. / Servi con il pane.
+
+Agnello alla piastra con cicoria ripassata|it|C|25||c
+agnello 180, rosmarino 0.5, aglio 0.4, limoni 0.4, cicoria 200, peperoncino 0.1, pane 80, o9, sp
+Marina l'agnello a bocconi con rosmarino, limone, sale, pepe e metà olio. / Lessa la cicoria e ripassala con aglio, peperoncino e il resto dell'olio. / Cuoci la carne su piastra rovente 6-8 minuti, girandola. / Servi con cicoria e pane.
+
+Manzo tonnato veloce|it|P|40||cax
+fettine_manzo 130, tonno 45, uova 0.6, capperi 6, acciughe 4, yogurt_greco 40, maionese 6, limoni 0.3, insalata 60, pane 75
+Cuoci la carne in padella antiaderente un minuto per lato, salala poco e falla raffreddare. / Rassoda le uova per 9 minuti. / Frulla tonno, tuorli, acciughe, metà capperi, yogurt, maionese e limone. / Copri la carne con la salsa, aggiungi i capperi e servi con insalata e pane.
+
+Carpaccio di manzo cotto con funghi e grana|it|P|15||
+fettine_manzo 140, funghi 100, rucola 40, parmigiano 15, limoni 0.4, pane 85, o11, sp
+Scotta la carne sottile in padella rovente 30-40 secondi per lato. / Affetta i funghi puliti molto sottili e condiscili con limone, sale e metà olio. / Disponi rucola, carne, funghi e parmigiano a scaglie. / Finisci con olio e pepe e servi con il pane.
+
+Bollito misto veloce con salsa verde|it|C|110||ca
+spezzatino_manzo 110, petto_pollo 60, patate 200, carote 80, sedano 40, prezzemolo 12, acciughe 3, capperi 4, pane 15, aceto 5, dado 2, o13
+Cuoci il manzo in acqua e dado con metà sedano per 70 minuti. / Aggiungi pollo, patate, carote e sedano a pezzi e cuoci 22 minuti. / Trita prezzemolo, acciughe, capperi e pane bagnato nell'aceto e mescola con l'olio. / Affetta la carne e servi con verdure e salsa.
+
+Spezzatino di pollo con piselli e pomodoro|it|C|35||cb
+petto_pollo 150, piselli 120, passata 120, cipolle 40, vino_bianco 20, dado 1, pane 65, o8, pepe 0.2
+Rosola cipolla e pollo a bocconi nell'olio e sfuma con il vino. / Unisci passata e poco brodo e cuoci 14 minuti. / Aggiungi i piselli e cuoci 6 minuti. / Servi con pepe e pane.
+
+Pollo ai carciofi|it|C|45||
+petto_pollo 155, carciofi 2, aglio 0.4, vino_bianco 30, timo 0.3, patate 170, prezzemolo 3, dado 1, o10
+Pulisci i carciofi e tagliali a spicchi. / Rosola pollo e aglio nell'olio, poi toglili. / Nello stesso tegame cuoci carciofi e patate a dadini con vino, timo e un bicchiere di brodo per 18 minuti. / Rimetti il pollo per 8 minuti e finisci con prezzemolo.
+
+Pollo ubriaco con cipolline|it|C|50||k
+cosce_pollo 180, vino_rosso 70, scalogno 70, pancetta 12, carote 80, alloro 0.2, polenta 50, dado 1, o4
+Rosola pancetta e pollo nell'olio finché sono dorati. / Unisci scalogni interi e carote a rondelle, versa il vino e fallo evaporare per metà. / Aggiungi alloro e un bicchiere di brodo, copri e cuoci 30 minuti. / Servi con la polenta istantanea.
+
+Pollo in insalata alla veneta con uvetta e pinoli|it|P|35||xa
+petto_pollo 150, insalata 90, uvetta 12, pinoli 10, aceto_bals 6, sedano 40, melograno 30, pane 75, o9, s1
+Lessa il pollo in acqua con metà sedano per 15 minuti e sfilaccialo. / Ammolla l'uvetta in acqua calda con un po' di aceto e tosta i pinoli. / Condisci il pollo tiepido con olio, aceto, sale, uvetta e pinoli. / Servi su insalata, sedano e melograno con il pane.
+
+Petto di tacchino in crosta di pistacchi|it|C|30|f|x
+fesa_tacchino 150, pistacchi 14, pangrattato 12, senape 6, limoni 0.2, zucchine 170, patate 130, o9, sp
+[F200] / Condisci patate e zucchine a dadini con metà olio e cuocile 10 minuti. / Spalma il tacchino di senape e premi sopra pistacchi, pangrattato e scorza di limone tritati. / Mettilo in teglia con le verdure, irrora con il resto dell'olio, sala, pepa e cuoci 18 minuti.
+
+Straccetti di pollo alla cacciatora veloce|it|PC|25||b
+petto_pollo 150, pomodorini 150, olive 18, cipolle 40, rosmarino 0.4, vino_bianco 25, peperoni 60, pane 70, o9, s1
+Rosola cipolla e peperone a strisce nell'olio per 7 minuti. / Unisci il pollo a striscioline e cuoci 5 minuti, poi sfuma con il vino. / Aggiungi pomodorini, olive, rosmarino e sale e cuoci 8 minuti. / Servi con il pane.
+
+Straccetti di manzo ai peperoni e balsamico|it|PC|20||
+fettine_manzo 140, peperoni 170, cipolla_rossa 50, aceto_bals 8, timo 0.3, riso_int 60, o10, sp
+[riso] / Rosola peperoni e cipolla a strisce in metà olio per 10 minuti e toglili. / Scotta la carne nel resto dell'olio a fuoco vivo per 2 minuti. / Unisci le verdure, aceto balsamico, timo, sale e pepe e lucida un minuto.
+
+Lonza in crosta di senape con cavolini|it|C|35|f|
+lonza 160, senape 10, miele 4, cavoletti 200, patate 170, pancetta 10, timo 0.3, o9, sp
+[F200] / Metti in teglia cavoletti a metà, patate a dadini e pancetta con metà olio e sale e cuoci 15 minuti. / Mescola senape, miele, timo e pepe e spalma la carne a fette spesse. / Rosolala un minuto per lato nel resto dell'olio. / Uniscila alle verdure e cuoci 12 minuti.
+
+Pollo alla ligure con olive e pinoli|it|C|50||cx
+cosce_pollo 180, olive 22, pinoli 8, rosmarino 0.5, vino_bianco 50, cipolle 40, sedano 25, patate 200, o6, s1
+Rosola il pollo nell'olio e toglilo. / Appassisci cipolla e sedano tritati, rimetti il pollo e sfuma con il vino. / Unisci olive, pinoli, rosmarino, patate a pezzi e un bicchiere d'acqua. / Copri e cuoci 35 minuti, finché il fondo è cremoso.
+
+Wurstel e patate in teglia con crauti|it|C|40|f|bk
+wurstel 100, patate 260, crauti 100, cipolle 40, senape 8, paprika 0.5, mele 60, o9
+[F210] / Condisci patate e cipolle a spicchi con olio e paprika e cuocile 22 minuti. / Aggiungi i wurstel incisi e cuoci altri 10 minuti. / Scalda i crauti sciacquati con la mela a dadini. / Servi con la senape.
+
+Bocconcini di maiale all'uva|it|C|40||x
+filetto_maiale 150, uva 110, scalogno 40, vino_bianco 40, rosmarino 0.3, farina 5, polenta 55, burro 5, o6, sp
+Infarina la carne a bocconi e rosolala nell'olio 6 minuti. / Unisci scalogno e rosmarino, sfuma con il vino e cuoci 5 minuti. / Aggiungi l'uva tagliata a metà, sale, pepe e burro e cuoci 5 minuti. / Servi con la polenta istantanea.

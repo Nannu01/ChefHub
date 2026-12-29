@@ -1,0 +1,215 @@
+Pizza marinara in teglia con acciughe|it|C|25|f|c
+pasta_pizza 200, passata 110, aglio 0.6, origano 0.7, acciughe 8, olive 15, rucola 20, o9
+[F250] / Stendi la pasta su una teglia unta con metà olio. / Copri con passata, aglio a fettine, origano, acciughe e olive. / Cuoci 14 minuti e finisci con rucola e olio a crudo.
+
+Pizza capricciosa|it|C|30|f|cb
+pasta_pizza 175, passata 75, mozzarella 55, prosciutto_cotto 25, funghi 40, carciofini 30, olive 12, o5
+[F250] / Stendi la pasta su una teglia unta e copri con la passata. / Cuoci 7 minuti. / Aggiungi mozzarella ben asciutta, funghi a fettine, prosciutto, carciofini e olive. / Cuoci altri 8 minuti.
+
+Pizza alla diavola|it|C|25|f|c
+pasta_pizza 175, passata 80, mozzarella 50, salame_piccante 25, cipolla_rossa 20, origano 0.3, insalata 60, o5
+[F250] / Stendi la pasta su una teglia unta, copri con la passata e cuoci 7 minuti. / Aggiungi mozzarella asciutta, salame e cipolla. / Cuoci altri 7 minuti e profuma con origano. / Servi con l'insalata condita.
+
+Pizza salsiccia e friarielli|it|C|35|f|c
+pasta_pizza 175, cime_rapa 120, salsiccia 50, scamorza 40, aglio 0.4, peperoncino 0.1, o7
+Lessa le cime di rapa 4 minuti, strizzale e ripassale con olio, aglio e peperoncino. / [F250] / Stendi la pasta in teglia e copri con scamorza a fettine, cime e salsiccia sbriciolata. / Cuoci 15 minuti.
+
+Pizza patate e rosmarino|it|C|35|f|c
+pasta_pizza 175, patate 130, rosmarino 0.7, mozzarella 45, speck 20, o9, s1
+Affetta le patate sottilissime e condiscile con olio, sale e rosmarino. / [F230] / Stendi la pasta su una teglia unta, copri con le patate e cuoci 15 minuti. / Aggiungi la mozzarella e cuoci altri 5 minuti. / Finisci con lo speck.
+
+Pizza tonno e cipolla|it|C|25|f|cb
+pasta_pizza 175, passata 80, mozzarella 45, tonno 45, cipolla_rossa 35, olive 10, o4, insalata 50
+[F250] / Stendi la pasta su una teglia unta, copri con la passata e cuoci 7 minuti. / Aggiungi mozzarella, tonno sgocciolato, cipolla e olive. / Cuoci altri 8 minuti e servi con l'insalata.
+
+Pizza bianca con burrata e mortadella|it|C|25|f|x
+pasta_pizza 175, mortadella 35, burrata 50, pistacchi 6, rucola 20, limoni 0.1, o7
+[F250] / Stendi la pasta su una teglia, ungila bene e bucala con la forchetta. / Cuocila 13 minuti finché è dorata. / Completa fuori dal forno con mortadella, burrata, rucola, pistacchi tritati e scorza di limone.
+
+Pizza zucchine, gamberi e stracchino|it|C|30|f|x
+pasta_pizza 175, zucchine 110, gamberi 80, stracchino 45, menta 1, aglio 0.3, o8
+[F250] / Condisci zucchine a nastri e gamberi con metà olio e aglio. / Stendi la pasta in teglia unta e cuocila 7 minuti. / Aggiungi zucchine, gamberi e stracchino a fiocchi e cuoci altri 7 minuti. / Finisci con la menta.
+
+Pizza ai funghi e taleggio|it|C|30|f|k
+pasta_pizza 175, funghi_misti 110, taleggio 40, passata 40, prezzemolo 3, aglio 0.3, o8, s1
+Rosola i funghi nell'olio con aglio e sale per 8 minuti. / [F250] / Stendi la pasta in teglia, vela con la passata e cuoci 7 minuti. / Aggiungi funghi e taleggio e cuoci altri 7 minuti. / Finisci con prezzemolo.
+
+Pizza melanzane e pecorino|it|C|35|f|
+pasta_pizza 175, melanzane 130, passata 80, mozzarella 40, pecorino 10, basilico 3, aglio 0.2, o10
+Griglia o rosola le melanzane a fette con metà olio. / [F250] / Stendi la pasta in teglia unta, copri con la passata e cuoci 7 minuti. / Aggiungi melanzane, mozzarella e pecorino e cuoci altri 8 minuti. / Finisci con basilico.
+
+Calzone ricotta, prosciutto e mozzarella|it|C|35|f|cb
+pasta_pizza 175, ricotta 65, prosciutto_cotto 35, mozzarella 35, passata 30, parmigiano 5, pepe 0.2, o4, insalata 50
+[F230] / Mescola ricotta, parmigiano e pepe. / Stendi la pasta in dischi, farcisci metà con ricotta, prosciutto e mozzarella ben asciutta, chiudi e sigilla i bordi. / Spennella con passata e olio e cuoci 18 minuti. / Servi con l'insalata.
+
+Calzone di scarola con olive e uvetta|it|C|40|f|c
+pasta_pizza 175, lattuga 180, olive 20, uvetta 8, pinoli 6, acciughe 5, aglio 0.4, o10
+Rosola aglio, acciughe, olive, uvetta e pinoli in due terzi dell'olio. / Unisci la lattuga a strisce e cuoci finché è asciutta. / [F230] / Farcisci la pasta stesa, chiudi a mezzaluna e ungi. / Cuoci 18 minuti.
+
+Panzerotti al forno pomodoro e mozzarella|it|C|35|f|cb
+pasta_pizza 180, mozzarella 65, passata 50, parmigiano 8, origano 0.3, o7, carote 80
+[F230] / Dividi la pasta in palline e stendile in dischi. / Farciscile con mozzarella asciugata, poca passata densa, parmigiano e origano e chiudile bene. / Ungile e cuocile 16 minuti. / Servi con bastoncini di carota.
+
+Focaccia ripiena stracchino e prosciutto|it|C|30|f|kb
+pasta_pizza 170, stracchino 60, prosciutto_crudo 25, rucola 25, o7, rosmarino 0.3
+[F240] / Dividi la pasta in due e stendila molto sottile. / Metti metà in teglia unta, distribuisci lo stracchino, copri con l'altra metà e sigilla. / Ungi, profuma con rosmarino e cuoci 15 minuti. / Servi con prosciutto e rucola.
+
+Focaccia con pomodorini e mozzarella|it|PC|15|f|b
+focaccia 130, pomodorini 130, mozzarella 65, basilico 4, origano 0.3, o4
+[F200] / Taglia la focaccia e coprila con pomodorini schiacciati e origano. / Scaldala 6 minuti. / Aggiungi la mozzarella asciutta e cuoci altri 3 minuti. / Finisci con basilico e olio.
+
+Torta salata zucchine e speck|it|PC|50|f|a
+brisee 65, zucchine 170, speck 25, uova 0.9, latte 40, emmental 15, menta 0.5, o4, pepe 0.2
+Rosola le zucchine a rondelle nell'olio per 8 minuti. / [F190] / Sbatti uova, latte, formaggio, menta e pepe e unisci zucchine e speck. / Versa nella pasta stesa in teglia. / Cuoci 32 minuti e fai intiepidire.
+
+Torta salata carciofi e patate|it|PC|60|f|a
+sfoglia 65, carciofi 1.5, patate 110, uova 0.9, ricotta 45, pecorino 10, aglio 0.3, prezzemolo 3, o6, s1
+Rosola carciofi a spicchi sottili e patate a dadini nell'olio con aglio e poca acqua per 15 minuti. / [F190] / Mescola uova, ricotta, pecorino, prezzemolo e sale e unisci le verdure. / Versa nella sfoglia stesa in teglia e cuoci 35 minuti.
+
+Torta salata porri, gorgonzola e noci|it|PC|50|f|ax
+brisee 65, porri 150, gorgonzola 25, uova 0.9, latte 50, noci 8, o4, pepe 0.2, insalata 50
+Stufa i porri a rondelle nell'olio per 10 minuti. / [F190] / Sbatti uova e latte con il pepe, unisci porri e gorgonzola a pezzetti. / Versa nella pasta stesa in teglia, aggiungi le noci e cuoci 32 minuti. / Servi con l'insalata.
+
+Torta salata peperoni e feta|it|PC|55|f|a
+sfoglia 65, peperoni 170, cipolla_rossa 40, feta 40, uova 0.8, yogurt_greco 30, origano 0.4, o6
+Rosola peperoni e cipolla a listarelle nell'olio per 14 minuti. / [F200] / Mescola uova, yogurt e origano. / Farcisci la sfoglia con verdure, feta e composto di uova. / Cuoci 30 minuti.
+
+Torta salata broccoli e salmone|it|PC|50|f|a
+brisee 60, broccoli 140, salmone 70, uova 0.9, latte 45, aneto 0.5, parmigiano 6, s1, o2
+Lessa i broccoli a cimette per 5 minuti. / [F190] / Sbatti uova, latte, parmigiano, aneto e sale. / Distribuisci nella pasta stesa broccoli e salmone a cubetti e copri con il composto. / Cuoci 34 minuti.
+
+Torta salata zucca, ricotta e salvia|it|PC|60|f|ak
+sfoglia 65, zucca 170, ricotta 70, uova 0.7, parmigiano 10, salvia 0.6, cipolle 25, noce_moscata 0.1, o5, s1
+Rosola cipolla e zucca a dadini nell'olio con la salvia per 14 minuti. / [F190] / Schiaccia metà della zucca con ricotta, uova, parmigiano, noce moscata e sale. / Versa nella sfoglia stesa e copri con il resto della zucca. / Cuoci 34 minuti.
+
+Torta salata cipolle e acciughe|it|PC|60|f|a
+brisee 70, cipolle 200, acciughe 8, olive 15, uova 0.7, latte 30, timo 0.4, insalata 60, o6
+Stufa le cipolle affettate nell'olio con il timo per 22 minuti. / [F190] / Unisci uova e latte sbattuti alle cipolle tiepide. / Versa nella pasta stesa e decora con acciughe e olive. / Cuoci 30 minuti e servi con l'insalata.
+
+Torta rustica salame e formaggio|it|C|50|f|ck
+sfoglia 65, ricotta 70, salame 20, scamorza 20, uova 0.8, pecorino 6, pepe 0.2, insalata 80, o3
+Mescola ricotta, uova, pecorino e pepe, poi unisci salame e scamorza a dadini. / [F190] / Versa nella sfoglia stesa in teglia e ripiega i bordi. / Cuoci 33 minuti. / Fai intiepidire e servi con l'insalata.
+
+Erbazzone emiliano|it|PC|55|f|ca
+brisee 75, bietole 180, spinaci_surg 70, pancetta 15, parmigiano 18, cipollotti 20, aglio 0.3, uova 0.4, o3
+Lessa le bietole, strizzale bene con gli spinaci e tritale. / Rosola pancetta, cipollotto e aglio nell'olio e insaporisci le verdure. / [F200] / Unisci parmigiano e uovo e farcisci metà pasta; copri con il resto e bucherella. / Cuoci 28 minuti.
+
+Strudel salato ricotta, spinaci e pomodori secchi|it|C|45|f|a
+sfoglia 65, spinaci_surg 120, ricotta 70, pomodori_secchi 15, uova 0.3, parmigiano 8, sesamo 2, insalata 50, o2
+Asciuga gli spinaci in padella e mescolali con ricotta, parmigiano, pomodori secchi tritati e metà uovo. / [F200] / Stendi il ripieno sulla sfoglia, arrotola e chiudi i bordi. / Spennella con uovo, copri di sesamo e cuoci 26 minuti. / Servi con l'insalata condita con l'olio.
+
+Fagottini di sfoglia con pollo e funghi|it|C|45|f|x
+sfoglia 65, petto_pollo 90, funghi 90, formaggio_fresco 25, scalogno 15, timo 0.3, uova 0.1, carote 80, o5, s1
+Rosola scalogno, funghi e pollo a dadini nell'olio con timo e sale per 10 minuti. / Unisci il formaggio e fai raffreddare. / [F200] / Farcisci quadrati di sfoglia, chiudili e spennella con l'uovo. / Cuoci 20 minuti e servi con carote crude o al vapore.
+
+Piadina con pollo, zucchine e stracchino|it|PC|20||b
+piadina 100, petto_pollo 90, zucchine 90, stracchino 35, rucola 20, o4, s1
+Griglia o rosola pollo a fettine e zucchine a nastri con olio e sale per 7 minuti. / Scalda la piadina in padella un minuto per lato. / Spalma lo stracchino, farcisci con pollo, zucchine e rucola e ripiega.
+
+Piadina con salsiccia, cipolla e peperoni|it|PC|25||ck
+piadina 100, salsiccia 70, peperoni 90, cipolla_rossa 50, scamorza 15, o3
+Rosola peperoni e cipolla a listarelle nell'olio per 11 minuti. / Unisci la salsiccia schiacciata e cuocila 8 minuti. / Scalda la piadina. / Farcisci con salsiccia, verdure e scamorza e ripiega.
+
+Piadina con tonno, pomodoro e insalata|it|P|10||b
+piadina 100, tonno_nat 80, pomodori 80, lattuga 40, formaggio_fresco 30, cipolla_rossa 8, limoni 0.1, o5
+Mescola tonno, formaggio, limone, cipolla tritata e olio. / Scalda la piadina un minuto per lato. / Spalma la crema, farcisci con pomodoro e lattuga e arrotola.
+
+Piadina con frittata, spinaci e feta|it|PC|15||
+piadina 90, uova 1.6, spinaci 70, feta 25, pomodorini 60, o5, pepe 0.2
+Appassisci gli spinaci nell'olio. / Versa le uova sbattute con il pepe e cuoci una frittata sottile. / Scalda la piadina. / Farcisci con frittata, feta e pomodorini e arrotola.
+
+Piadina con squacquerone, fichi e crudo|it|P|10||cx
+piadina 100, stracchino 45, fichi 80, prosciutto_crudo 35, rucola 20, noci 6
+Scalda la piadina in padella un minuto per lato. / Spalma lo stracchino. / Farcisci con fichi a fette, prosciutto, rucola e noci e ripiega.
+
+Piadina ai legumi con hummus e verdure grigliate|it|P|20||
+piadina 90, hummus 45, zucchine 80, peperoni 80, melanzane 60, rucola 20, feta 20, o5
+Griglia le verdure a fette sottili e condiscile con l'olio. / Scalda la piadina. / Spalma l'hummus, farcisci con verdure, feta e rucola e arrotola.
+
+Tramezzini misti|it|P|15||cba
+pancarre 90, tonno 35, uova 0.6, maionese 12, prosciutto_cotto 25, lattuga 30, carciofini 25, pomodori 60
+Rassoda l'uovo per 9 minuti e schiaccialo con metà maionese. / Mescola il tonno con il resto della maionese. / Farcisci il pane a strati: uovo e lattuga, tonno e pomodoro, prosciutto e carciofini. / Premi leggermente e taglia a triangoli.
+
+Panino con cotoletta e pomodoro|it|PC|25||cb
+petto_pollo 100, ciabatta 90, uova 0.4, pangrattato 14, pomodori 70, lattuga 25, maionese 7, o7, s1
+Passa il pollo sottile in uovo e pangrattato e cuocilo nell'olio 3 minuti per lato. / Salalo e asciugalo. / Taglia il pane e tostalo appena. / Farcisci con maionese, lattuga, pomodoro e cotoletta.
+
+Panino caprese con pesto|it|P|10||cb
+ciabatta 100, mozzarella 75, pomodori 100, pesto 12, rucola 15, aceto_bals 2
+Asciuga bene la mozzarella a fette. / Taglia il pane e spalmalo di pesto. / Farcisci con mozzarella, pomodoro, rucola e poche gocce di aceto balsamico.
+
+Panino con frittata di cipolle|it|P|25||ck
+ciabatta 90, uova 1.7, cipolle 90, parmigiano 8, rucola 20, o8, s1
+Cuoci le cipolle affettate nell'olio per 13 minuti a fuoco dolce. / Unisci le uova sbattute con parmigiano e sale e cuoci 4 minuti per lato. / Farcisci il pane con frittata e rucola.
+
+Panino con prosciutto arrosto, melanzane e scamorza|it|P|10||c
+ciabatta 100, prosciutto_cotto 70, melanzane 80, scamorza 20, senape 4, insalata 20, o5
+Griglia le melanzane a fette e condiscile con l'olio. / Scalda il prosciutto in padella finché i bordi sono dorati, poi fondici sopra la scamorza. / Farcisci il pane tostato con senape, insalata, melanzane e prosciutto.
+
+Panino con polpo e patate|it|P|60||x
+ciabatta 90, polpo 150, patate 80, rucola 20, limoni 0.3, prezzemolo 4, maionese 8, o5, pepe 0.2
+Cuoci il polpo in acqua che sobbolle per 45 minuti e lascialo intiepidire. / Lessa la patata e schiacciala con maionese, limone e pepe. / Scotta il polpo a pezzi in padella con l'olio e finisci con il prezzemolo. / Farcisci il pane con crema di patate, polpo e rucola.
+
+Panino con hamburger di ceci e pomodori secchi|it|PC|25|r|a
+ceci 140, panini_burger 70, pangrattato 14, uova 0.3, pomodori_secchi 12, lattuga 25, yogurt_greco 35, cumino 0.3, prezzemolo 4, o8, s1
+Frulla in modo grossolano ceci, pomodori secchi, prezzemolo, cumino e sale. / Unisci pangrattato e uovo e forma un hamburger compatto. / Cuocilo nell'olio 4 minuti per lato. / Farcisci il panino tostato con yogurt, lattuga e hamburger.
+
+Focaccia con verdure grigliate e scamorza|it|P|20||
+focaccia 110, zucchine 80, melanzane 80, peperoni 60, scamorza 35, basilico 3, aceto_bals 3, o4
+Griglia le verdure a fette e condiscile con olio, aceto balsamico e basilico. / Taglia la focaccia e scaldala. / Farcisci con verdure e scamorza e passa in padella coperta finché fonde.
+
+Focaccia con crudo, mozzarella e fichi|it|P|10||x
+focaccia 110, prosciutto_crudo 30, mozzarella 50, fichi 70, rucola 20
+Scalda la focaccia e tagliala a metà. / Farcisci con mozzarella ben asciutta, fichi a fette, prosciutto e rucola. / Premi leggermente e servi.
+
+Friselle con pomodoro, tonno e olive|it|P|10||c
+friselle 80, pomodori 200, tonno 55, olive 15, origano 0.4, cipolla_rossa 10, basilico 3, o8, s1
+Bagna le friselle in acqua per qualche secondo e lasciale ammorbidire. / Condisci i pomodori a pezzi con olio, sale, origano, cipolla e basilico. / Copri le friselle con pomodoro e succo, tonno e olive.
+
+Friselle con burrata e verdure|it|P|15||
+friselle 75, burrata 65, pomodorini 130, cetrioli 80, rucola 20, origano 0.3, o6, s1
+Bagna le friselle in acqua per qualche secondo. / Condisci pomodorini e cetriolo con olio, origano e sale. / Copri con verdure, rucola e burrata a pezzi.
+
+Bruschette miste|it|P|20||cb
+pane 110, pomodorini 130, fagioli_cannellini 80, aglio 0.5, basilico 3, funghi 80, stracchino 30, rosmarino 0.3, o12, s1
+Rosola i funghi con metà aglio e un po' d'olio per 7 minuti. / Condisci i pomodorini con olio, basilico e sale e schiaccia i fagioli con rosmarino e olio. / Tosta il pane e strofinalo con l'aglio. / Copri le fette: pomodoro, fagioli, stracchino e funghi.
+
+Crostoni con cavolo nero, fagioli e acciughe|it|PC|25||k
+pane 95, cavolo_nero 130, fagioli_cannellini 150, acciughe 6, aglio 0.5, peperoncino 0.1, o11
+Togli la costa al cavolo e lessalo 7 minuti. / Sciogli le acciughe nell'olio con aglio e peperoncino e ripassa cavolo e fagioli per 6 minuti. / Tosta il pane. / Copri con le verdure e un filo d'olio.
+
+Crostoni con funghi e taleggio|it|PC|20|f|k
+pane 95, funghi_misti 150, taleggio 45, aglio 0.4, prezzemolo 4, insalata 60, o9, s1
+Rosola i funghi nell'olio con aglio e sale per 9 minuti. / [F220] / Copri il pane tostato con funghi e taleggio. / Gratina 5 minuti. / Finisci con prezzemolo e servi con l'insalata.
+
+Crostoni con salsiccia e stracchino|it|C|20|f|ck
+pane 95, salsiccia 70, stracchino 55, rosmarino 0.3, insalata 90, o4
+[F220] / Mescola la salsiccia sbriciolata con stracchino e rosmarino. / Spalma il composto sul pane. / Cuoci 10 minuti, finché è dorato. / Servi con l'insalata condita.
+
+Mozzarella in carrozza al forno|it|C|25|f|cb
+pancarre 80, mozzarella 75, uova 0.8, pangrattato 14, latte 20, insalata 80, acciughe 3, o9
+[F220] / Farcisci il pane con mozzarella ben asciutta e un pezzetto di acciuga e premi i bordi. / Passa in uovo sbattuto con il latte e poi nel pangrattato. / Ungi bene e cuoci 14 minuti, girando a metà. / Servi con l'insalata.
+
+Toast con prosciutto, formaggio e verdure|it|P|10||cb
+pancarre 80, prosciutto_cotto 45, fontina 35, carote 60, insalata 50, senape 3, o5
+Farcisci il pane con prosciutto e formaggio e un velo di senape. / Tostalo in padella o tostapane finché il formaggio fila. / Condisci carote a julienne e insalata con l'olio e servi insieme.
+
+Sfincione palermitano veloce|it|C|40|f|ck
+pasta_pizza 175, cipolle 90, passata 100, acciughe 7, pecorino 14, pangrattato 10, origano 0.6, o10
+Stufa le cipolle in metà olio per 10 minuti, unisci passata e origano e cuoci altri 10. / [F230] / Stendi la pasta alta in teglia unta e copri con acciughe e pecorino a dadini. / Versa sopra la salsa, il pangrattato e il resto dell'olio. / Cuoci 20 minuti.
+
+Farinata di ceci con cipolla e rosmarino|it|PC|45|fr|c
+farina_ceci 85, cipolla_rossa 50, rosmarino 0.6, stracchino 40, insalata 70, o13, s2, pepe 0.3
+Mescola farina di ceci, tre volumi d'acqua e sale con una frusta e fai riposare 20 minuti. / [F230] / Ungi la teglia, versa la pastella sottile e copri con cipolla e rosmarino. / Cuoci 20 minuti finché è dorata. / Servi con pepe, stracchino e insalata.
+
+Gnocco di pane e verdure al forno|it|C|55|f|ax
+pane 85, latte 90, uova 1, zucchine 100, spinaci_surg 60, emmental 20, parmigiano 8, cipolle 25, noce_moscata 0.1, o5, s1
+Ammolla il pane raffermo a cubetti nel latte per 15 minuti. / Rosola cipolla e zucchine nell'olio, poi unisci gli spinaci. / [F190] / Mescola tutto con uova, formaggi, noce moscata e sale e versa in stampo unto. / Cuoci 32 minuti.
+
+Parmigiana di zucchine|it|C|55|f|ab
+zucchine 320, passata 150, mozzarella 60, parmigiano 16, basilico 4, uova 0.4, pane 50, o11, s1
+Griglia o rosola le zucchine a fette lunghe con due terzi dell'olio. / Cuoci la passata con basilico e il resto dell'olio per 10 minuti. / [F200] / Alterna in pirofila zucchine, salsa, mozzarella, uovo sbattuto e parmigiano. / Cuoci 28 minuti e servi con il pane.
+
+Parmigiana di zucca e provola|it|C|60|f|kx
+zucca 320, scamorza 45, passata 100, parmigiano 14, salvia 0.6, pangrattato 8, pane 40, o12, s1
+[F200] / Cuoci in teglia la zucca a fette sottili con metà olio per 16 minuti. / Scalda la passata con la salvia e il resto dell'olio. / Alterna in pirofila zucca, salsa, scamorza e parmigiano. / Copri con pangrattato, cuoci 22 minuti e servi con il pane.

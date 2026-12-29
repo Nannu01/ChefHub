@@ -1,0 +1,203 @@
+Salmone in crosta di pistacchi|it|C|30|f|x
+salmone 150, pistacchi 14, pangrattato 8, senape 5, limoni 0.2, asparagi 150, patate 150, o6, sp
+[F200] / Lessa le patate a pezzi. / Spalma il salmone di senape e premi sopra pistacchi e pangrattato tritati. / Cuocilo in teglia con gli asparagi unti per 14 minuti. / Servi con patate, limone, sale e pepe.
+
+Salmone al miele e senape|it|PC|25|f|
+salmone 150, miele 6, senape 8, limoni 0.2, broccoli 180, riso_int 55, aglio 0.3, o4, sp
+[riso] / [F200] / Mescola miele, senape, limone e pepe e spennella il salmone. / Cuocilo in teglia 13 minuti con i broccoli a cimette sbollentati, conditi con olio, aglio e sale. / Servi con il riso.
+
+Salmone in padella con crema di yogurt e cetrioli|it|PC|20||
+salmone 150, yogurt_greco 90, cetrioli 130, aneto 1, limoni 0.3, patate 200, o5, s2
+Lessa le patate a fette per 12 minuti. / Mescola yogurt, cetriolo grattugiato, aneto, limone e metà sale. / Cuoci il salmone nell'olio 4 minuti per lato, prima dal lato della pelle. / Servi con patate e crema.
+
+Salmone, lenticchie e spinaci|it|PC|25||
+salmone 130, lenticchie_scatola 170, spinaci 100, carote 40, scalogno 20, senape 4, limoni 0.2, pane 35, o7, s1
+Rosola scalogno e carota tritati in metà olio, unisci lenticchie e spinaci e cuoci 7 minuti. / Condisci con senape e limone. / Cuoci il salmone salato nel resto dell'olio 4 minuti per lato. / Servi sulle lenticchie con il pane.
+
+Rösti di patate con salmone affumicato|it|PC|30||x
+patate 240, salmone_affumicato 60, uova 0.6, formaggio_fresco 30, erba_cipollina 2, rucola 30, farina 8, o11, pepe 0.2
+Grattugia le patate, strizzale bene e mescolale con uovo, farina e pepe. / Cuoci delle frittelle sottili nell'olio 5 minuti per lato, finché sono croccanti. / Spalma il formaggio, aggiungi salmone ed erba cipollina e servi con la rucola.
+
+Merluzzo in crosta di patate|it|C|45|f|cb
+merluzzo 180, patate 230, rosmarino 0.4, aglio 0.3, pomodorini 100, o12, s2, pepe 0.2
+Affetta le patate sottilissime e sbollentale 3 minuti. / [F200] / Metti in pirofila il pesce con pomodorini, aglio e metà sale. / Copri con le patate a squame, olio, rosmarino, sale e pepe. / Cuoci 28 minuti, finché sono dorate.
+
+Merluzzo alla livornese|it|C|25||c
+merluzzo 190, passata 150, aglio 0.5, prezzemolo 4, capperi 5, peperoncino 0.2, pane 90, o11, s1
+Rosola aglio e peperoncino nell'olio, unisci passata e capperi e cuoci 10 minuti. / Adagia il pesce, sala, copri e cuoci 9 minuti senza girarlo. / Completa con prezzemolo e servi con pane tostato.
+
+Merluzzo gratinato alle erbe con zucchine|it|C|30|f|b
+merluzzo 180, pangrattato 18, prezzemolo 4, limoni 0.3, zucchine 180, parmigiano 8, aglio 0.3, pane 50, o12, s2
+[F200] / Mescola pangrattato, prezzemolo, aglio, scorza di limone, parmigiano e metà olio. / Disponi in pirofila le zucchine a rondelle sottili e il pesce, salali e copri con il pangrattato. / Irrora con il resto dell'olio e cuoci 20 minuti. / Servi con il pane.
+
+Merluzzo con ceci e pomodorini|it|PC|25||
+merluzzo 160, ceci 130, pomodorini 150, aglio 0.4, rosmarino 0.4, paprika_aff 0.5, pane 45, o10, s1
+Rosola aglio e rosmarino nell'olio, unisci pomodorini e paprika e cuoci 7 minuti. / Aggiungi i ceci e mezzo bicchiere d'acqua per 5 minuti. / Adagia il pesce, sala, copri e cuoci 8 minuti. / Servi con il pane.
+
+Bastoncini di merluzzo fatti in casa|it|PC|30|f|b
+merluzzo 170, pangrattato 22, uova 0.4, farina 8, patate 220, yogurt_greco 40, limoni 0.3, piselli 60, o11, s2
+[F220] / Condisci le patate a bastoncini con metà olio e cuocile 15 minuti. / Passa il pesce a listarelle in farina, uovo e pangrattato, ungilo e aggiungilo alla teglia per 14 minuti, girando a metà. / Lessa i piselli. / Servi con yogurt al limone.
+
+Polpette di merluzzo e patate|it|PC|40||cb
+merluzzo 140, patate 180, uova 0.4, pangrattato 20, prezzemolo 4, limoni 0.3, insalata 70, o13, s2
+Lessa le patate e schiacciale; cuoci il pesce a vapore 6 minuti e sfaldalo. / Mescola con uovo, metà pangrattato, prezzemolo, scorza di limone e sale. / Forma le polpette, passale nel pangrattato e rosolale nell'olio. / Servi con insalata e limone.
+
+Baccalà alla vicentina veloce|it|C|60||ck
+baccala 170, cipolle 100, latte 130, acciughe 4, farina 6, parmigiano 6, polenta 60, prezzemolo 3, o13
+Usa baccalà già ammollato e taglialo a pezzi. / Stufa le cipolle nell'olio per 12 minuti e sciogli le acciughe. / Infarina il pesce, uniscilo alle cipolle e copri con il latte. / Cuoci 35 minuti a fuoco minimo senza mescolare, poi aggiungi parmigiano e prezzemolo. / Servi con polenta istantanea.
+
+Baccalà alla livornese con patate|it|C|45||c
+baccala 180, patate 200, passata 140, cipolle 40, olive 15, aglio 0.4, prezzemolo 3, farina 6, o11
+Rosola il baccalà ammollato e infarinato nell'olio, 2 minuti per lato, e toglilo. / Cuoci cipolla e aglio nel fondo, unisci patate a fette sottili, passata e un bicchiere d'acqua per 18 minuti. / Rimetti il pesce con le olive e cuoci 10 minuti. / Finisci con prezzemolo.
+
+Baccalà in guazzetto con ceci|it|C|35||
+baccala 170, ceci 130, pomodorini 130, spinaci 60, aglio 0.4, vino_bianco 25, pane 50, peperoncino 0.1, o9
+Rosola l'aglio nell'olio con il peperoncino, unisci i pomodorini e sfuma con il vino. / Aggiungi ceci e mezzo bicchiere d'acqua e cuoci 8 minuti. / Unisci il baccalà ammollato a pezzi e gli spinaci, copri e cuoci 9 minuti. / Servi con pane tostato.
+
+Orata al forno con patate|it|C|45|f|c
+orata 190, patate 240, pomodorini 90, olive 12, rosmarino 0.4, vino_bianco 25, aglio 0.3, o9, sp
+[F200] / Condisci le patate a fettine sottili con metà olio, sale e rosmarino e cuocile 18 minuti. / Appoggia i filetti di pesce, i pomodorini e le olive, bagna con il vino e il resto dell'olio. / Cuoci altri 15 minuti e finisci con il pepe.
+
+Orata all'acqua pazza|it|C|25||c
+orata 200, pomodorini 170, aglio 0.6, prezzemolo 5, vino_bianco 30, peperoncino 0.1, pane 90, o10, s2
+Rosola l'aglio nell'olio con il peperoncino, unisci i pomodorini e cuoci 4 minuti. / Aggiungi vino e un bicchiere d'acqua, sala e porta a bollore. / Adagia il pesce, copri e cuoci 9 minuti. / Servi con prezzemolo e pane tostato per il sughetto.
+
+Orata in crosta di mandorle con insalata di arance|it|PC|25||x
+orata 170, mandorle 14, pangrattato 10, arance 130, finocchi 130, olive 10, pane 55, o8, s2
+Trita mandorle e pangrattato e premi il composto sui filetti salati. / Cuocili nell'olio 3-4 minuti per lato. / Affetta finocchi e arance e condiscili con olive, olio e sale. / Servi con il pane.
+
+Trota al burro e salvia con patate|it|PC|30||c
+trota 180, burro 13, salvia 1, farina 6, limoni 0.3, patate 230, prezzemolo 3, o3, s2
+Lessa le patate a pezzi. / Infarina il pesce e rosolalo in metà burro e olio 3-4 minuti per lato. / Aggiungi il resto del burro con la salvia e irrora il pesce con il cucchiaio. / Servi con patate, limone e prezzemolo.
+
+Trota in carta con verdure|it|C|30|f|
+trota 180, zucchine 100, carote 60, scalogno 20, limoni 0.3, aneto 0.5, riso_int 65, o9, s2
+[riso] / [F200] / Taglia le verdure a fiammifero e disponile su carta forno. / Appoggia il pesce, condisci con olio, sale, aneto e fette di limone e chiudi bene. / Cuoci 16 minuti e servi con il riso.
+
+Pesce spada alla ghiotta|it|C|30||c
+spada 170, pomodorini 170, olive_verdi 20, capperi 6, sedano 30, cipolle 35, pinoli 5, uvetta 6, pane 75, o9
+Rosola cipolla e sedano nell'olio per 6 minuti. / Unisci pomodorini, olive, capperi, pinoli e uvetta e cuoci 10 minuti. / Adagia il pesce e cuocilo 4 minuti per lato nel sugo. / Servi con il pane.
+
+Pesce spada alla griglia con salmoriglio|it|PC|20||c
+spada 180, limoni 0.6, origano 0.7, prezzemolo 4, aglio 0.2, pomodori 150, pane 85, o13, s2
+Emulsiona olio, limone, origano, prezzemolo, aglio, sale e un cucchiaio d'acqua calda. / Cuoci il pesce su piastra calda 3 minuti per lato. / Condiscilo subito con la salsa. / Servi con pomodori e pane.
+
+Involtini di pesce spada|it|C|35|f|c
+spada 150, pangrattato 25, pinoli 6, uvetta 6, pecorino 8, arance 60, alloro 0.2, insalata 70, pane 40, o11, s1
+[F200] / Tosta il pangrattato con metà olio e mescolalo con pinoli, uvetta, pecorino, sale e poco succo d'arancia. / Farcisci le fette sottili di pesce e arrotolale. / Mettile in pirofila con alloro, resto del succo e dell'olio. / Cuoci 14 minuti e servi con insalata e pane.
+
+Tonno fresco in crosta di sesamo|it|PC|20||x
+tonno_fresco 160, sesamo 10, soia 6, limoni 0.3, rucola 40, pomodorini 100, avocado 40, pane 70, o5
+Premi il sesamo sui lati del tonno. / Rosolalo nell'olio in padella rovente 1-2 minuti per lato e fallo riposare. / Condisci rucola, pomodorini e avocado con soia e limone. / Affetta il pesce e servi con il pane.
+
+Tonno fresco alla siciliana con cipolle|it|C|35||c
+tonno_fresco 170, cipolla_rossa 150, aceto 9, zucchero 4, menta 1.5, pane 85, o10, s2
+Stufa le cipolle affettate nell'olio con poca acqua per 18 minuti. / Unisci aceto e zucchero e fai evaporare. / Rosola il tonno salato in padella 2 minuti per lato e coprilo con le cipolle. / Fai riposare 5 minuti e servi con menta e pane.
+
+Alici al forno con pangrattato e pomodorini|it|C|30|f|c
+alici 170, pangrattato 22, pomodorini 130, prezzemolo 5, aglio 0.4, origano 0.3, pecorino 6, pane 60, o12, s1
+[F200] / Mescola pangrattato, aglio, prezzemolo, origano, pecorino, sale e metà olio. / Disponi in pirofila le alici pulite a strati con pomodorini e pangrattato. / Finisci con il resto dell'olio e cuoci 18 minuti. / Servi con il pane.
+
+Polpette di alici e ricotta|it|PC|35||
+alici 130, ricotta 50, pangrattato 25, uova 0.4, pecorino 8, menta 1, passata 120, pane 55, aglio 0.3, o9
+Trita le alici pulite e mescolale con ricotta, pangrattato, uovo, pecorino e menta. / Forma delle polpettine e rosolale in metà olio. / Scalda aglio, olio e passata per 8 minuti e aggiungi le polpette per 6 minuti. / Servi con il pane.
+
+Alici marinate cotte con insalata di patate|it|P|35||a
+alici 150, patate 240, cipolla_rossa 20, aceto 8, prezzemolo 5, sedano 30, olive 12, o13, s2
+Lessa le patate a dadini. / Cuoci le alici pulite in padella con un filo d'olio 2 minuti per lato e bagnale con metà aceto. / Condisci le patate tiepide con olio, aceto, cipolla, sedano, olive, prezzemolo e sale. / Unisci le alici e fai riposare 10 minuti.
+
+Sgombro in tortiera con patate e cipolle|it|C|40|f|
+sgombro 110, patate 250, cipolla_rossa 60, pomodorini 100, origano 0.5, aceto 4, pangrattato 8, o7, s1
+Affetta patate e cipolle sottili e condiscile con olio, origano e sale. / [F200] / Cuocile in pirofila con i pomodorini per 25 minuti. / Aggiungi lo sgombro sgocciolato, l'aceto e il pangrattato e cuoci altri 8 minuti.
+
+Polpo e patate|it|PC|60||ca
+polpo 220, patate 250, prezzemolo 5, limoni 0.4, aglio 0.3, olive 12, sedano 30, o15, s1
+Cuoci il polpo in acqua che sobbolle per circa 45 minuti, finché è tenero, e fallo intiepidire nel suo liquido. / Lessa le patate a cubi. / Taglia il polpo e condiscilo con olio, limone, aglio, prezzemolo, sedano, olive e sale. / Unisci le patate e servi tiepido.
+
+Polpo alla luciana|it|C|65||c
+polpo 230, pelati 160, olive 20, capperi 6, aglio 0.6, peperoncino 0.2, prezzemolo 4, pane 95, o12
+Rosola aglio e peperoncino nell'olio e unisci il polpo a pezzi. / Aggiungi pelati, olive e capperi, copri e cuoci 50 minuti a fuoco minimo: il polpo rilascia la sua acqua. / Scopri e fai restringere. / Servi con prezzemolo e pane tostato.
+
+Calamari ripieni|it|C|50||c
+calamari 210, pane 35, uova 0.3, parmigiano 8, prezzemolo 4, aglio 0.4, passata 130, vino_bianco 25, riso_int 35, o11, s1
+Trita i tentacoli e rosolali con aglio e metà olio; mescolali con pane sbriciolato, uovo, parmigiano e prezzemolo. / Farcisci i calamari per due terzi e chiudili. / Rosolali nel resto dell'olio, sfuma con il vino, unisci passata e sale e cuoci coperto 28 minuti. / [riso] / Servi insieme.
+
+Calamari e patate in umido|it|C|45||
+calamari 210, patate 230, pomodorini 120, aglio 0.5, vino_bianco 30, prezzemolo 4, pane 35, o11, s2
+Rosola aglio e calamari ad anelli nell'olio e sfuma con il vino. / Unisci i pomodorini e cuoci coperto 12 minuti. / Aggiungi patate a cubetti e un bicchiere d'acqua, sala e cuoci 18 minuti. / Servi con prezzemolo e pane.
+
+Calamari al forno croccanti|it|C|25|f|b
+calamari 200, pangrattato 30, limoni 0.4, prezzemolo 4, paprika 0.5, insalata 80, pane 60, o13, s2
+[F220] / Asciuga gli anelli di calamaro e condiscili con metà olio, sale e paprika. / Passali nel pangrattato con il prezzemolo e stendili in teglia. / Irrora con il resto dell'olio e cuoci 13 minuti. / Servi con insalata, limone e pane.
+
+Calamari e piselli in umido|it|C|40||cx
+calamari 200, piselli 170, passata 90, cipolle 40, vino_bianco 25, prezzemolo 3, polenta 45, o11, s2
+Rosola la cipolla nell'olio, unisci i calamari a strisce e sfuma con il vino. / Aggiungi passata e mezzo bicchiere d'acqua e cuoci coperto 20 minuti. / Unisci i piselli e il sale e cuoci 8 minuti. / Servi con polenta istantanea e prezzemolo.
+
+Gamberi al limone e aglio con couscous|it|PC|15||
+gamberi 170, couscous 70, limoni 0.5, aglio 0.6, prezzemolo 5, zucchine 120, burro 5, o8, s1
+[couscous] / Rosola le zucchine a dadini in metà olio per 6 minuti. / Cuoci i gamberi con aglio, burro e resto dell'olio per 3 minuti e bagna con il limone. / Mescola tutto con prezzemolo e sale.
+
+Gamberi in crosta di farina di mais|it|PC|25||xb
+gamberi 180, polenta 25, farina 8, limoni 0.4, insalata 70, yogurt_greco 45, paprika 0.5, pane 65, olio_semi 13, s2
+Asciuga i gamberi e passali in farina, polenta istantanea, paprika e sale mescolate. / Friggili nell'olio caldo 2 minuti per lato e asciugali. / Mescola yogurt e limone. / Servi con insalata e pane.
+
+Spiedini di gamberi e zucchine|it|PC|20||
+gamberi 170, zucchine 140, limoni 0.4, menta 1, aglio 0.3, bulgur 65, pomodorini 80, o11, s2
+[bulgur] / Avvolgi i gamberi in nastri di zucchina e infilali negli spiedini con i pomodorini. / Condiscili con metà olio, aglio, scorza di limone e sale. / Cuocili su piastra 6 minuti, girandoli. / Servi sul bulgur con menta, limone e olio.
+
+Gamberi e fagioli cannellini|it|PC|15||c
+gamberi 160, fagioli_cannellini 180, sedano 40, cipolla_rossa 20, prezzemolo 5, limoni 0.3, pane 55, o11, pepe 0.2, s1
+Lessa i gamberi 2 minuti in acqua salata. / Scalda i fagioli scolati con un po' d'olio. / Mescola tutto con sedano, cipolla, prezzemolo, limone, olio, sale e pepe. / Servi tiepido con il pane.
+
+Cozze alla marinara con bruschette|it|PC|20||c
+cozze 550, aglio 0.8, prezzemolo 7, vino_bianco 40, peperoncino 0.2, pane 110, pomodorini 60, o13
+Pulisci bene le cozze e scarta quelle aperte. / Rosola aglio e peperoncino nell'olio, unisci cozze, vino e pomodorini, copri e cuoci 5 minuti, finché si aprono. / Aggiungi il prezzemolo. / Servi con il pane tostato strofinato con aglio.
+
+Cozze gratinate|it|C|35|f|c
+cozze 500, pangrattato 35, prezzemolo 6, aglio 0.4, pecorino 10, pomodori 60, insalata 60, pane 45, o14
+Pulisci le cozze, aprile in pentola coperta, togli il mezzo guscio vuoto e filtra il liquido. / Mescola pangrattato, aglio, prezzemolo, pecorino, pomodoro a dadini, metà olio e un po' di liquido. / [F220] / Copri le cozze con il ripieno, irrora con l'olio e gratina 9 minuti. / Servi con insalata e pane.
+
+Impepata di cozze con patate|it|C|30||
+cozze 480, patate 230, pepe 0.7, limoni 0.4, prezzemolo 6, aglio 0.5, pane 40, o12
+Lessa le patate a cubetti per 9 minuti. / Pulisci le cozze e aprile in pentola coperta con olio, aglio e tanto pepe. / Unisci le patate e un mestolo del loro liquido e salta 2 minuti. / Finisci con limone e prezzemolo e servi con il pane.
+
+Sauté di vongole e fagioli|it|PC|30||x
+vongole 420, fagioli_borlotti 180, aglio 0.6, vino_bianco 30, pomodorini 80, prezzemolo 5, pane 70, peperoncino 0.1, o12
+Spurga le vongole in acqua salata. / Rosola aglio e peperoncino nell'olio, unisci vongole e vino, copri e cuoci finché si aprono. / Togli le vongole, aggiungi pomodorini e fagioli al liquido e cuoci 6 minuti. / Riunisci tutto con prezzemolo e servi con pane tostato.
+
+Fritto misto al forno|it|C|30|f|b
+misto_mare 100, gamberi 60, alici 50, semola 25, limoni 0.5, zucchine 100, insalata 60, pane 50, o14, s2
+[F230] / Asciuga benissimo il pesce e le zucchine a bastoncini. / Passa tutto nella semola e scuoti l'eccesso. / Stendi in teglia ben unta, irrora con l'olio e cuoci 15 minuti, girando a metà. / Sala e servi con limone, insalata e pane.
+
+Platessa alla mugnaia|it|PC|20||cb
+platessa 190, farina 10, burro 13, limoni 0.4, prezzemolo 5, patate 230, o3, s2
+Lessa le patate a pezzi. / Infarina i filetti e rosolali in olio e metà burro 2 minuti per lato, poi salali. / Sciogli il burro rimasto con limone e prezzemolo. / Versa la salsa sul pesce e servi con le patate.
+
+Platessa arrotolata con spinaci e pomodorini|it|C|30|f|b
+platessa 180, spinaci_surg 100, formaggio_fresco 30, pomodorini 130, pangrattato 10, riso_int 55, o9, s1
+Asciuga gli spinaci in padella e mescolali con il formaggio. / Spalma il composto sui filetti e arrotolali. / [F190] / Disponili in pirofila con pomodorini, pangrattato, sale e olio e cuoci 18 minuti. / [riso] / Servi insieme.
+
+Burger di merluzzo e zucchine|it|PC|25||b
+merluzzo 150, zucchine 80, pangrattato 18, uova 0.3, limoni 0.2, panini_burger 70, lattuga 30, pomodori 60, yogurt_greco 35, maionese 5, o8, s1
+Trita il pesce e mescolalo con zucchina grattugiata e strizzata, pangrattato, uovo, scorza di limone e sale. / Forma i burger e cuocili nell'olio 4 minuti per lato. / Mescola yogurt e maionese. / Farcisci i panini con salsa, lattuga, burger e pomodoro.
+
+Insalata di mare tiepida con patate|it|P|40||ca
+misto_mare 200, patate 220, sedano 50, carote 40, limoni 0.5, prezzemolo 5, olive 12, aglio 0.3, o14, s1
+Lessa il misto mare in acqua per 12-15 minuti e scolalo. / Lessa le patate a dadini. / Taglia sedano e carota sottili. / Condisci tutto con olio, limone, aglio, prezzemolo, olive e sale e fai riposare 10 minuti.
+
+Tortino di alici, patate e scamorza|it|C|50|f|
+alici 130, patate 230, scamorza 25, pangrattato 10, prezzemolo 4, aglio 0.3, pomodorini 60, o10, s1
+Sbollenta le patate a fette sottili per 4 minuti. / [F200] / Alterna in pirofila unta patate, alici pulite, scamorza, pomodorini, aglio e prezzemolo. / Copri con pangrattato e olio. / Cuoci 28 minuti e fai riposare 5 minuti.
+
+Filetti di orata con crema di piselli|it|PC|25|r|
+orata 180, piselli 170, menta 1, patate 120, scalogno 15, limoni 0.2, pane 35, o9, s2
+Rosola lo scalogno in un terzo dell'olio, unisci piselli, patata a dadini piccoli e un bicchiere d'acqua e cuoci 12 minuti. / Frulla con menta e metà sale. / Cuoci il pesce dal lato della pelle nel resto dell'olio per 4 minuti e giralo per un altro minuto. / Servi con limone e pane.
+
+Salmone e finocchi in teglia agli agrumi|it|C|35|f|
+salmone 145, finocchi 220, arance 90, patate 160, semi_finocchio 0.3, olive 10, o7, sp
+[F200] / Condisci finocchi e patate a fettine con olio, semi di finocchio, sale e pepe e cuocili 20 minuti. / Aggiungi il salmone, l'arancia a fette e le olive. / Cuoci altri 12 minuti e irrora con il fondo.
+
+Crostoni di cannellini e tonno|it|P|15||
+pane 95, fagioli_cannellini 130, tonno 65, cipolla_rossa 20, pomodorini 100, rosmarino 0.3, aceto 4, o9, pepe 0.2
+Schiaccia metà dei fagioli con metà olio, rosmarino tritato e pepe. / Tosta il pane. / Condisci il resto dei fagioli con tonno, cipolla, pomodorini, aceto e olio. / Spalma la crema sul pane e completa con l'insalata.

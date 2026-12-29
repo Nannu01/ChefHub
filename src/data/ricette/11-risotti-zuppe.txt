@@ -170,7 +170,7 @@ Minestrone genovese al pesto|it|PC|50||ca
 zucchine 80, patate 100, fagiolini 60, carote 40, cavolo_cappuccio 50, fagioli_cannellini 80, pastina 35, pesto 20, dado 2, o4
 Taglia tutte le verdure a dadini piccoli. / Mettile in pentola con 700 ml di brodo e cuoci 30 minuti, finché la zuppa è densa. / Aggiungi fagioli e pasta e cuoci. / Spegni, fai intiepidire e unisci pesto e olio.
 
-Ribollita|it|PC|60||cak
+Ribollita toscana|it|PC|60||cak
 cavolo_nero 100, verza 80, fagioli_cannellini 170, pane 60, carote 40, sedano 30, cipolle 40, patate 60, passata 30, timo 0.3, dado 2, o14
 [trito] / Unisci patate, verza e cavolo a strisce, passata, timo e 600 ml di brodo e cuoci 35 minuti. / Frulla metà dei fagioli e uniscili tutti alla zuppa. / Aggiungi il pane a fette, lascia riposare 10 minuti, poi rimetti sul fuoco mescolando. / Servi con un filo d'olio.
 
