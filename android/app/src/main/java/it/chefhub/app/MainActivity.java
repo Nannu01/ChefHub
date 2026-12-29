@@ -18,7 +18,7 @@ public class MainActivity extends BridgeActivity {
 
     @Override
     protected void onNewIntent(Intent intent) {
+        setIntent(intent); // prima di super: i plugin leggono subito il nuovo intent
         super.onNewIntent(intent);
-        setIntent(intent);
     }
 }
