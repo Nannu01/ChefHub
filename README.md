@@ -50,7 +50,7 @@ npm test         # test
 1. Alza `version` in `package.json` (per esempio `1.1.0`).
 2. Metti `chefhub-release.jks` e `keystore.properties` nella cartella del progetto. Non vanno mai caricati su GitHub.
 3. `npm run apk` crea `release/ChefHub-1.1.0.apk`, già firmato.
-4. Su GitHub crea una release con tag `v1.1.0` e allega l'APK.
+4. Crea la release: `gh release create v1.1.0 release/ChefHub-1.1.0.apk --notes "Novità"`, oppure dal sito di GitHub con tag `v1.1.0` e l'APK allegato.
 
 L'app controlla l'ultima release, scarica l'APK, ne verifica l'impronta SHA-256 e apre l'installazione. Il repository deve essere pubblico, e la chiave di firma sempre la stessa: se si perde, chi ha l'app deve disinstallarla per aggiornare.
 
