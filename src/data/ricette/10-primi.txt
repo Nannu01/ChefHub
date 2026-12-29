@@ -1,0 +1,487 @@
+Pasta alla gricia|it|PC|20||c
+spaghetti 90, guanciale 35, pecorino 25, pepe 0.5
+[pasta] / Fai sciogliere il guanciale a listarelle in padella fredda, a fuoco dolce, finché è croccante. / Mescola pecorino e pepe con poca acqua di cottura tiepida fino a una crema. / Salta la pasta nel grasso del guanciale, spegni e manteca con la crema.
+
+Spaghetti aglio, olio e peperoncino|it|PC|15||c
+spaghetti 100, aglio 1.5, peperoncino 0.3, prezzemolo 4, pangrattato 8, o16
+[pasta] / Tosta il pangrattato con un cucchiaino d'olio e tienilo da parte. / Scalda a fuoco dolcissimo l'olio rimasto con aglio a fettine e peperoncino, senza farlo scurire. / Salta la pasta con un mestolo di acqua di cottura finché si forma una cremina, poi unisci prezzemolo e pangrattato.
+
+Spaghetti alla puttanesca|it|PC|20||c
+spaghetti 90, pelati 150, olive 25, capperi 6, acciughe 6, aglio 0.6, peperoncino 0.2, prezzemolo 3, o10
+Sciogli le acciughe nell'olio con aglio e peperoncino a fuoco dolce. / Unisci pelati schiacciati, olive e capperi e cuoci 12 minuti. / [pasta] / Salta la pasta nel sugo e finisci con prezzemolo.
+
+Pasta con le sarde rivisitata|it|PC|30||cx
+spaghetti 85, alici 100, finocchi 60, uvetta 10, pinoli 8, pangrattato 10, cipolle 30, zafferano 0.04, semi_finocchio 0.5, o11, s1
+Rosola cipolla e finocchio tritati con i semi nell'olio per 8 minuti. / Unisci uvetta, pinoli e zafferano sciolto in poca acqua, poi le alici pulite, e cuoci 6 minuti. / Tosta il pangrattato in padella asciutta. / [pasta] / Salta tutto insieme e completa con il pangrattato.
+
+Orecchiette con cime di rapa|it|PC|25||c
+orecchiette 90, cime_rapa 200, acciughe 6, aglio 0.8, peperoncino 0.2, pangrattato 8, o12
+Pulisci le cime di rapa e lessale in acqua salata per 5 minuti; nella stessa acqua cuoci poi la pasta. / Sciogli le acciughe nell'olio con aglio e peperoncino. / Tosta il pangrattato in un padellino. / Salta pasta e cime nel condimento e completa con il pangrattato.
+
+Orecchiette salsiccia e cicoria|it|PC|30||
+orecchiette 85, salsiccia 70, cicoria 150, aglio 0.5, peperoncino 0.2, pecorino 10, o6
+Lessa la cicoria 8 minuti in acqua salata e scolala, tenendo l'acqua per la pasta. / Rosola la salsiccia sbriciolata nell'olio con aglio e peperoncino. / [pasta] / Ripassa la cicoria con la salsiccia, unisci la pasta e il pecorino e salta un minuto.
+
+Orecchiette ceci e pomodorini|it|PC|20||
+orecchiette 80, ceci 120, pomodorini 130, rucola 25, aglio 0.4, pecorino 10, o11, s1
+Rosola l'aglio nell'olio, unisci i pomodorini a metà e cuoci 8 minuti. / Aggiungi i ceci scolati e schiacciane una parte. / [pasta] / Salta la pasta nel sugo con pecorino e rucola.
+
+Tagliatelle al ragù bolognese|it|PC|100||cka
+tagliatelle_fresche 110, macinato_misto 80, pancetta 10, carote 25, sedano 20, cipolle 25, passata 110, vino_rosso 25, latte 20, parmigiano 10, o4, sp
+[trito] / Unisci pancetta e carne e rosola finché è asciutta e ben colorita. / Sfuma con il vino, aggiungi passata, sale e pepe e cuoci coperto a fuoco minimo 80 minuti, unendo acqua se serve. / Versa il latte a fine cottura. / Cuoci le tagliatelle 3 minuti e condiscile con ragù e parmigiano.
+
+Tagliatelle ai funghi porcini|it|PC|25||c
+tagliatelle_fresche 120, funghi_porcini 110, aglio 0.4, prezzemolo 4, burro 8, parmigiano 10, vino_bianco 15, o7, sp
+Rosola l'aglio nell'olio, unisci i porcini a fettine e cuoci a fuoco vivo 6 minuti. / Sfuma con il vino, sala e pepa. / Cuoci le tagliatelle 3 minuti in acqua salata. / Manteca in padella con burro, parmigiano, prezzemolo e un po' di acqua di cottura.
+
+Tagliatelle panna, prosciutto e piselli|it|PC|20||bk
+tagliatelle 80, prosciutto_cotto 45, piselli 80, panna 45, cipolle 20, parmigiano 10, o5, pepe 0.2
+Appassisci la cipolla nell'olio, unisci i piselli e due cucchiai d'acqua e cuoci 6 minuti. / Aggiungi prosciutto a listarelle e panna e scalda 2 minuti. / [pasta] / Salta la pasta nel condimento con parmigiano e pepe.
+
+Tagliatelle con ragù di agnello e carciofi|it|C|60||
+tagliatelle 80, macinato_agnello 80, carciofi 1, scalogno 20, vino_bianco 30, timo 0.5, pecorino 10, limoni 0.2, dado 1, o7
+Rosola scalogno e carne nell'olio finché è ben asciutta, poi sfuma con il vino. / Unisci i carciofi puliti a spicchi sottili, il timo e un bicchiere di brodo e cuoci 30 minuti. / [pasta] / Salta con pecorino e scorza di limone.
+
+Tagliatelle al salmone e limone|it|PC|20||
+tagliatelle 80, salmone 90, panna 25, limoni 0.3, scalogno 15, aneto 1, o6, sp
+Rosola lo scalogno nell'olio, unisci il salmone a cubetti e cuoci 4 minuti. / Aggiungi panna, scorza e poco succo di limone, sale e pepe. / [pasta] / Salta la pasta nel condimento con un goccio di acqua di cottura e completa con aneto.
+
+Tagliatelle al ragù di manzo e vino rosso|it|C|120||ak
+tagliatelle 80, spezzatino_manzo 100, vino_rosso 60, carote 30, sedano 20, cipolle 30, concentrato 15, rosmarino 0.5, alloro 0.2, chiodi_garofano 0.05, dado 2, parmigiano 8, o6
+Taglia la carne a dadini piccolissimi. / [trito] / Rosola la carne, sfuma con il vino e unisci concentrato, erbe, chiodi di garofano e 300 ml di brodo. / Cuoci coperto a fuoco dolce 100 minuti, finché la carne si sfalda. / [pasta] / Condisci con il ragù e il parmigiano.
+
+Penne in salsa rosa con pancetta|it|PC|20||kc
+penne 85, passata 120, panna 35, pancetta 25, scalogno 15, peperoncino 0.2, parmigiano 8, vino_bianco 15, o3
+Rosola pancetta e scalogno nell'olio finché sono dorati e sfuma con il vino. / Unisci passata e peperoncino e cuoci 10 minuti. / Aggiungi la panna e scalda 2 minuti. / [pasta] / Salta la pasta nella salsa con il parmigiano.
+
+Penne al salmone e panna|it|PC|20||kc
+penne 80, salmone_affumicato 45, panna 40, scalogno 15, vino_bianco 15, prezzemolo 3, burro 5, pepe 0.2
+[pasta] / Appassisci lo scalogno nel burro e sfuma con il vino. / Unisci panna e salmone a listarelle e spegni subito. / Salta la pasta con un po' di acqua di cottura, prezzemolo e pepe.
+
+Penne speck, noci e radicchio|it|PC|20||
+penne 80, speck 35, radicchio 100, noci 14, formaggio_fresco 30, scalogno 15, o6
+Rosola lo speck a listarelle nell'olio con lo scalogno. / Unisci il radicchio a strisce e cuoci 5 minuti. / [pasta] / Sciogli il formaggio con un mestolo di acqua di cottura, unisci la pasta e completa con le noci.
+
+Penne ai quattro formaggi|it|PC|20||kb
+penne 80, gorgonzola 15, fontina 20, parmigiano 10, emmental 15, latte 50, noce_moscata 0.1, pepe 0.2, insalata 60, o3, aceto_bals 3
+[pasta] / Scalda il latte a fuoco dolce e scioglici i formaggi a pezzetti, mescolando. / Profuma con noce moscata e pepe e unisci la pasta. / Servi con l'insalata condita con olio e aceto balsamico.
+
+Penne con crema di peperoni e feta|it|PC|30|r|
+penne 85, peperoni 170, feta 35, cipolle 30, mandorle 8, basilico 3, o9, s1
+Rosola cipolla e peperoni a pezzi nell'olio, copri e cuoci 16 minuti. / Frulla con mandorle, sale e poca acqua di cottura. / [pasta] / Condisci con la crema e completa con feta e basilico.
+
+Penne asparagi e uova|it|PC|25||
+penne 80, asparagi 150, uova 1.3, parmigiano 12, cipollotti 15, burro 4, o6, pepe 0.2, s1
+Lessa gli asparagi a rondelle insieme alla pasta negli ultimi 5 minuti. / Rosola il cipollotto in olio e burro. / Sbatti uova, parmigiano, sale e pepe. / Salta pasta e asparagi nella padella, spegni e unisci le uova mescolando finché sono cremose.
+
+Penne carciofi e pancetta|it|PC|30||
+penne 85, carciofi 1.5, pancetta 30, aglio 0.4, vino_bianco 20, pecorino 10, prezzemolo 3, o6
+Pulisci i carciofi, tagliali a spicchi sottili e tienili in acqua e limone. / Rosola la pancetta con l'aglio nell'olio, unisci i carciofi, sfuma con il vino e cuoci coperto 14 minuti. / [pasta] / Salta con pecorino, prezzemolo e poca acqua di cottura.
+
+Penne con tonno e pomodorini|it|PC|15||b
+penne 90, tonno 80, pomodorini 150, aglio 0.4, basilico 3, o7, s1
+[pasta] / Rosola l'aglio nell'olio, unisci i pomodorini tagliati e cuoci 7 minuti a fuoco vivo. / Aggiungi il tonno sgocciolato e scalda un minuto. / Salta la pasta nel sugo con il basilico.
+
+Penne zucca e salsiccia|it|PC|30||k
+penne 80, zucca 160, salsiccia 60, cipolle 25, rosmarino 0.5, parmigiano 8, o4, s1
+Rosola la salsiccia sbriciolata e toglila. / Cuoci cipolla e zucca a dadini nell'olio con il rosmarino e mezzo bicchiere d'acqua per 14 minuti, poi schiacciane metà. / [pasta] / Unisci pasta, salsiccia e parmigiano e salta un minuto.
+
+Pasta e patate con provola|it|PC|40||ck
+pasta_int 60, patate 160, scamorza 35, pancetta 12, carote 20, sedano 20, cipolle 25, concentrato 5, dado 2, o5, pepe 0.2
+Rosola pancetta, cipolla, sedano e carota tritati nell'olio. / Unisci patate a dadini, concentrato e 500 ml di brodo e cuoci 15 minuti. / Aggiungi la pasta e cuocila nella pentola, mescolando spesso, finché è cremosa. / Spegni e unisci la scamorza a cubetti e il pepe.
+
+Pasta e lenticchie|it|PC|30||cab
+pastina 45, lenticchie_scatola 170, carote 30, sedano 25, cipolle 30, passata 60, rosmarino 0.5, dado 2, parmigiano 8, o11
+[trito] / Unisci lenticchie, passata, rosmarino e 400 ml di brodo e cuoci 12 minuti. / Frulla o schiaccia una parte delle lenticchie. / Cuoci la pasta nella zuppa e servi con parmigiano.
+
+Pasta e piselli|it|PC|25||cb
+pastina 65, piselli 150, pancetta 20, cipolle 40, dado 2, parmigiano 12, menta 1, o7
+Rosola cipolla e pancetta nell'olio per 6 minuti. / Unisci piselli e 350 ml di brodo e cuoci 8 minuti. / Aggiungi la pasta e cuocila mescolando finché il liquido è quasi assorbito. / Finisci con parmigiano e menta.
+
+Pasta e broccoli in pentola|it|PC|25||k
+orecchiette 80, broccoli 200, aglio 0.8, acciughe 4, peperoncino 0.2, pecorino 12, dado 1, o10
+Rosola aglio, acciughe e peperoncino nell'olio. / Unisci i broccoli a pezzetti piccoli e un bicchiere d'acqua e cuoci 8 minuti, schiacciandoli. / Aggiungi pasta e brodo a coprire e cuoci mescolando finché è al dente e cremosa. / Finisci con il pecorino.
+
+Pasta con cavolfiore alla siciliana|it|PC|30||c
+pasta_int 85, cavolfiore 180, acciughe 6, uvetta 10, pinoli 8, zafferano 0.04, cipolle 30, pangrattato 8, o10
+Lessa il cavolfiore a cimette per 10 minuti e tieni l'acqua per la pasta. / Rosola cipolla e acciughe nell'olio, unisci cavolfiore, uvetta, pinoli e zafferano e schiaccia. / [pasta] / Salta la pasta con la crema e completa con pangrattato tostato.
+
+Pasta al forno con melanzane e provola|it|C|60|f|cka
+penne 70, melanzane 130, passata 140, scamorza 35, parmigiano 8, cipolle 20, basilico 3, o13, s1
+Rosola le melanzane a cubetti in due terzi dell'olio. / Cuoci la passata con cipolla, basilico e il resto dell'olio per 12 minuti. / [pasta] / [F200] / Mescola pasta, salsa, melanzane e scamorza, copri di parmigiano e cuoci 20 minuti.
+
+Pasta al forno della domenica|it|C|80|f|ckba
+penne 70, macinato_misto 70, passata 150, mozzarella 35, uova 0.3, piselli 30, parmigiano 8, carote 15, cipolle 20, sedano 15, o6, sp
+[trito] / Rosola la carne, unisci passata, piselli, sale e pepe e cuoci 35 minuti. / [pasta] / [F200] / Alterna in pirofila pasta al ragù, mozzarella e uovo sodo a fette. / Copri con parmigiano e cuoci 22 minuti.
+
+Pasta broccoli, uova e scamorza al forno|it|C|45|f|ab|p208
+penne 75, broccoli 150, uova 1, scamorza 35, parmigiano 8, aglio 0.3, pangrattato 6, o8, s1
+Cuoci pasta e broccoli insieme e scolali al dente. / Salta tutto nell'olio con l'aglio. / [F200] / Metti in pirofila con uova sode a spicchi e scamorza a cubetti. / Copri con parmigiano e pangrattato e gratina 15 minuti.
+
+Pasta alla boscaiola|it|PC|30||ck
+tagliatelle 80, funghi_misti 90, salsiccia 50, piselli 30, panna 25, cipolle 25, vino_bianco 15, parmigiano 8, o4
+Rosola la salsiccia sbriciolata con la cipolla nell'olio e sfuma con il vino. / Unisci funghi e piselli e cuoci 9 minuti. / Aggiungi la panna. / [pasta] / Salta la pasta nel condimento con il parmigiano.
+
+Pasta allo scarpariello|it|PC|20||c
+spaghetti 90, pomodorini 200, pecorino 14, parmigiano 14, aglio 0.4, peperoncino 0.2, basilico 5, o11
+Rosola l'aglio nell'olio con il peperoncino. / Unisci i pomodorini a metà e cuoci 9 minuti a fuoco vivo, schiacciandoli. / [pasta] / Manteca la pasta nel sugo fuori dal fuoco con i formaggi e il basilico finché è cremosa.
+
+Spaghetti alla Nerano|it|PC|30||c
+spaghetti 85, zucchine 230, scamorza 35, parmigiano 10, basilico 5, aglio 0.3, burro 4, o12, s1
+Rosola le zucchine a rondelle sottili nell'olio con l'aglio finché sono dorate e falle riposare con il basilico. / [pasta] / Scalda le zucchine con mezzo mestolo di acqua di cottura. / Unisci la pasta, spegni e manteca con scamorza grattugiata, parmigiano e burro.
+
+Spaghetti alla crudaiola|it|P|15||
+spaghetti 90, pomodorini 220, primo_sale 40, basilico 5, olive 15, aglio 0.3, o12, s1
+Taglia i pomodorini, condiscili con olio, aglio, basilico, olive e sale e falli riposare. / [pasta] / Versa la pasta bollente sui pomodorini e mescola. / Completa con il formaggio a cubetti.
+
+Spaghetti alle vongole|it|PC|30||c
+spaghetti 95, vongole 380, aglio 0.8, prezzemolo 5, vino_bianco 30, peperoncino 0.2, o13
+Lascia spurgare le vongole in acqua salata per almeno un'ora, poi sciacquale. / Scalda olio, aglio e peperoncino, unisci le vongole e il vino, copri e cuoci finché si aprono. / Filtra il liquido e sguscia metà delle vongole. / [pasta] / Finisci la cottura della pasta nel liquido delle vongole e completa con prezzemolo.
+
+Spaghetti allo scoglio|it|C|35||c
+spaghetti 85, misto_mare 170, pomodorini 100, aglio 0.6, vino_bianco 30, prezzemolo 4, peperoncino 0.2, o11
+Rosola aglio e peperoncino nell'olio, unisci il misto mare asciutto e cuoci 4 minuti a fuoco vivo. / Sfuma con il vino, aggiungi i pomodorini e cuoci 7 minuti. / [pasta] / Finisci la pasta nel sugo di pesce e completa con prezzemolo.
+
+Spaghetti gamberi e pomodorini|it|PC|20||
+spaghetti 90, gamberi 130, pomodorini 130, aglio 0.5, vino_bianco 20, prezzemolo 4, o10, s1
+Rosola l'aglio nell'olio, unisci i gamberi e cuocili 2 minuti, poi toglili. / Nella stessa padella sfuma con il vino, aggiungi i pomodorini e cuoci 8 minuti. / [pasta] / Salta la pasta nel sugo con gamberi e prezzemolo.
+
+Spaghetti con alici, pangrattato e limone|it|PC|20||
+spaghetti 90, alici 110, pangrattato 15, limoni 0.3, aglio 0.5, prezzemolo 5, peperoncino 0.2, o12, s1
+Tosta il pangrattato in padella con un cucchiaino d'olio. / Rosola aglio e peperoncino nell'olio rimasto, unisci le alici pulite e cuocile 3 minuti. / [pasta] / Salta la pasta con le alici e completa con limone, prezzemolo e pangrattato.
+
+Spaghetti con calamari e piselli|it|C|35||
+spaghetti 80, calamari 150, piselli 70, passata 80, aglio 0.4, vino_bianco 25, prezzemolo 3, o10, s1
+Rosola i calamari ad anelli nell'olio con l'aglio per 3 minuti e sfuma con il vino. / Unisci passata e poca acqua, copri e cuoci 18 minuti; aggiungi i piselli negli ultimi 6. / [pasta] / Salta la pasta nel sugo con prezzemolo.
+
+Spaghetti con pesce spada e melanzane|it|PC|30||c
+spaghetti 80, spada 100, melanzane 110, pomodorini 90, menta 2, aglio 0.4, vino_bianco 15, o13, s1
+Rosola le melanzane a cubetti in due terzi dell'olio finché sono dorate. / In un'altra padella rosola l'aglio, poi il pesce a cubetti, sfuma con il vino e unisci i pomodorini per 6 minuti. / [pasta] / Mescola tutto e finisci con la menta.
+
+Spaghetti con polpettine di tonno|it|PC|30||b
+spaghetti 80, tonno_nat 90, pangrattato 15, uova 0.3, passata 130, aglio 0.4, prezzemolo 3, capperi 3, o9, s1
+Schiaccia il tonno con pangrattato, uovo, prezzemolo e capperi e forma piccole polpette. / Rosolale in metà olio. / Scalda aglio e passata nell'olio rimasto per 10 minuti e tuffaci le polpette. / [pasta] / Condisci e servi.
+
+Spaghetti con pesto di pistacchi e gamberi|it|PC|20|r|x
+spaghetti 80, gamberi 100, pistacchi 18, basilico 5, parmigiano 8, limoni 0.2, aglio 0.2, o10, s1
+Frulla pistacchi, basilico, parmigiano, olio e poca acqua di cottura fino a una crema. / Rosola i gamberi in padella calda con l'aglio e un filo d'acqua per 3 minuti e bagnali con il limone. / [pasta] / Mescola la pasta con il pesto e i gamberi.
+
+Spaghetti con acciughe, noci e pangrattato|it|PC|15||x
+spaghetti 90, acciughe 10, noci 14, pangrattato 12, limoni 0.3, prezzemolo 5, aglio 0.4, o9
+Trita le noci e tostale in padella con il pangrattato e un cucchiaino d'olio. / Sciogli le acciughe nel resto dell'olio con l'aglio. / [pasta] / Salta la pasta con acciughe, prezzemolo e scorza di limone e copri con il croccante di noci.
+
+Spaghetti integrali con cime di rapa e burrata|it|PC|25||
+pasta_int 80, cime_rapa 170, burrata 50, acciughe 4, aglio 0.4, peperoncino 0.2, o8
+Lessa le cime di rapa 5 minuti in acqua salata e usa la stessa acqua per la pasta. / Rosola aglio, acciughe e peperoncino nell'olio e ripassa le cime. / [pasta] / Salta tutto insieme e servi con la burrata.
+
+Linguine al pesto di zucchine e mandorle|it|PC|20|r|
+spaghetti 85, zucchine 180, mandorle 14, parmigiano 12, basilico 5, menta 1, o9, s1
+Rosola le zucchine a rondelle con metà olio per 8 minuti. / Frullane due terzi con mandorle, parmigiano, basilico, menta, il resto dell'olio e un po' di acqua di cottura. / [pasta] / Condisci con il pesto e le zucchine tenute da parte.
+
+Pasta al pesto trapanese|it|PC|20|r|c
+spaghetti 90, pomodori 170, mandorle 18, basilico 8, aglio 0.3, pecorino 10, o10, s1
+Scotta i pomodori un minuto in acqua bollente e pelali. / Frulla mandorle, aglio, basilico e pecorino, poi unisci pomodori e olio. / [pasta] / Mescola la pasta con il pesto a crudo.
+
+Pasta al pesto di rucola e noci|it|PC|15|r|
+penne 85, rucola 45, noci 15, parmigiano 12, pomodorini 100, aglio 0.2, limoni 0.1, o10, s1
+[pasta] / Frulla rucola, noci, parmigiano, aglio, limone, olio e poca acqua di cottura. / Condisci la pasta con il pesto. / Completa con i pomodorini tagliati.
+
+Pasta al pesto rosso e ricotta|it|PC|15|r|
+penne 85, pomodori_secchi 20, ricotta 60, mandorle 8, basilico 4, parmigiano 8, aglio 0.2, o6
+[pasta] / Frulla pomodori secchi sgocciolati, mandorle, basilico, aglio, parmigiano e olio. / Mescola il pesto con la ricotta e mezzo mestolo di acqua di cottura. / Condisci la pasta e servi.
+
+Pasta al pesto di cavolo nero|it|PC|20|r|
+pasta_int 85, cavolo_nero 100, nocciole 14, pecorino 14, aglio 0.3, limoni 0.2, o10, s1
+Togli la costa al cavolo e sbollentalo 4 minuti nell'acqua della pasta. / Frullalo con nocciole, pecorino, aglio, limone e olio. / [pasta] / Condisci allungando con l'acqua di cottura.
+
+Pasta con pesto di broccoli e acciughe|it|PC|20|r|
+penne 85, broccoli 170, acciughe 5, mandorle 10, parmigiano 10, aglio 0.3, o9
+Lessa i broccoli 8 minuti nell'acqua della pasta. / Frullane due terzi con acciughe, mandorle, parmigiano, aglio e olio. / [pasta] / Mescola con il pesto e le cimette rimaste.
+
+Pasta con crema di ceci e rosmarino|it|PC|20|r|
+penne 75, ceci 130, rosmarino 1, aglio 0.4, pancetta 20, pepe 0.2, o7, s1
+Rosola la pancetta finché è croccante e toglila. / Scalda olio, aglio e rosmarino, unisci i ceci e un bicchiere d'acqua e cuoci 7 minuti. / Togli il rosmarino e frulla. / [pasta] / Condisci con la crema e completa con pancetta e pepe.
+
+Pasta con crema di cannellini e gamberi|it|PC|25|r|
+penne 70, fagioli_cannellini 100, gamberi 100, pomodorini 80, aglio 0.4, rosmarino 0.5, limoni 0.2, o9, s1
+Scalda i fagioli con aglio, rosmarino e mezzo bicchiere d'acqua, togli il rosmarino e frulla con metà olio. / Rosola gamberi e pomodorini nell'olio rimasto per 4 minuti. / [pasta] / Mescola pasta e crema e completa con gamberi e scorza di limone.
+
+Pasta con crema di piselli e speck|it|PC|20|r|b
+penne 80, piselli 140, speck 30, cipolle 25, parmigiano 8, menta 1, o7
+Appassisci la cipolla nell'olio, unisci i piselli e mezzo bicchiere d'acqua e cuoci 7 minuti. / Frulla tutto con menta e parmigiano. / Rosola lo speck in padella finché è croccante. / [pasta] / Condisci con la crema e completa con lo speck.
+
+Pasta con crema di melanzane|it|PC|45|fr|
+penne 85, melanzane 230, ricotta 40, basilico 4, pomodorini 80, aglio 0.3, parmigiano 8, o9, s2
+[F210] / Cuoci le melanzane tagliate a metà per 30 minuti con i pomodorini a fianco. / Frulla la polpa con ricotta, aglio, basilico, olio e sale. / [pasta] / Condisci con la crema e completa con pomodorini e parmigiano.
+
+Pasta con crema di avocado e pollo|it|P|20|r|x
+penne 70, avocado 60, petto_pollo 90, limoni 0.4, basilico 3, pomodorini 80, aglio 0.2, o4, s1
+Rosola il pollo a dadini nell'olio per 7 minuti e salalo. / Frulla avocado, limone, basilico, aglio e poca acqua di cottura. / [pasta] / Mescola tutto con i pomodorini e servi subito.
+
+Pasta zucchine, menta e ricotta|it|PC|20||
+penne 80, zucchine 180, ricotta 60, menta 2, limoni 0.2, aglio 0.3, parmigiano 8, o8, s1
+Rosola le zucchine a rondelle nell'olio con l'aglio per 9 minuti. / Lavora la ricotta con parmigiano, scorza di limone e un mestolo di acqua di cottura. / [pasta] / Mescola tutto e completa con la menta.
+
+Pasta zucchine e gamberi|it|PC|25||c
+tagliatelle 80, zucchine 150, gamberi 120, aglio 0.4, vino_bianco 20, zafferano 0.04, prezzemolo 3, o9, s1
+Rosola aglio e zucchine a bastoncini nell'olio per 7 minuti. / Unisci i gamberi, sfuma con il vino e aggiungi lo zafferano sciolto in poca acqua. / [pasta] / Salta la pasta nel condimento con il prezzemolo.
+
+Pasta con zucchine, acciughe e mozzarella|it|PC|20||x
+penne 85, zucchine 170, acciughe 6, mozzarella 45, basilico 3, aglio 0.3, o8, pepe 0.2
+Sciogli le acciughe nell'olio con l'aglio, unisci le zucchine a nastri e saltale 5 minuti. / [pasta] / Unisci la pasta e la mozzarella a cubetti e mescola a fuoco spento finché fila. / Finisci con basilico e pepe.
+
+Pasta con peperoni e salsiccia|it|PC|30||
+penne 80, peperoni 130, salsiccia 60, passata 70, cipolle 25, semi_finocchio 0.3, pecorino 6, o4
+Rosola la salsiccia sbriciolata con i semi di finocchio e toglila. / Cuoci cipolla e peperoni a listarelle nell'olio per 10 minuti, unisci passata e salsiccia e cuoci altri 8. / [pasta] / Salta la pasta con il pecorino.
+
+Pasta con cipolle rosse e pecorino|it|PC|30||x
+spaghetti 90, cipolla_rossa 160, pecorino 20, aceto_bals 5, timo 0.3, burro 5, o7, pepe 0.2
+Cuoci le cipolle affettate con olio, burro e timo per 20 minuti a fuoco dolce, coperte. / Bagna con l'aceto balsamico. / [pasta] / Salta la pasta con le cipolle e un po' di acqua di cottura, poi manteca con il pecorino e il pepe.
+
+Pasta alla genovese napoletana|it|C|150||cka
+penne 75, spezzatino_manzo 90, cipolle 230, carote 20, sedano 15, vino_bianco 30, pancetta 8, parmigiano 8, o7, s1
+Rosola pancetta, carota e sedano tritati nell'olio, poi la carne. / Unisci le cipolle affettate sottili, il sale e un bicchiere d'acqua, copri e cuoci a fuoco minimo 2 ore, mescolando ogni tanto. / Alza la fiamma, sfuma con il vino e lascia addensare. / [pasta] / Condisci con la salsa, la carne sfilacciata e il parmigiano.
+
+Pasta alla zozzona|it|PC|30||ck
+penne 80, salsiccia 40, guanciale 15, passata 110, uova 0.8, pecorino 12, pepe 0.3
+Rosola guanciale e salsiccia sbriciolata in padella senza olio. / Unisci la passata e cuoci 14 minuti. / Sbatti l'uovo con pecorino e pepe. / [pasta] / Salta la pasta nel sugo, spegni e unisci l'uovo mescolando velocemente.
+
+Pasta alla checca con mozzarella|it|P|15||c
+penne 85, pomodori 200, mozzarella 55, basilico 5, olive 12, o10, s1
+Taglia i pomodori a cubetti e condiscili con olio, sale, basilico e olive. / [pasta] / Unisci la pasta calda ai pomodori. / Aggiungi la mozzarella ben sgocciolata a cubetti e servi.
+
+Pasta fredda pesto, fagiolini e mozzarella|it|P|25||a
+penne 80, pesto 22, fagiolini 100, mozzarella 50, pomodorini 90, o2, s1
+Lessa i fagiolini a pezzetti con la pasta per gli ultimi 8 minuti. / Scola tutto e raffredda con un filo d'olio. / Mescola con pesto, pomodorini e mozzarella a cubetti e aggiusta di sale.
+
+Pasta fredda con pollo e verdure|it|P|30||ab
+penne 75, petto_pollo 90, mais 40, pomodorini 100, olive 15, carote 40, basilico 3, o10, s2
+Cuoci il pollo su piastra 6 minuti per lato e taglialo a cubetti. / [pasta] / Raffredda la pasta con un filo d'olio. / Unisci pollo, mais, pomodorini, olive e carote a julienne e condisci con olio, sale e basilico.
+
+Pasta fredda alla greca|it|P|20||a
+penne 80, feta 50, cetrioli 90, pomodorini 110, olive 20, cipolla_rossa 12, origano 0.5, limoni 0.2, o9
+[pasta] / Raffredda la pasta con metà olio. / Taglia cetriolo, pomodorini e cipolla e condiscili con origano, limone e il resto dell'olio. / Mescola tutto con olive e feta sbriciolata.
+
+Fregola con vongole|it|C|35||c
+fregola 80, vongole 350, pomodorini 90, aglio 0.6, prezzemolo 4, vino_bianco 25, dado 1, peperoncino 0.2, o10
+Spurga le vongole in acqua salata, poi aprile in padella con aglio, metà olio e vino e filtra il liquido. / Rosola i pomodorini nel resto dell'olio con il peperoncino. / Aggiungi fregola, liquido delle vongole e brodo poco per volta e cuoci 14 minuti. / Unisci le vongole e il prezzemolo.
+
+Fregola con salsiccia e zafferano|it|PC|30||
+fregola 75, salsiccia 60, zafferano 0.05, cipolle 30, pomodorini 100, pecorino 10, dado 2, o5
+Rosola salsiccia sbriciolata e cipolla nell'olio. / Unisci i pomodorini e la fregola e mescola 2 minuti. / Aggiungi brodo e zafferano un mestolo per volta e cuoci 14 minuti. / Manteca con il pecorino.
+
+Fregola risottata con zucchine e gamberi|it|PC|30||
+fregola 75, zucchine 130, gamberi 110, scalogno 15, limoni 0.2, dado 2, vino_bianco 20, menta 1, o10
+Rosola scalogno e zucchine a dadini nell'olio per 6 minuti. / Unisci la fregola, sfuma con il vino e cuoci 13 minuti aggiungendo brodo. / Aggiungi i gamberi negli ultimi 3 minuti. / Finisci con limone e menta.
+
+Ravioli burro e salvia|it|PC|10||cb
+ravioli 170, burro 15, salvia 1, parmigiano 10, insalata 60, o2, aceto_bals 3
+Sciogli il burro con la salvia a fuoco dolce finché profuma. / Cuoci i ravioli in acqua salata per il tempo indicato e scolali con delicatezza. / Saltali un minuto nel burro con il parmigiano. / Servi con l'insalata condita con olio e aceto balsamico.
+
+Ravioli con pomodorini e olive|it|PC|15||b
+ravioli 180, pomodorini 150, olive 20, basilico 4, aglio 0.3, parmigiano 8, o7
+Rosola l'aglio nell'olio, unisci i pomodorini tagliati e cuoci 7 minuti. / Aggiungi le olive. / Cuoci i ravioli in acqua salata, scolali e saltali piano nel sugo. / Finisci con basilico e parmigiano.
+
+Ravioli con crema di zucca e nocciole|it|PC|25|r|x
+ravioli 160, zucca 140, nocciole 10, burro 6, salvia 0.5, parmigiano 8, noce_moscata 0.1, o3, s1
+Cuoci la zucca a cubetti con olio e mezzo bicchiere d'acqua per 14 minuti e frullala con noce moscata e sale. / Sciogli il burro con la salvia e tosta le nocciole tritate. / Cuoci i ravioli in acqua salata. / Servi sulla crema con burro, nocciole e parmigiano.
+
+Tortellini in brodo|it|PC|15||ckb
+tortellini 150, dado 6, parmigiano 12, carote 40, sedano 30, noce_moscata 0.05
+Scalda 500 ml di acqua con dado, carota e sedano a pezzi e fai sobbollire 10 minuti. / Togli le verdure, tuffa i tortellini e cuocili per il tempo indicato. / Servi con parmigiano, un pizzico di noce moscata e, se vuoi, le verdure a dadini.
+
+Tortellini con ragù veloce|it|PC|30||kb
+tortellini 140, macinato_manzo 50, passata 110, carote 20, cipolle 20, sedano 15, parmigiano 8, o4, s1
+[trito] / Rosola la carne, unisci passata e sale e cuoci 20 minuti. / Cuoci i tortellini in acqua salata. / Condiscili con il ragù e il parmigiano.
+
+Tortellini speck e zucchine|it|PC|20||
+tortellini 150, speck 25, zucchine 140, scalogno 15, latte 40, parmigiano 8, o5, pepe 0.2
+Rosola scalogno e zucchine a julienne nell'olio per 6 minuti. / Unisci lo speck a listarelle e il latte e scalda 2 minuti. / Cuoci i tortellini in acqua salata. / Saltali nel condimento con parmigiano e pepe.
+
+Gnocchi al pesto e pomodorini|it|PC|15||b
+gnocchi 220, pesto 25, pomodorini 120, parmigiano 8, pinoli 4, o3
+Rosola i pomodorini nell'olio per 5 minuti. / Lessa gli gnocchi finché vengono a galla. / Fuori dal fuoco mescola gnocchi, pesto, pomodorini e un cucchiaio di acqua di cottura. / Completa con pinoli e parmigiano.
+
+Gnocchi al ragù di salsiccia|it|PC|35||k
+gnocchi 210, salsiccia 60, passata 130, cipolle 25, carote 20, vino_rosso 15, parmigiano 8, rosmarino 0.3, o4
+Rosola cipolla e carota tritate nell'olio, poi la salsiccia sbriciolata, e sfuma con il vino. / Unisci passata e rosmarino e cuoci 20 minuti. / Lessa gli gnocchi finché vengono a galla. / Condiscili con il ragù e il parmigiano.
+
+Gnocchi con funghi e speck|it|PC|25||k
+gnocchi 210, funghi_misti 110, speck 25, aglio 0.3, panna 25, prezzemolo 3, parmigiano 8, o5
+Rosola lo speck nell'olio e toglilo. / Cuoci funghi e aglio nella stessa padella per 8 minuti e unisci la panna. / Lessa gli gnocchi finché vengono a galla. / Salta tutto con speck, prezzemolo e parmigiano.
+
+Gnocchi zucca e taleggio|it|PC|30||k
+gnocchi 200, zucca 140, taleggio 35, latte 30, rosmarino 0.3, noci 8, cipolle 20, o6
+Rosola cipolla e zucca a dadini nell'olio con il rosmarino e mezzo bicchiere d'acqua per 14 minuti. / Sciogli il taleggio con il latte a fuoco dolcissimo. / Lessa gli gnocchi finché vengono a galla. / Condisci con zucca, crema di formaggio e noci.
+
+Gnocchi gamberi e zucchine|it|PC|25||
+gnocchi 200, gamberi 110, zucchine 130, scalogno 15, vino_bianco 20, limoni 0.2, prezzemolo 3, o10, s1
+Rosola scalogno e zucchine a julienne nell'olio per 6 minuti. / Aggiungi i gamberi, sfuma con il vino e cuoci 3 minuti. / Lessa gli gnocchi finché vengono a galla. / Saltali nel condimento con limone e prezzemolo.
+
+Gnocchi alla romana di semolino|it|C|50|f|cba
+semola 65, latte 260, uova 0.4, parmigiano 18, burro 13, noce_moscata 0.1, insalata 70, s1, o3
+Scalda il latte con metà burro, sale e noce moscata e versa il semolino a pioggia, mescolando 8 minuti. / Spegni, unisci uovo e metà parmigiano, stendi alto un dito e fai raffreddare. / [F210] / Ricava dei dischi, sistemali in pirofila con burro e parmigiano e gratina 18 minuti. / Servi con l'insalata.
+
+Gnocchi al forno con spinaci e ricotta|it|C|35|f|bk
+gnocchi 200, spinaci_surg 110, ricotta 60, passata 90, mozzarella 30, parmigiano 8, o5, s1
+Scongela gli spinaci in padella con l'olio e strizzali. / Mescola ricotta, spinaci e sale. / Lessa gli gnocchi finché vengono a galla e condiscili con passata e crema di ricotta. / [F210] / Copri con mozzarella e parmigiano e gratina 14 minuti.
+
+Lasagne al pesto e patate|it|C|50|f|ka
+lasagne 60, pesto 22, patate 90, fagiolini 60, latte 170, farina 11, burro 9, parmigiano 8, noce_moscata 0.1, s1
+Lessa patate a fettine e fagiolini per 8 minuti. / Prepara la besciamella con burro, farina, latte, noce moscata e sale e unisci il pesto. / [F190] / Alterna in pirofila lasagne, besciamella al pesto e verdure. / Copri con parmigiano e cuoci 28 minuti.
+
+Lasagne zucca e salsiccia|it|C|60|f|k
+lasagne 60, zucca 150, salsiccia 50, latte 150, farina 9, burro 7, parmigiano 8, cipolle 25, noce_moscata 0.1, o3, s1
+Rosola cipolla e salsiccia nell'olio, unisci zucca a cubetti e mezzo bicchiere d'acqua e cuoci 15 minuti, schiacciando. / Prepara la besciamella con burro, farina, latte, noce moscata e sale. / [F190] / Alterna lasagne, zucca e besciamella. / Copri con parmigiano e cuoci 28 minuti.
+
+Lasagne di verdure|it|C|60|f|a
+lasagne 60, zucchine 90, melanzane 80, peperoni 60, passata 100, latte 120, farina 8, burro 6, mozzarella 35, parmigiano 8, o7, s1
+Rosola le verdure a dadini nell'olio per 12 minuti e unisci la passata. / Prepara una besciamella leggera con burro, farina, latte e sale. / [F190] / Alterna in pirofila lasagne, verdure, besciamella e mozzarella. / Copri con parmigiano e cuoci 28 minuti.
+
+Lasagne ricotta e spinaci|it|C|50|f|cb
+lasagne 60, spinaci_surg 140, ricotta 90, latte 110, farina 7, burro 6, parmigiano 12, noce_moscata 0.1, o4, s1
+Asciuga gli spinaci in padella con l'olio e mescolali con ricotta, metà parmigiano e noce moscata. / Prepara una besciamella con burro, farina, latte e sale. / [F190] / Alterna lasagne, ricotta e besciamella. / Copri con il resto del parmigiano e cuoci 28 minuti.
+
+Cannelloni veloci di lasagne con ricotta e zucchine|it|C|55|f|b
+lasagne 55, ricotta 90, zucchine 120, passata 130, parmigiano 10, basilico 3, mozzarella 25, o6, s1
+Rosola le zucchine a dadini nell'olio e mescolale con ricotta, basilico, sale e metà parmigiano. / Ammorbidisci le lasagne in acqua calda, farciscile e arrotolale. / [F190] / Sistema in pirofila con la passata, copri con mozzarella e parmigiano e cuoci 28 minuti.
+
+Timballo di penne, melanzane e piselli|it|C|75|f|cka
+penne 70, macinato_misto 60, piselli 50, passata 120, melanzane 80, scamorza 25, pangrattato 6, cipolle 20, o11, sp
+Rosola le melanzane a fette in metà olio. / Rosola cipolla e carne nel resto dell'olio, unisci passata, piselli, sale e pepe e cuoci 25 minuti. / [pasta] / [F200] / Mescola pasta, ragù e scamorza, versa in stampo unto con pangrattato e melanzane e cuoci 25 minuti.
+
+Pasta con ragù di lenticchie|it|PC|35||a
+penne 75, lenticchie_scatola 120, passata 120, carote 30, sedano 20, cipolle 30, vino_rosso 20, rosmarino 0.3, parmigiano 8, o9, s1
+[trito] / Unisci le lenticchie scolate, sfuma con il vino e aggiungi passata e rosmarino. / Cuoci 20 minuti, finché il sugo è denso. / [pasta] / Condisci e completa con il parmigiano.
+
+Pasta con ragù bianco di tacchino|it|PC|35||
+tagliatelle 80, fesa_tacchino 100, carote 30, sedano 25, cipolle 30, vino_bianco 30, salvia 0.5, dado 1, parmigiano 8, o9
+Trita il tacchino a coltello. / [trito] / Rosola il tacchino finché è asciutto, sfuma con il vino e unisci salvia e un bicchiere di brodo. / Cuoci 18 minuti. / [pasta] / Condisci e servi con parmigiano.
+
+Pasta con ragù di pollo e peperoni|it|PC|35||
+penne 80, macinato_pollo 90, peperoni 100, passata 90, cipolle 30, timo 0.3, vino_bianco 15, o9, s2
+Rosola cipolla e peperone a dadini nell'olio per 7 minuti. / Unisci il macinato, rosolalo bene e sfuma con il vino. / Aggiungi passata, timo e sale e cuoci 16 minuti. / [pasta] / Salta la pasta nel ragù.
+
+Pasta con ragù di mare|it|C|35||
+tagliatelle 80, merluzzo 80, misto_mare 80, pomodorini 120, aglio 0.4, sedano 20, vino_bianco 25, prezzemolo 4, o11, s1
+Rosola aglio e sedano tritati nell'olio. / Unisci il misto mare e il merluzzo a cubetti, cuoci 4 minuti e sfuma con il vino. / Aggiungi i pomodorini e cuoci 9 minuti. / [pasta] / Salta la pasta nel ragù con prezzemolo.
+
+Pasta melanzane, basilico e pecorino|it|PC|30||
+pasta_int 85, melanzane 170, passata 110, pecorino 12, basilico 4, aglio 0.4, o14, s1
+Rosola le melanzane a cubetti nell'olio finché sono morbide e dorate. / Unisci aglio e passata e cuoci 12 minuti. / [pasta] / Salta la pasta con basilico e pecorino.
+
+Pasta con cavoletti e pancetta|it|PC|25||
+penne 80, cavoletti 150, pancetta 30, scalogno 15, parmigiano 10, noce_moscata 0.05, o5, s1
+Affetta i cavoletti sottili. / Rosola pancetta e scalogno nell'olio, unisci i cavoletti e cuoci 9 minuti con un goccio d'acqua. / [pasta] / Salta con parmigiano, noce moscata e acqua di cottura.
+
+Pasta verza e acciughe|it|PC|30||
+pasta_int 85, verza 170, acciughe 8, aglio 0.6, peperoncino 0.2, pangrattato 10, patate 60, o11
+Lessa la verza a strisce e la patata a dadini nell'acqua della pasta per 8 minuti. / Sciogli le acciughe nell'olio con aglio e peperoncino e ripassa le verdure. / [pasta] / Salta tutto e completa con pangrattato tostato.
+
+Pizzoccheri veloci di pasta integrale|it|C|35||ck
+pasta_int 70, verza 100, patate 90, fontina 35, parmigiano 8, burro 13, aglio 0.4, salvia 1, pepe 0.2, s1
+Lessa patate a cubetti e verza a strisce per 6 minuti in acqua salata, poi aggiungi la pasta nella stessa pentola. / Sciogli il burro con aglio e salvia finché è nocciola. / Scola tutto e alterna in una ciotola calda con fontina e parmigiano. / Versa sopra il burro bollente e il pepe.
+
+Pasta porri e gorgonzola|it|PC|25||k
+penne 80, porri 130, gorgonzola 35, latte 40, noci 10, o6, pepe 0.2, s1
+Stufa i porri a rondelle nell'olio con due cucchiai d'acqua per 12 minuti. / Unisci latte e gorgonzola e scioglilo a fuoco dolce. / [pasta] / Salta la pasta nella crema e completa con noci e pepe.
+
+Pasta finocchi e salsiccia|it|PC|30||
+orecchiette 80, finocchi 160, salsiccia 60, aglio 0.3, vino_bianco 20, pecorino 8, arance 20, o5
+Rosola la salsiccia sbriciolata nell'olio con l'aglio e sfuma con il vino. / Unisci i finocchi a fettine sottili e cuoci coperto 14 minuti. / [pasta] / Salta con pecorino e un po' di scorza d'arancia.
+
+Pasta con bietole, uvetta e pinoli|it|PC|25||
+pasta_int 85, bietole 200, uvetta 12, pinoli 10, aglio 0.4, parmigiano 10, o9, s1
+Lessa le bietole 5 minuti e strizzale. / Rosola aglio, uvetta ammollata e pinoli nell'olio e ripassa le bietole. / [pasta] / Salta tutto con il parmigiano.
+
+Pasta agli agrumi e tonno|it|PC|20||x
+spaghetti 85, tonno 70, arance 60, limoni 0.3, capperi 5, olive 12, menta 1.5, pangrattato 8, o7
+Tosta il pangrattato con un cucchiaino d'olio. / Scalda l'olio rimasto con capperi, olive e scorza degli agrumi, poi unisci il tonno e il succo. / [pasta] / Salta la pasta nel condimento e completa con menta e pangrattato.
+
+Pasta al pomodoro cremoso e burrata|it|PC|25||bk
+spaghetti 85, passata 170, burrata 55, cipolle 25, basilico 4, o8, s1
+Appassisci la cipolla tritata nell'olio, unisci passata e basilico e cuoci 15 minuti. / [pasta] / Salta la pasta nel sugo con un po' di acqua di cottura. / Servi con la burrata a pezzi.
+
+Pasta al pomodoro e lenticchie rosse|it|PC|25||b
+penne 75, lenticchie_rosse 30, passata 160, carote 30, cipolle 25, basilico 3, parmigiano 10, o9, s1
+Rosola cipolla e carota tritate nell'olio per 6 minuti. / Unisci lenticchie, passata e un bicchiere d'acqua e cuoci 16 minuti. / [pasta] / Condisci e completa con basilico e parmigiano.
+
+Pasta con wurstel e pomodoro|it|PC|20||b
+penne 80, wurstel 50, passata 130, cipolle 20, mais 40, parmigiano 8, o4
+Rosola cipolla e wurstel a rondelle nell'olio per 5 minuti. / Unisci passata e mais e cuoci 10 minuti. / [pasta] / Condisci e servi con il parmigiano.
+
+Pasta mimosa con prosciutto e zafferano|it|PC|20||b
+penne 80, prosciutto_cotto 45, zafferano 0.05, latte 60, formaggio_fresco 25, uova 0.5, piselli 60, o4, s1
+Rassoda l'uovo per 9 minuti. / Scalda latte, zafferano e formaggio finché la salsa è liscia, poi unisci piselli lessati e prosciutto a dadini. / [pasta] / Mescola tutto e sbriciola sopra l'uovo.
+
+Pasta con pesto di fave e pecorino|it|PC|25|r|
+penne 80, fave 130, pecorino 18, menta 2, aglio 0.2, limoni 0.2, o10, s1
+Lessa le fave 5 minuti e sbucciale se sono grandi. / Frullane due terzi con pecorino, menta, aglio, limone, olio e poca acqua di cottura. / [pasta] / Condisci con il pesto e le fave intere.
+
+Pasta con radicchio, pere e taleggio|it|PC|25||x
+penne 80, radicchio 110, pere 70, taleggio 35, scalogno 15, vino_rosso 15, noci 8, o5, s1
+Rosola scalogno e radicchio a strisce nell'olio e sfuma con il vino. / Unisci la pera a cubetti e cuoci 4 minuti. / [pasta] / Aggiungi pasta, taleggio a pezzetti e poca acqua di cottura e mescola finché fonde. / Completa con le noci.
+
+Pasta e fagioli con le cozze|it|C|40||c
+pastina 50, fagioli_cannellini 160, cozze 280, pomodorini 60, aglio 0.6, sedano 20, peperoncino 0.2, prezzemolo 3, o11
+Pulisci le cozze, aprile in una pentola coperta e filtra il liquido. / Rosola aglio, sedano e peperoncino nell'olio, unisci pomodorini e fagioli e mezzo litro d'acqua e cuoci 12 minuti. / Aggiungi la pasta e il liquido delle cozze e cuoci. / Unisci le cozze sgusciate e il prezzemolo.
+
+Pasta con ceci e baccalà|it|C|35||x
+pasta_int 65, ceci 90, baccala 110, pomodorini 90, aglio 0.5, rosmarino 0.5, prezzemolo 3, o11
+Usa baccalà già ammollato e taglialo a cubetti. / Rosola aglio e rosmarino nell'olio, unisci i pomodorini e cuoci 6 minuti. / Aggiungi ceci e baccalà e cuoci 8 minuti senza mescolare troppo. / [pasta] / Salta tutto con prezzemolo.
+
+Bigoli in salsa di acciughe|it|PC|35||c
+pasta_int 95, cipolle 170, acciughe 14, vino_bianco 20, prezzemolo 3, pepe 0.3, o12
+Stufa le cipolle affettate sottilissime nell'olio con mezzo bicchiere d'acqua per 22 minuti, senza farle colorire. / Sfuma con il vino, unisci le acciughe e mescola finché si sciolgono. / [pasta] / Salta la pasta nella salsa con pepe e prezzemolo.
+
+Orecchiette con pesto, stracchino e noci|it|PC|15||b
+orecchiette 80, pesto 20, stracchino 35, noci 8, zucchine 100, o3, s1
+[pasta] / Rosola le zucchine a julienne nell'olio per 4 minuti. / Mescola pesto, stracchino e due cucchiai di acqua di cottura fino a una crema. / Condisci la pasta con crema, zucchine e noci tritate.
+
+Spaghetti con crema di tonno e capperi|it|PC|15|r|
+spaghetti 90, tonno_nat 90, yogurt_greco 40, capperi 6, limoni 0.3, prezzemolo 5, o9, pepe 0.2
+Frulla due terzi del tonno con yogurt, metà dei capperi, limone e olio. / [pasta] / Diluisci la crema con poca acqua di cottura tiepida e condisci la pasta fuori dal fuoco. / Completa con il tonno rimasto, i capperi, il prezzemolo e il pepe.
+
+Pasta con pomodori secchi, ceci e spinaci|it|PC|20||
+pasta_int 75, pomodori_secchi 20, ceci 100, spinaci 90, aglio 0.4, feta 25, peperoncino 0.2, o5
+Rosola aglio, peperoncino e pomodori secchi a listarelle nell'olio. / Unisci ceci e spinaci e cuoci finché gli spinaci appassiscono. / [pasta] / Salta tutto e completa con la feta.
+
+Pasta con salsiccia, zafferano e ricotta|it|PC|25||
+penne 80, salsiccia 55, ricotta 50, zafferano 0.05, cipolle 25, prezzemolo 3, piselli 50, o4
+Rosola salsiccia sbriciolata e cipolla nell'olio, poi unisci i piselli e mezzo bicchiere d'acqua per 6 minuti. / Lavora la ricotta con lo zafferano sciolto in poca acqua di cottura. / [pasta] / Mescola tutto fuori dal fuoco e finisci con prezzemolo.
+
+Pasta con pollo, limone e zucchine|it|PC|25||
+tagliatelle 75, petto_pollo 100, zucchine 130, limoni 0.4, formaggio_fresco 25, timo 0.3, aglio 0.3, o7, s2
+Rosola il pollo a striscioline nell'olio con aglio e timo per 6 minuti. / Unisci le zucchine a julienne e cuoci 5 minuti. / [pasta] / Aggiungi formaggio, limone, sale e un po' di acqua di cottura e salta la pasta.
+
+Pasta con speck, mele e porri|it|PC|25||x
+penne 80, speck 30, mele 70, porri 80, formaggio_fresco 30, timo 0.3, o6, pepe 0.2
+Stufa i porri nell'olio per 8 minuti. / Unisci la mela a dadini e lo speck e rosola 4 minuti. / [pasta] / Mescola con formaggio, timo e acqua di cottura fino a una crema.
+
+Pasta con bresaola, rucola e limone|it|P|15||
+penne 85, bresaola 40, rucola 30, limoni 0.3, parmigiano 12, pomodorini 80, o9, pepe 0.2
+[pasta] / Taglia bresaola, rucola e pomodorini. / Condisci la pasta tiepida con olio, limone e pepe. / Unisci il resto e completa con scaglie di parmigiano.
+
+Pasta con crema di carote e zenzero|it|PC|25|r|x
+penne 80, carote 170, zenzero 4, ricotta 40, scalogno 15, semi_zucca 8, parmigiano 8, o7, s1
+Rosola scalogno e carote a rondelle nell'olio, unisci lo zenzero e un bicchiere d'acqua e cuoci 15 minuti. / Frulla con la ricotta. / [pasta] / Condisci con la crema e completa con parmigiano e semi tostati.
+
+Pasta con sgombro, pomodorini e finocchietto|it|PC|15||
+spaghetti 90, sgombro 70, pomodorini 140, semi_finocchio 0.3, aglio 0.4, olive 12, prezzemolo 3, o6
+[pasta] / Rosola aglio e semi di finocchio nell'olio, unisci i pomodorini e cuoci 6 minuti. / Aggiungi olive e sgombro sgocciolato a pezzi. / Salta la pasta nel sugo con prezzemolo.
+
+Pasta con cozze e zucchine|it|C|35||
+tagliatelle 85, cozze 300, zucchine 140, aglio 0.5, vino_bianco 25, prezzemolo 4, o11, pepe 0.2
+Pulisci le cozze, aprile in pentola coperta con il vino e sgusciale, filtrando il liquido. / Rosola aglio e zucchine a bastoncini nell'olio per 7 minuti. / [pasta] / Salta la pasta con zucchine, cozze e un po' del loro liquido e finisci con prezzemolo e pepe.
+
+Pasta tonno fresco, olive e origano|it|PC|20||
+penne 80, tonno_fresco 110, pomodorini 120, olive 18, capperi 4, origano 0.5, vino_bianco 15, aglio 0.3, o9
+Rosola il tonno a cubetti nell'olio con l'aglio per 2 minuti e toglilo. / Sfuma con il vino, unisci pomodorini, olive e capperi e cuoci 7 minuti. / [pasta] / Salta la pasta con tonno e origano.
+
+Pasta gratinata al cavolfiore e besciamella|it|C|50|f|kb
+penne 65, cavolfiore 160, latte 170, farina 11, burro 9, emmental 20, prosciutto_cotto 25, pangrattato 6, noce_moscata 0.1, s1
+Lessa il cavolfiore a cimette 8 minuti e la pasta al dente nella stessa acqua. / Prepara la besciamella con burro, farina, latte, noce moscata e sale. / [F210] / Mescola tutto con prosciutto ed emmental, copri con pangrattato e gratina 16 minuti.
+
+Frittata di spaghetti|it|PC|25||xc
+spaghetti 65, uova 1.6, parmigiano 14, scamorza 15, passata 40, insalata 70, o8, sp
+[pasta] / Sbatti uova, parmigiano, sale e pepe e unisci pasta, passata e scamorza a dadini. / Versa in padella unta calda e cuoci 7 minuti per lato, a fuoco dolce, finché è croccante. / Servi a spicchi con l'insalata.

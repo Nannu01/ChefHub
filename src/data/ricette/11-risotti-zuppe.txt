@@ -1,0 +1,319 @@
+Risotto alla milanese|it|C|35||ck
+riso 85, zafferano 0.05, cipolle 25, burro 12, parmigiano 18, vino_bianco 25, dado 3, o5, insalata 60, aceto_bals 3
+[brodo] / Appassisci la cipolla tritata nell'olio e in poco burro. / [tosta] / Sfuma con il vino. / [cuociriso] / Sciogli lo zafferano nell'ultimo mestolo di brodo. / [manteca] / Servi con l'insalata condita con l'aceto balsamico.
+
+Risotto al parmigiano e limone|it|PC|30||
+riso 85, limoni 0.4, parmigiano 22, burro 10, scalogno 20, vino_bianco 25, dado 3, timo 0.3, o6
+[brodo] / Appassisci lo scalogno nell'olio. / [tosta] / Sfuma con il vino. / [cuociriso] / Unisci scorza e succo di limone. / [manteca] / Profuma con il timo.
+
+Risotto agli asparagi|it|PC|35||c
+riso 80, asparagi 170, cipollotti 20, burro 10, parmigiano 15, vino_bianco 25, dado 3, o6
+[brodo] / Taglia gli asparagi a rondelle, tenendo da parte le punte. / Rosola cipollotto e gambi nell'olio per 5 minuti. / [tosta] / Sfuma con il vino. / [cuociriso] / Aggiungi le punte negli ultimi 6 minuti. / [manteca]
+
+Risotto ai carciofi|it|PC|40||c
+riso 80, carciofi 1.5, scalogno 20, burro 9, parmigiano 15, vino_bianco 25, prezzemolo 4, dado 3, o8
+Pulisci i carciofi, affettali sottili e tienili in acqua e limone. / [brodo] / Rosola scalogno e carciofi nell'olio per 8 minuti. / [tosta] / Sfuma con il vino. / [cuociriso] / [manteca] / Completa con il prezzemolo.
+
+Risotto agli spinaci e formaggio fresco|it|PC|30|r|
+riso 80, spinaci_surg 110, formaggio_fresco 35, scalogno 15, parmigiano 8, dado 3, vino_bianco 20, noce_moscata 0.1, o8
+Scongela gli spinaci in padella e frullali con un mestolo di brodo. / [brodo] / Appassisci lo scalogno nell'olio. / [tosta] / Sfuma con il vino. / [cuociriso] / A metà cottura unisci gli spinaci. / Spegni e manteca con formaggio fresco, parmigiano e noce moscata.
+
+Risotto al pomodoro e basilico|it|PC|30||cb
+riso 85, passata 130, basilico 5, cipolle 25, parmigiano 14, burro 8, dado 2, o6
+[brodo] / Appassisci la cipolla nell'olio. / [tosta] / Unisci la passata e lasciala assorbire. / [cuociriso] / [manteca] / Profuma con il basilico spezzettato.
+
+Risotto al pomodoro, burrata e acciughe|it|PC|35||x
+riso 80, passata 110, burrata 50, acciughe 5, scalogno 15, basilico 3, dado 2, vino_bianco 20, o7
+[brodo] / Rosola lo scalogno nell'olio. / [tosta] / Sfuma con il vino e unisci la passata. / [cuociriso] / Spegni e manteca con il cuore della burrata. / Completa con acciughe a pezzetti, burrata e basilico.
+
+Risotto zucca e salsiccia|it|PC|40||k
+riso 80, zucca 140, salsiccia 50, cipolle 25, parmigiano 10, burro 5, rosmarino 0.3, dado 2, o4, vino_bianco 20
+[brodo] / Rosola cipolla e salsiccia sbriciolata nell'olio. / Unisci zucca a dadini e rosmarino e cuoci 5 minuti. / [tosta] / Sfuma con il vino. / [cuociriso] / [manteca]
+
+Risotto zucca, taleggio e nocciole|it|PC|40||kx
+riso 80, zucca 150, taleggio 30, nocciole 10, cipolle 25, dado 3, vino_bianco 20, salvia 0.5, o7
+[brodo] / Rosola cipolla e zucca a dadini nell'olio per 6 minuti. / [tosta] / Sfuma con il vino. / [cuociriso] / Spegni e manteca con il taleggio a pezzetti. / Completa con nocciole tostate e salvia tritata.
+
+Risotto salsiccia e vino rosso|it|C|35||k
+riso 80, salsiccia 60, vino_rosso 50, cipolle 30, parmigiano 10, burro 5, dado 2, rosmarino 0.3, o3
+[brodo] / Rosola la cipolla nell'olio con la salsiccia sbriciolata. / [tosta] / Sfuma con tutto il vino, un po' per volta. / [cuociriso] / [manteca] / Profuma con il rosmarino tritato.
+
+Risotto alla pilota con salsiccia|it|C|30||c
+riso_insalate 85, salsiccia 70, parmigiano 14, burro 5, vino_bianco 15, noce_moscata 0.05, dado 1
+Versa il riso in una volta e mezza il suo volume di acqua bollente con il dado, copri e cuoci 10 minuti; spegni e avvolgi la pentola in un panno per altri 10 minuti. / Rosola la salsiccia sbriciolata con metà burro e sfumala con il vino. / Sgrana il riso e mescolalo con salsiccia, parmigiano, noce moscata e il resto del burro.
+
+Risotto provola e speck|it|PC|30||k
+riso 80, scamorza 30, speck 25, cipolle 25, dado 2, vino_bianco 20, rosmarino 0.3, o5, radicchio 40
+[brodo] / Rosola lo speck a dadini finché è croccante e toglilo. / Appassisci la cipolla nell'olio. / [tosta] / Sfuma con il vino. / [cuociriso] / Spegni e manteca con la scamorza grattugiata. / Completa con speck, radicchio crudo a striscioline e rosmarino.
+
+Risotto pere e gorgonzola|it|PC|30||x
+riso 80, pere 100, gorgonzola 35, scalogno 15, noci 8, vino_bianco 25, dado 2, o6
+[brodo] / Appassisci lo scalogno nell'olio. / [tosta] / Sfuma con il vino. / [cuociriso] / Unisci la pera a dadini negli ultimi 5 minuti. / Spegni e manteca con il gorgonzola. / Completa con le noci tritate.
+
+Risotto speck e mele|it|PC|35||x
+riso 80, speck 30, mele 80, scalogno 20, burro 8, parmigiano 10, vino_bianco 25, dado 2, timo 0.3, o4
+[brodo] / Rosola scalogno e speck a listarelle nell'olio. / [tosta] / Sfuma con il vino. / [cuociriso] / A metà cottura unisci la mela a dadini. / [manteca] / Profuma con il timo.
+
+Risotto alla barbabietola e caprino|it|PC|35|r|x
+riso 80, barbabietola 90, caprino 35, scalogno 15, dado 3, aceto 3, noci 8, aneto 0.5, o7
+Frulla la barbabietola con un mestolo di brodo. / [brodo] / Appassisci lo scalogno nell'olio. / [tosta] / [cuociriso] / A metà cottura unisci la crema di barbabietola e l'aceto. / Spegni, manteca con metà caprino e completa con il resto, noci e aneto.
+
+Risotto ai peperoni e stracchino|it|PC|40|r|
+riso 80, peperoni 140, stracchino 35, cipolle 25, vino_bianco 20, dado 3, paprika 0.5, o8
+Rosola i peperoni a pezzi con metà olio e un goccio d'acqua per 15 minuti e frullali con la paprika. / [brodo] / Appassisci la cipolla nel resto dell'olio. / [tosta] / Sfuma con il vino. / [cuociriso] / Unisci la crema di peperoni e manteca con lo stracchino.
+
+Risotto zucchine e zafferano|it|PC|30||
+riso 80, zucchine 160, zafferano 0.04, cipolle 25, parmigiano 14, burro 7, dado 3, vino_bianco 20, o6
+[brodo] / Rosola cipolla e zucchine a dadini nell'olio per 6 minuti. / [tosta] / Sfuma con il vino. / [cuociriso] / Sciogli lo zafferano in un mestolo di brodo e uniscilo. / [manteca]
+
+Risotto piselli e pancetta|it|PC|30||cb
+riso 75, piselli 120, pancetta 20, cipolle 25, burro 7, parmigiano 12, dado 3, prezzemolo 4, o4
+[brodo] / Rosola cipolla e pancetta nell'olio, poi unisci i piselli. / [tosta] / Aggiungi il brodo un mestolo per volta e cuoci 17 minuti: deve restare morbido, quasi una minestra. / [manteca] / Completa con il prezzemolo.
+
+Risotto ai porri e patate|it|PC|35||k
+riso 65, porri 110, patate 90, burro 9, parmigiano 15, dado 3, noce_moscata 0.05, o6
+[brodo] / Stufa porri e patate a dadini nell'olio per 8 minuti con poco brodo. / [tosta] / [cuociriso] / [manteca] / Profuma con noce moscata.
+
+Risotto al radicchio, noci e taleggio|it|PC|35||k
+riso 80, radicchio 110, taleggio 30, noci 8, scalogno 20, vino_rosso 30, dado 2, o6
+[brodo] / Rosola scalogno e radicchio a strisce nell'olio per 5 minuti. / [tosta] / Sfuma con il vino rosso. / [cuociriso] / Spegni e manteca con il taleggio. / Completa con le noci.
+
+Risotto ai frutti di mare|it|C|40||c
+riso 80, misto_mare 170, scalogno 20, vino_bianco 30, passata 30, prezzemolo 5, aglio 0.4, dado 2, o11
+[brodo] / Rosola l'aglio in metà olio, unisci il misto mare, sfuma con metà vino e cuoci 6 minuti. / Appassisci lo scalogno nell'olio rimasto. / [tosta] / Sfuma con il vino e unisci la passata. / [cuociriso] / Aggiungi il pesce con il suo fondo negli ultimi 5 minuti e finisci con prezzemolo.
+
+Risotto gamberi e lime|it|C|35||x
+riso 80, gamberi 130, lime 0.5, scalogno 20, burro 8, vino_bianco 30, dado 2, erba_cipollina 2, o7
+[brodo] / Rosola i gamberi un minuto per lato in metà olio e toglili. / Appassisci lo scalogno nella stessa pentola con l'olio rimasto. / [tosta] / Sfuma con il vino. / [cuociriso] / Spegni e manteca con burro, scorza e succo di lime. / Completa con gamberi ed erba cipollina.
+
+Risotto al salmone e aneto|it|PC|35||
+riso 80, salmone 90, scalogno 15, vino_bianco 25, limoni 0.2, formaggio_fresco 20, aneto 1, dado 2, o6
+[brodo] / Appassisci lo scalogno nell'olio. / [tosta] / Sfuma con il vino. / [cuociriso] / Unisci il salmone a cubetti negli ultimi 5 minuti. / Spegni e manteca con formaggio, limone e aneto.
+
+Risotto cozze e zafferano|it|C|40||c
+riso 80, cozze 350, zafferano 0.05, scalogno 20, vino_bianco 30, prezzemolo 4, pomodorini 60, dado 1, o10
+Pulisci le cozze, aprile in pentola coperta, sgusciale e filtra il liquido. / [brodo] / Appassisci lo scalogno nell'olio. / [tosta] / Sfuma con il vino e unisci i pomodorini. / Cuoci 17 minuti con brodo e liquido delle cozze, aggiungendo lo zafferano. / Unisci cozze e prezzemolo.
+
+Risotto al limone e orata|it|C|35||
+riso 75, orata 120, limoni 0.4, scalogno 15, burro 6, vino_bianco 25, dado 2, timo 0.3, o8
+[brodo] / Cuoci i filetti di pesce in padella con metà olio, 3 minuti per lato, e sfaldali. / Appassisci lo scalogno nell'olio rimasto. / [tosta] / Sfuma con il vino. / [cuociriso] / Spegni e manteca con burro, limone e timo. / Servi con il pesce sopra.
+
+Risotto con pollo e funghi|it|C|40||b
+riso 75, petto_pollo 90, funghi 100, cipolle 25, burro 6, parmigiano 10, vino_bianco 25, dado 2, prezzemolo 3, o7
+[brodo] / Rosola pollo a dadini e funghi in metà olio per 7 minuti e mettili da parte. / Appassisci la cipolla nell'olio rimasto. / [tosta] / Sfuma con il vino. / [cuociriso] / Unisci pollo e funghi. / [manteca] / Completa con prezzemolo.
+
+Risotto alla birra e pancetta|it|C|35||x
+riso 80, birra 100, pancetta 30, cipolle 30, fontina 20, dado 2, rosmarino 0.3, o3, verza 50
+[brodo] / Rosola la pancetta con la cipolla e la verza a striscioline nell'olio per 8 minuti. / [tosta] / Sfuma con la birra in due volte. / [cuociriso] / Spegni, manteca con la fontina a dadini e profuma con rosmarino.
+
+Risotto fragole e balsamico|it|P|30||x
+riso 80, fragole 110, scalogno 15, vino_rosso 25, burro 8, parmigiano 15, aceto_bals 5, dado 3, o6
+[brodo] / Appassisci lo scalogno nell'olio. / [tosta] / Sfuma con il vino. / [cuociriso] / Unisci due terzi delle fragole a pezzetti negli ultimi 4 minuti. / [manteca] / Completa con fragole fresche e aceto balsamico.
+
+Risotto al forno con verdure|it|PC|45|f|a
+riso_insalate 80, zucchine 80, carote 40, peperoni 60, piselli 40, cipolle 30, parmigiano 14, dado 3, o11
+[F200] / Rosola cipolla e verdure a dadini nell'olio per 6 minuti. / Unisci il riso e tostalo. / Versa in pirofila con due volumi di brodo bollente, copri con un foglio di alluminio e cuoci 25 minuti. / Mescola con il parmigiano e lascia riposare 5 minuti.
+
+Orzotto ai funghi e stracchino|it|PC|45||
+orzo 75, funghi 130, stracchino 35, scalogno 20, vino_bianco 20, dado 3, timo 0.3, o8
+[brodo] / Rosola scalogno e funghi nell'olio per 8 minuti. / Unisci l'orzo, tostalo e sfuma con il vino. / Cuoci 30 minuti aggiungendo brodo poco per volta. / Manteca con lo stracchino e il timo.
+
+Orzotto zucca e pancetta|it|PC|45||k
+orzo 75, zucca 150, pancetta 25, cipolle 30, parmigiano 12, dado 2, salvia 0.5, o6
+[brodo] / Rosola pancetta e cipolla nell'olio, poi la zucca a dadini. / Unisci l'orzo e tostalo un minuto. / Cuoci 30 minuti aggiungendo brodo. / Manteca con parmigiano e salvia tritata.
+
+Farrotto pomodoro e pecorino|it|PC|40||a
+farro 75, passata 110, pomodorini 80, cipolle 30, pecorino 16, basilico 4, vino_bianco 20, dado 2, o10
+[brodo] / Rosola la cipolla nell'olio, unisci il farro e sfuma con il vino. / Aggiungi passata e pomodorini e cuoci 28 minuti unendo brodo poco per volta. / Manteca con pecorino e basilico.
+
+Farrotto con zucchine, menta e feta|it|PC|40||
+farro 75, zucchine 160, feta 45, menta 2, scalogno 20, dado 2, limoni 0.2, o9
+[brodo] / Rosola scalogno e zucchine a dadini nell'olio per 6 minuti. / Unisci il farro, tostalo e cuoci 27 minuti aggiungendo brodo. / Spegni e mescola con metà feta e il limone. / Completa con menta e feta.
+
+Riso venere con gamberi e zucchine|it|PC|35||a
+riso_venere 75, gamberi 140, zucchine 150, aglio 0.4, zenzero 3, limoni 0.3, menta 1, o12, s2
+Cuoci il riso venere in acqua salata per il tempo indicato sulla confezione. / Rosola aglio, zenzero e zucchine a julienne nell'olio per 5 minuti. / Aggiungi i gamberi e cuoci 3 minuti. / Unisci il riso, salta un minuto e finisci con limone e menta.
+
+Riso al forno con pomodoro e mozzarella|it|C|45|f|kb
+riso_insalate 80, passata 130, mozzarella 45, parmigiano 8, piselli 40, basilico 3, cipolle 20, o7, s1
+Cuoci il riso 5 minuti in meno del tempo indicato. / Rosola la cipolla nell'olio, unisci passata e piselli e cuoci 10 minuti. / [F200] / Mescola riso, sugo, basilico e metà mozzarella, versa in pirofila e copri con il resto e il parmigiano. / Cuoci 18 minuti.
+
+Arancini al forno con ragù e piselli|it|C|70|f|cxb
+riso 75, macinato_manzo 45, piselli 25, passata 45, mozzarella 20, pangrattato 14, uova 0.4, parmigiano 8, zafferano 0.03, dado 2, o9
+Cuoci il riso in due volumi di brodo con lo zafferano finché è asciutto, unisci il parmigiano e fai raffreddare. / Rosola la carne con un filo d'olio, unisci passata e piselli e cuoci finché è denso. / Forma gli arancini con ragù e mozzarella al centro, passali in uovo e pangrattato. / [F210] / Ungili bene e cuocili 25 minuti.
+
+Insalata di riso classica|it|P|30||cab
+riso_insalate 75, tonno 50, uova 0.8, emmental 15, mais 30, piselli 30, pomodorini 60, olive 12, cetriolini 12, maionese 6, o3, s1
+Cuoci il riso e raffreddalo sotto un filo d'acqua fredda, poi scolalo bene. / Rassoda le uova per 9 minuti e lessa i piselli. / Taglia tutto a cubetti e mescola con il riso, olio e maionese. / Fai riposare in frigo mezz'ora.
+
+Insalata di riso con pollo e pesto|it|P|30||a
+riso_insalate 75, petto_pollo 90, pesto 20, pomodorini 100, zucchine 80, mandorle 6, limoni 0.2, o3, s1
+Cuoci il riso, scolalo e raffreddalo. / Cuoci il pollo su piastra con le zucchine a fettine e taglia tutto a cubetti. / Diluisci il pesto con olio e limone. / Mescola tutto con pomodorini e mandorle.
+
+Insalata di riso venere, salmone e avocado|it|P|35||a
+riso_venere 70, salmone 90, avocado 45, cetrioli 80, pomodorini 60, lime 0.4, erba_cipollina 2, o5, s1
+Cuoci il riso venere e raffreddalo. / Cuoci il salmone in padella 4 minuti per lato e sfaldalo. / Taglia avocado, cetriolo e pomodorini e condiscili con lime, olio e sale. / Mescola tutto con l'erba cipollina.
+
+Riso al latte e zucca|it|C|35||kx
+riso 75, latte 220, zucca 130, burro 8, parmigiano 14, noce_moscata 0.1, dado 2
+Cuoci la zucca a dadini piccoli con il burro e poca acqua per 10 minuti. / Unisci riso, latte e un bicchiere di brodo. / Cuoci a fuoco dolce per 18 minuti, mescolando spesso, finché è cremoso. / Finisci con parmigiano e noce moscata.
+
+Riso, patate e cozze al forno|it|C|75|f|c
+riso_insalate 65, patate 130, cozze 300, pomodorini 100, cipolle 40, pecorino 10, prezzemolo 4, aglio 0.4, zucchine 60, o11, pepe 0.2
+Pulisci le cozze, aprile in pentola coperta, togli metà guscio e filtra il liquido. / [F190] / Ungi una pirofila e fai strati di cipolla, patate sottili, zucchine, pomodorini, cozze e riso, condendo con pecorino, aglio e prezzemolo. / Finisci con patate, versa il liquido delle cozze e acqua fino a coprire il riso. / Cuoci 50 minuti.
+
+Minestrone classico di verdure e pasta|it|PC|45||cab
+minestrone 260, fagioli_borlotti 80, pastina 40, patate 60, passata 40, parmigiano 14, dado 2, o11
+Rosola il minestrone nell'olio per 5 minuti. / Unisci patate a dadini, passata, fagioli e 500 ml di brodo e cuoci 25 minuti. / Aggiungi la pasta e portala a cottura. / Servi con il parmigiano.
+
+Minestrone genovese al pesto|it|PC|50||ca
+zucchine 80, patate 100, fagiolini 60, carote 40, cavolo_cappuccio 50, fagioli_cannellini 80, pastina 35, pesto 20, dado 2, o4
+Taglia tutte le verdure a dadini piccoli. / Mettile in pentola con 700 ml di brodo e cuoci 30 minuti, finché la zuppa è densa. / Aggiungi fagioli e pasta e cuoci. / Spegni, fai intiepidire e unisci pesto e olio.
+
+Ribollita|it|PC|60||cak
+cavolo_nero 100, verza 80, fagioli_cannellini 170, pane 60, carote 40, sedano 30, cipolle 40, patate 60, passata 30, timo 0.3, dado 2, o14
+[trito] / Unisci patate, verza e cavolo a strisce, passata, timo e 600 ml di brodo e cuoci 35 minuti. / Frulla metà dei fagioli e uniscili tutti alla zuppa. / Aggiungi il pane a fette, lascia riposare 10 minuti, poi rimetti sul fuoco mescolando. / Servi con un filo d'olio.
+
+Pappa al pomodoro|it|PC|30||ck
+pelati 260, pane 110, aglio 0.8, basilico 6, dado 2, parmigiano 10, o14
+Rosola l'aglio in metà olio, unisci i pelati schiacciati e cuoci 10 minuti. / Aggiungi il pane raffermo a pezzi e 300 ml di brodo. / Cuoci 12 minuti mescolando finché è una crema. / Spegni, unisci basilico e parmigiano e finisci con il resto dell'olio.
+
+Zuppa toscana di farro e fagioli|it|PC|50||ca
+farro 50, fagioli_borlotti 170, carote 40, sedano 30, cipolle 40, concentrato 10, rosmarino 0.5, pancetta 15, dado 2, o11
+[trito] / Unisci la pancetta a dadini e rosola 3 minuti. / Aggiungi concentrato, rosmarino, farro e 700 ml di brodo e cuoci 25 minuti. / Frulla metà dei fagioli, uniscili tutti e cuoci 8 minuti. / Servi con un filo d'olio.
+
+Zuppa di cipolle gratinata all'italiana|it|C|55|f|k
+cipolle 260, pane 70, fontina 35, burro 9, farina 5, vino_bianco 30, dado 4, timo 0.3, o5
+Cuoci le cipolle affettate con burro e olio per 25 minuti a fuoco dolce, finché sono dorate. / Spolvera di farina, sfuma con il vino e unisci 450 ml di brodo e timo; cuoci 12 minuti. / [F220] / Versa in ciotole da forno, copri con pane tostato e fontina e gratina 8 minuti.
+
+Zuppa di ceci e funghi|it|PC|35||
+ceci 200, funghi_misti 110, rosmarino 0.6, aglio 0.6, pomodorini 60, dado 2, pane 45, peperoncino 0.1, o12
+Rosola aglio, rosmarino e funghi nell'olio per 8 minuti. / Unisci pomodorini, ceci e 400 ml di brodo e cuoci 14 minuti. / Frulla un terzo della zuppa e rimescola. / Servi con pane tostato e peperoncino.
+
+Zuppa di ceci, bietole e pomodoro|it|PC|35||a
+ceci 200, bietole 150, pelati 100, cipolle 40, aglio 0.5, dado 2, pane 50, o12, peperoncino 0.1
+Rosola cipolla, aglio e peperoncino nell'olio. / Unisci pelati e 400 ml di brodo e cuoci 10 minuti. / Aggiungi ceci e bietole a strisce e cuoci 12 minuti. / Servi con il pane tostato.
+
+Zuppa di lenticchie e patate dolci|it|PC|40||xk
+lenticchie 70, patate_dolci 120, pancetta 20, cipolle 35, sedano 25, rosmarino 0.4, alloro 0.2, dado 2, o8, pane 25
+Rosola pancetta, cipolla e sedano nell'olio. / Unisci lenticchie, alloro, rosmarino e 700 ml di brodo e cuoci 15 minuti. / Aggiungi le patate dolci a cubetti e cuoci 15 minuti. / Servi con il pane tostato.
+
+Zuppa di fave e cicoria|it|PC|45||c
+fave 260, cicoria 170, patate 80, aglio 0.6, cipolle 30, pane 55, peperoncino 0.1, o16, s2
+Cuoci fave, patata e cipolla in acqua appena sopra il livello per 25 minuti e frullale con sale e metà olio. / Lessa la cicoria 8 minuti e ripassala con aglio, peperoncino e il resto dell'olio. / Tosta il pane. / Servi la crema con la cicoria sopra.
+
+Zuppa d'orzo e verdure alla trentina|it|PC|60||cak
+orzo 55, speck 25, patate 90, carote 50, sedano 40, porri 40, fagioli_borlotti 80, alloro 0.2, dado 2, o8
+Rosola speck, porro, carota e sedano a dadini nell'olio. / Unisci orzo, alloro e 800 ml di brodo e cuoci 25 minuti. / Aggiungi patate e fagioli e cuoci altri 18 minuti. / Lascia riposare 5 minuti e servi.
+
+Zuppa di pesce veloce|it|C|40||c
+merluzzo 110, misto_mare 100, cozze 150, pomodorini 130, aglio 0.6, vino_bianco 40, prezzemolo 5, peperoncino 0.2, pane 80, o12, sedano 20
+Rosola aglio, sedano e peperoncino nell'olio, sfuma con il vino e unisci i pomodorini e due bicchieri d'acqua. / Cuoci 12 minuti, aggiungi il misto mare e cuoci 8 minuti. / Unisci merluzzo a pezzi e cozze pulite, copri e cuoci 7 minuti finché si aprono. / Servi con prezzemolo e pane tostato.
+
+Zuppa di patate, porri e salmone|it|PC|35|r|
+patate 200, porri 100, salmone 80, latte 60, dado 3, aneto 1, pane 35, o8, pepe 0.2
+Stufa i porri nell'olio per 6 minuti. / Unisci patate a cubetti e 400 ml di brodo e cuoci 15 minuti. / Frulla metà della zuppa con il latte. / Aggiungi il salmone a cubetti, cuoci 5 minuti e servi con aneto, pepe e pane.
+
+Zuppa di patate e funghi alla montanara|it|PC|40||k
+patate 200, funghi_misti 120, funghi_secchi 4, speck 20, cipolle 35, dado 3, latte 60, prezzemolo 3, pane 45, o7
+Ammolla i funghi secchi in acqua tiepida e filtra il liquido. / Rosola speck, cipolla e funghi nell'olio per 8 minuti. / Unisci patate a cubetti, liquido dei funghi e 400 ml di brodo e cuoci 18 minuti. / Aggiungi il latte, schiaccia qualche patata e servi con prezzemolo e pane.
+
+Zuppa di broccoli e patate con provola|it|PC|30|r|b
+broccoli 200, patate 150, scamorza 30, cipolle 30, dado 3, pane 45, o9, pepe 0.2
+Rosola la cipolla nell'olio, unisci patate a dadini e 450 ml di brodo e cuoci 10 minuti. / Aggiungi i broccoli e cuoci 9 minuti. / Frulla in modo grossolano. / Servi con scamorza a dadini, pepe e pane tostato.
+
+Vellutata di carote, arancia e zenzero|it|PC|35|r|x
+carote 230, patate 80, arance 50, zenzero 4, cipolle 40, dado 3, yogurt_greco 50, feta 25, pane 60, o9
+Rosola cipolla e zenzero nell'olio, unisci carote e patate a pezzi e 450 ml di brodo. / Cuoci 20 minuti e frulla con il succo d'arancia. / Servi con yogurt, feta sbriciolata e pane tostato.
+
+Vellutata di piselli e menta con crostini|it|PC|25|r|b
+piselli 250, patate 70, cipollotti 25, menta 2, dado 3, primo_sale 30, pane 50, o9
+Rosola il cipollotto nell'olio, unisci patata a dadini e 400 ml di brodo e cuoci 8 minuti. / Aggiungi i piselli e cuoci 6 minuti. / Frulla con la menta. / Servi con pane a cubetti tostato e formaggio.
+
+Vellutata di cavolfiore, curcuma e mandorle|it|PC|35|r|
+cavolfiore 280, patate 90, porri 50, curcuma 0.7, dado 3, mandorle 14, panna 25, pane 50, o7
+Rosola i porri nell'olio con la curcuma. / Unisci cavolfiore, patate e 450 ml di brodo e cuoci 18 minuti. / Frulla con la panna. / Servi con mandorle tostate e pane.
+
+Vellutata di funghi e nocciole|it|PC|35|r|k
+funghi 230, patate 120, scalogno 25, panna 30, nocciole 12, timo 0.4, dado 3, pane 55, o8
+Rosola scalogno e funghi nell'olio con il timo per 8 minuti; tieni da parte qualche fetta. / Unisci patate a dadini e 400 ml di brodo e cuoci 15 minuti. / Frulla con la panna. / Servi con funghi, nocciole tostate e pane.
+
+Vellutata di zucchine e stracchino|it|PC|30|r|b
+zucchine 280, patate 100, cipolle 30, stracchino 45, basilico 4, dado 3, pane 60, o8
+Rosola la cipolla nell'olio, unisci patate e zucchine a pezzi e 350 ml di brodo. / Cuoci 16 minuti. / Frulla con stracchino e basilico. / Servi con pane tostato.
+
+Vellutata di finocchi e salmone affumicato|it|PC|35|r|x
+finocchi 280, patate 130, cipolle 30, salmone_affumicato 35, yogurt_greco 40, aneto 1, dado 2, pane 55, o9
+Rosola cipolla e finocchi a fettine nell'olio per 6 minuti. / Unisci patate e 400 ml di brodo e cuoci 18 minuti. / Frulla con lo yogurt. / Servi con salmone a listarelle, aneto e pane.
+
+Crema di ceci e gamberi|it|PC|30|r|c
+ceci 200, gamberi 110, rosmarino 0.5, aglio 0.5, cipolle 25, dado 2, pane 35, peperoncino 0.1, o11
+Rosola cipolla, aglio e rosmarino in metà olio, unisci ceci e 300 ml di brodo e cuoci 12 minuti. / Togli il rosmarino e frulla. / Rosola i gamberi nell'olio rimasto con il peperoncino per 3 minuti. / Servi la crema con i gamberi e il pane.
+
+Crema di fagioli e cozze|it|PC|35|r|c
+fagioli_cannellini 210, cozze 300, aglio 0.6, salvia 0.5, pomodorini 60, pane 50, o12, peperoncino 0.1
+Pulisci le cozze, aprile in pentola coperta, sgusciale e filtra il liquido. / Rosola aglio, salvia e pomodorini nell'olio, unisci fagioli, liquido delle cozze e un bicchiere d'acqua e cuoci 10 minuti. / Togli la salvia e frulla. / Servi con cozze, pane tostato e peperoncino.
+
+Crema di lenticchie e pancetta croccante|it|PC|35|r|k
+lenticchie_scatola 230, pancetta 25, carote 50, sedano 30, cipolle 35, dado 2, alloro 0.2, pane 45, o7
+[trito] / Unisci lenticchie, alloro e 350 ml di brodo e cuoci 14 minuti. / Togli l'alloro e frulla. / Rosola la pancetta finché è croccante. / Servi con pancetta e pane.
+
+Crema di patate e porri con uovo morbido|it|PC|35|r|
+patate 230, porri 120, uova 1, latte 60, dado 3, erba_cipollina 2, pane 30, o8
+Stufa i porri nell'olio per 7 minuti. / Unisci patate a dadini e 400 ml di brodo e cuoci 16 minuti. / Cuoci l'uovo 6 minuti e sbuccialo. / Frulla la zuppa con il latte e servi con uovo, erba cipollina e pane.
+
+Passatelli veloci in brodo con spinaci|it|PC|25||xk
+pangrattato 40, parmigiano 30, uova 1.2, noce_moscata 0.1, limoni 0.1, dado 5, spinaci 50, farina 5
+Impasta pangrattato, parmigiano, uova, farina, noce moscata e scorza di limone e fai riposare 10 minuti. / Forma dei bastoncini sottili con le mani. / Scalda 500 ml di brodo, tuffa i bastoncini e cuocili finché vengono a galla. / Aggiungi gli spinaci, spegni e servi.
+
+Stracciatella in brodo con spinaci|it|PC|15||c
+uova 1.8, parmigiano 18, spinaci 90, dado 5, noce_moscata 0.1, pane 70, o4, semola 8
+Sbatti uova, parmigiano, semolino e noce moscata. / Scalda 500 ml di brodo e unisci gli spinaci per un minuto. / Versa le uova a filo mescolando con una frusta e cuoci 2 minuti. / Servi con pane tostato e un filo d'olio.
+
+Pastina con zucca e formaggio fuso|it|PC|20||bk
+pastina 70, zucca 130, sottilette 25, carote 30, dado 3, parmigiano 8, o6
+Cuoci zucca e carota a dadini in 500 ml di brodo per 10 minuti e schiacciale. / Aggiungi la pastina e cuocila mescolando. / Spegni, unisci il formaggio a pezzetti, il parmigiano e l'olio e mescola finché è cremosa.
+
+Brodo di pollo con pastina e verdure|it|PC|45||cbk
+petto_pollo 110, carote 60, sedano 40, cipolle 30, pastina 55, dado 3, parmigiano 8, prezzemolo 3, o6
+Cuoci pollo, carote, sedano e cipolla in 700 ml di acqua con il dado per 25 minuti. / Togli il pollo e sfilaccialo. / Cuoci la pastina nel brodo. / Rimetti il pollo e servi con parmigiano, prezzemolo e olio.
+
+Gazpacho di pomodoro con mozzarella e crostini|it|P|15|r|x
+pomodori 300, cetrioli 60, peperoni 50, cipolla_rossa 10, aceto 5, basilico 3, mozzarella 60, pane 70, o11, s2
+Frulla pomodori, cetriolo, peperone, cipolla, aceto, sale e olio. / Raffredda in frigo o aggiungi qualche cubetto di ghiaccio. / Tosta il pane a cubetti. / Servi con mozzarella, crostini e basilico.
+
+Zuppa fredda di cetrioli, yogurt e tonno|it|P|15|r|x
+cetrioli 220, yogurt_greco 130, tonno_nat 70, aneto 1, aglio 0.2, limoni 0.3, noci 10, pane 70, o8, s2
+Frulla cetrioli, yogurt, aneto, aglio, limone, olio e sale. / Raffredda in frigo. / Tosta il pane. / Servi con tonno a scaglie e noci.
+
+Cacciucco semplice|it|C|55||c
+calamari 80, merluzzo 80, gamberi 60, cozze 120, passata 120, vino_rosso 40, aglio 0.8, salvia 0.5, peperoncino 0.3, pane 75, o12
+Rosola aglio, salvia e peperoncino nell'olio, unisci i calamari ad anelli e sfuma con il vino. / Aggiungi passata e un bicchiere d'acqua e cuoci 25 minuti. / Unisci merluzzo a pezzi, gamberi e cozze pulite, copri e cuoci 8 minuti. / Servi sul pane tostato strofinato con aglio.
+
+Jota triestina veloce|it|C|45||cka
+crauti 120, fagioli_borlotti 160, patate 130, pancetta 25, cumino 0.5, alloro 0.2, farina 5, aglio 0.4, dado 1, o7
+Rosola pancetta, aglio e farina nell'olio. / Unisci patate a dadini, cumino, alloro e 500 ml di brodo e cuoci 14 minuti. / Aggiungi fagioli e crauti sciacquati e cuoci 16 minuti. / Schiaccia una parte di fagioli e patate e servi densa.
+
+Canederli in brodo|it|C|45||ck
+pane 90, speck 30, latte 60, uova 0.8, farina 12, cipolle 25, parmigiano 8, burro 5, prezzemolo 3, dado 4
+Rosola cipolla e speck a dadini nel burro. / Mescola pane a cubetti, latte e uova e fai riposare 15 minuti; unisci farina, speck, parmigiano e prezzemolo. / Forma delle palle con le mani bagnate, ben compatte. / Cuocile in 700 ml di brodo che sobbolle per 14 minuti e servile con il brodo.
+
+Zuppa valdostana di pane, verza e fontina|it|C|60|f|ck
+verza 150, pane 80, fontina 45, burro 9, dado 4, cannella 0.05, pancetta 10
+Lessa la verza a strisce per 8 minuti e rosolala con la pancetta. / [F190] / Alterna in pirofila pane tostato, verza e fontina a fettine. / Bagna con 350 ml di brodo, aggiungi il burro a fiocchi e un pizzico di cannella. / Cuoci 30 minuti, finché è dorata.
+
+Minestra di riso e prezzemolo|it|PC|25||ck
+riso 55, patate 120, dado 4, prezzemolo 6, parmigiano 16, uova 0.7, burro 5, o3
+Cuoci le patate a dadini in 600 ml di brodo per 6 minuti. / Unisci il riso e cuoci 16 minuti. / Sbatti l'uovo con il parmigiano e versalo a filo mescolando. / Finisci con prezzemolo, burro e olio.
+
+Minestra di riso e verza|it|PC|35||k
+riso 60, verza 150, salsiccia 45, cipolle 30, dado 3, parmigiano 10, o5, pepe 0.2
+Rosola salsiccia sbriciolata e cipolla nell'olio. / Unisci la verza a striscioline e cuoci 5 minuti. / Versa 600 ml di brodo e il riso e cuoci 18 minuti. / Servi con parmigiano e pepe.
+
+Zuppa di verdure arrostite e feta|it|PC|50|fr|x
+peperoni 120, pomodori 150, carote 70, zucchine 80, cipolle 40, aglio 0.6, feta 45, dado 2, pane 60, paprika_aff 0.5, o11
+[F210] / Cuoci in teglia le verdure a pezzi con olio e paprika per 30 minuti. / Frullale con 300 ml di brodo caldo. / Scalda e servi con feta sbriciolata e pane tostato.
+
+Zuppa di fagioli, zucca e rosmarino|it|PC|40||ak
+fagioli_borlotti 180, zucca 170, cipolle 35, rosmarino 0.5, aglio 0.4, dado 3, pane 50, parmigiano 8, o11
+Rosola cipolla, aglio e rosmarino nell'olio. / Unisci zucca a cubetti e 450 ml di brodo e cuoci 15 minuti. / Aggiungi i fagioli, cuoci 8 minuti e frullane un terzo. / Servi con pane tostato e parmigiano.
