@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">ChefHub</string>
+    <string name="title_activity_main">ChefHub</string>
+    <string name="package_name">it.chefhub.app</string>
+    <string name="custom_url_scheme">it.chefhub.app</string>
+</resources>

@@ -1,0 +1,148 @@
+import { Camera, ChevronRight, ClipboardPaste, ImagePlus, Loader2, Plus, Sparkles, Trash2 } from 'lucide-react';
+import { useEffect, useRef, useState } from 'react';
+import { CUISINES, MEALS, type Cuisine, type MealType, type Recipe } from '../data/recipes';
+import { INGREDIENTS, isStaple, type Ingredient } from '../data/ingredients';
+import { aiFridge, aiRecipe, type FridgeItem } from '../lib/ai';
+import { importFrom, ImportError } from '../lib/import';
+import { norm, parseIngredient, type ParsedRecipe } from '../lib/parse';
+import { fits, lotExpiry } from '../lib/planner';
+import { today } from '../lib/dates';
+import { addLot, allRecipes, customIng, ingById, recipeById, saveRecipe, uid, useStore } from '../lib/store';
+import { back, Full, go, Photo, Sheet, Stepper, swapView, Tick, toast } from '../ui/kit';
+
+/** Riduce la foto: basta e avanza per l'AI e pesa poco */
+export function shrink(file: Blob | string, max = 1280): Promise<string> {
+  return new Promise((res, rej) => {
+    const im = new Image(), u = typeof file === 'string' ? file : URL.createObjectURL(file);
+    im.onload = () => { const k = Math.min(1, max / Math.max(im.width, im.height)), c = document.createElement('canvas'); c.width = Math.round(im.width * k); c.height = Math.round(im.height * k); c.getContext('2d')!.drawImage(im, 0, 0, c.width, c.height); if (typeof file !== 'string') URL.revokeObjectURL(u); res(c.toDataURL('image/jpeg', 0.82)); };
+    im.onerror = () => rej(new Error('foto')); im.src = u;
+  });
+}
+export function PhotoButton({ onImage, camera, children, className = 'btn' }: { onImage: (d: string) => void; camera?: boolean; children: React.ReactNode; className?: string }) {
+  const ref = useRef<HTMLInputElement>(null);
+  return <><button className={className} onClick={() => ref.current?.click()}>{children}</button><input ref={ref} type="file" accept="image/*" capture={camera ? 'environment' : undefined} hidden onChange={async (e) => { const f = e.target.files?.[0]; e.target.value = ''; if (f) try { onImage(await shrink(f)); } catch { toast('Non riesco ad aprire questa foto'); } }} /></>;
+}
+
+export const CreateMenu = () => (
+  <Sheet title="Cosa aggiungiamo?">
+    {([['🔗', 'Importa una ricetta', 'Da un sito, da Instagram, da TikTok o da un testo', { t: 'import' }], ['📸', 'Fotografa il frigo', 'Ispirazione con quello che hai già', { t: 'fridge' }], ['✍️', 'Scrivila tu', 'La ricetta di famiglia, passo passo', { t: 'edit', draft: null }]] as const).map(([e, a, b, v]) =>
+      <button key={a} className="opt" onClick={() => swapView(v)}><span className="em">{e}</span><span className="grow"><h3>{a}</h3><span className="muted sm">{b}</span></span><ChevronRight size={18} /></button>)}
+  </Sheet>
+);
+
+const AiHint = () => <button className="card flat row" onClick={() => go({ t: 'ai' })}><span style={{ fontSize: 26 }}>🖥️</span><span className="grow sm"><b>Collega l’AI del tuo PC</b><br /><span className="muted">Legge foto e testi disordinati. Gratis e tutto in casa tua.</span></span><ChevronRight size={18} /></button>;
+
+export function Import({ text = '' }: { text?: string }) {
+  const [v, setV] = useState(text), [busy, setBusy] = useState(false), [err, setErr] = useState('');
+  const ai = useStore((s) => s.ai), cfg = ai.model ? ai : null;
+  const run = async (what = v) => {
+    setBusy(true); setErr('');
+    try { swapView({ t: 'edit', draft: await importFrom(what, cfg) }); }
+    catch (e) { setErr(e instanceof Error ? e.message : 'Qualcosa è andato storto. Riprova.'); if (e instanceof ImportError && e.caption) setV((x) => (x.includes(e.caption) ? x : `${x}\n\n${e.caption}`)); setBusy(false); }
+  };
+  const photo = async (img: string) => { if (!cfg) return go({ t: 'ai' }); setBusy(true); setErr(''); try { swapView({ t: 'edit', draft: await aiRecipe(cfg, 'La ricetta è nell’immagine allegata.', img) }); } catch (e) { setErr((e as Error).message); setBusy(false); } };
+  const once = useRef(false);
+  useEffect(() => { if (text && !once.current) { once.current = true; void run(text); } });
+  return (
+    <Full title="Importa una ricetta" foot={<button className="btn" disabled={busy || v.trim().length < 8} onClick={() => run()}>{busy ? <><Loader2 className="spin" size={19} /> Leggo la ricetta…</> : <><Sparkles size={18} /> Importa</>}</button>}>
+      <p className="muted">Incolla un link oppure il testo della ricetta. Gli ingredienti vengono abbinati, prezzati e messi in lista da soli.</p>
+      <textarea className="input" style={{ minHeight: 190 }} aria-label="Link o testo della ricetta" placeholder={'https://…\n\noppure\n\nIngredienti per 2:\n200 g di spaghetti\n2 uova…'} value={v} onChange={(e) => setV(e.target.value)} />
+      {err && <div className="card peach sm" role="alert">{err}</div>}
+      <div className="row g8"><button className="btn ghost sm grow" onClick={async () => { try { setV(await navigator.clipboard.readText()); } catch { toast('Tieni premuto nel riquadro e scegli Incolla'); } }}><ClipboardPaste size={17} /> Incolla</button><PhotoButton className="btn ghost sm grow" onImage={photo}><ImagePlus size={17} /> Da una foto</PhotoButton></div>
+      <div className="card flat col g8 sm"><h3>Come funziona</h3><span>🌐 <b>Siti di ricette:</b> basta il link.</span><span>📱 <b>Instagram e TikTok:</b> dall’app tocca Condividi e scegli ChefHub. Leggo la didascalia: se gli ingredienti sono detti solo a voce, dovrai aggiungerli tu.</span><span>📖 <b>Libri e bigliettini:</b> fai una foto (serve l’AI del PC).</span></div>
+      {!cfg && <AiHint />}
+    </Full>
+  );
+}
+
+interface Line { key: string; text: string }
+export function Edit({ draft, id }: { draft: ParsedRecipe | null; id?: string }) {
+  const old = id ? recipeById(id) : undefined;
+  const [name, setName] = useState(draft?.name ?? old?.name ?? ''), [serv, setServ] = useState(draft?.servings ?? 2), [time, setTime] = useState(String(draft?.time ?? old?.time ?? 30));
+  const [lines, setLines] = useState<Line[]>(() => {
+    const l = draft ? draft.ings.map((i) => i.raw) : old ? old.ings.map((x) => { const i = ingById(x.id)!; return `${Math.round(x.qty * 2 * 10) / 10}${i.unit === 'pz' ? '' : ' ' + i.unit} ${i.name}`; }) : ['', '', ''];
+    return l.map((text) => ({ key: uid(), text }));
+  });
+  const [steps, setSteps] = useState((draft?.steps ?? old?.steps ?? []).join('\n')), [cuisine, setC] = useState<Cuisine>(old?.cuisine ?? 'it'), [meals, setM] = useState<MealType[]>(old?.meals ?? ['P', 'C']);
+  const [photo, setPhoto] = useState(draft?.image ?? old?.photo);
+  const customs = useStore((s) => s.customIngs);
+  const read = lines.filter((l) => l.text.trim()).map((l) => ({ l, p: parseIngredient(l.text) }));
+  const find = (n: string) => Object.values(customs).find((c) => norm(c.name) === norm(n));
+  const unknown = read.filter((x) => !x.p.id), ready = name.trim() && read.length > 0 && meals.length > 0;
+  const save = () => {
+    const made: Ingredient[] = [];
+    const ings = read.map(({ p }) => {
+      let i = p.id ? ingById(p.id) : find(p.name) ?? made.find((m) => norm(m.name) === norm(p.name));
+      if (!i) { i = customIng(p.name, Math.max(100, Math.ceil((p.qty ?? 100) / 100) * 100)); made.push(i); }
+      // "q.b." diventa una dose simbolica
+      const q = p.qty ?? (isStaple(i) ? (i.unit === 'ml' ? 8 : 1) * serv : i.unit === 'pz' ? 1 : 10 * serv);
+      return { id: i.id, qty: Math.round((q / serv) * 100) / 100 };
+    });
+    const r: Recipe = { id: id ?? 'u_' + uid(), name: name.trim(), cuisine, meals, time: Math.max(1, Math.min(600, +time || 30)), tools: old?.tools ?? (/\bforno\b|inforna/i.test(steps) ? ['f'] : []), tags: old?.tags ?? [], ings, steps: steps.split('\n').map((x) => x.trim()).filter(Boolean), photo, source: draft?.source ?? old?.source, user: true };
+    saveRecipe(r, made);
+    if (id) back(); else swapView({ t: 'recipe', id: r.id });
+    toast('Ricetta salvata');
+  };
+  return (
+    <Full title={id ? 'Modifica ricetta' : draft ? 'Controlla la ricetta' : 'Nuova ricetta'} foot={<button className="btn" disabled={!ready} onClick={save}>Salva ricetta</button>}>
+      {draft?.weak && <div className="card honey sm">Ho trovato poco testo: completa ingredienti e passaggi qui sotto.</div>}
+      {photo && <Photo r={{ id: 'x', name, user: true, photo } as Recipe} className="" ><span style={{ display: 'block', width: '100%', paddingTop: '52%' }} /></Photo>}
+      <PhotoButton className="btn ghost sm" onImage={async (d) => setPhoto(await shrink(d, 640))}><Camera size={17} /> {photo ? 'Cambia foto' : 'Aggiungi una foto'}</PhotoButton>
+      <label className="f">Nome<input className="input" value={name} onChange={(e) => setName(e.target.value)} placeholder="La zuppa della nonna" /></label>
+      <div className="row between"><span className="b">Dosi per</span><Stepper label="porzioni" value={serv} set={setServ} min={1} max={24} /></div>
+      <label className="f">Minuti totali<input className="input num" type="number" inputMode="numeric" value={time} onChange={(e) => setTime(e.target.value)} /></label>
+      <section className="col g8"><h2>Ingredienti</h2>
+        {lines.map((l, k) => { const p = l.text.trim() ? parseIngredient(l.text) : null, m = p?.id ? ingById(p.id) : null; return (
+          <div key={l.key}><div className="row g8"><input className="input" aria-label={`Ingrediente ${k + 1}`} placeholder="200 g di spaghetti" value={l.text} onChange={(e) => setLines(lines.map((x) => (x.key === l.key ? { ...x, text: e.target.value } : x)))} /><button className="icon-btn plain" aria-label="Elimina ingrediente" onClick={() => setLines(lines.filter((x) => x.key !== l.key))}><Trash2 size={18} color="var(--faint)" /></button></div>
+            {p && <span className={`xs ${m ? 'green' : ''}`} style={{ paddingLeft: 6, color: m ? undefined : '#8A5B00' }}>{m ? `✓ ${m.name}${p.qty == null ? ', quanto basta' : ''}` : 'Non lo conosco: prezzo e calorie da completare'}</span>}</div>); })}
+        <button className="link" onClick={() => setLines([...lines, { key: uid(), text: '' }])}><Plus size={17} /> Aggiungi ingrediente</button>
+        {unknown.length > 0 && <p className="faint xs">Potrai indicare il prezzo dalla lista della spesa. Con allergie o diete attive, le ricette con ingredienti sconosciuti non entrano nei piani automatici.</p>}
+      </section>
+      <label className="f">Preparazione, un passaggio per riga<textarea className="input" value={steps} onChange={(e) => setSteps(e.target.value)} /></label>
+      <section className="col g8"><h2>Quando la mangi?</h2><div className="grid3">{(['B', 'P', 'C'] as MealType[]).map((m) => <button key={m} aria-pressed={meals.includes(m)} className={`opt tile ${meals.includes(m) ? 'on' : ''}`} onClick={() => setM(meals.includes(m) ? meals.filter((x) => x !== m) : [...meals, m])}><span className="em">{MEALS[m].emoji}</span>{MEALS[m].name}</button>)}</div>
+        <div className="chips">{(Object.keys(CUISINES) as Cuisine[]).map((c) => <button key={c} className={`chip ${c === cuisine ? 'on' : ''}`} onClick={() => setC(c)}>{CUISINES[c].emoji} {CUISINES[c].name}</button>)}</div></section>
+    </Full>
+  );
+}
+
+export function Fridge({ image }: { image?: string }) {
+  const s = useStore(), ai = s.ai.model ? s.ai : null;
+  const [img, setImg] = useState(image), [busy, setBusy] = useState(false), [err, setErr] = useState('');
+  const t = today();
+  const inPantry = new Set(s.pantry.filter((l) => { const i = ingById(l.id, s); return i && l.qty > 0 && lotExpiry(i, l) >= t; }).map((l) => l.id));
+  const [found, setFound] = useState<FridgeItem[]>([]), [have, setHave] = useState<Set<string>>(inPantry), [q, setQ] = useState('');
+  const scan = async (d: string) => {
+    setImg(d); setErr('');
+    if (!ai) return;
+    setBusy(true);
+    try { const f = await aiFridge(ai, d); setFound(f); setHave((h) => new Set([...h, ...f.flatMap((x) => (x.id ? [x.id] : []))])); if (!f.length) setErr('Non riconosco alimenti in questa foto. Prova con più luce o seleziona a mano qui sotto.'); }
+    catch (e) { setErr((e as Error).message); }
+    setBusy(false);
+  };
+  const once = useRef(false);
+  useEffect(() => { if (image && !once.current) { once.current = true; void scan(image); } });
+  const flip = (id: string) => setHave((h) => { const n = new Set(h); if (!n.delete(id)) n.add(id); return n; });
+  const opened = new Set([...found.filter((f) => f.opened && f.id).map((f) => f.id!), ...s.pantry.filter((l) => l.opened).map((l) => l.id)]);
+  const ideas = allRecipes(s).filter((r) => fits(r, s.profile, (id) => ingById(id, s), { time: false })).map((r) => {
+    const need = r.ings.filter((x) => { const i = ingById(x.id, s); return i && !isStaple(i); }), ok = need.filter((x) => have.has(x.id));
+    return { r, ok, miss: need.filter((x) => !have.has(x.id)), sc: ok.length / Math.max(1, need.length) + ok.length * 0.08 + ok.filter((x) => opened.has(x.id)).length * 0.15 };
+  }).filter((x) => x.ok.length > 1 || (x.ok.length === 1 && x.miss.length < 3)).sort((a, b) => b.sc - a.sc).slice(0, 10);
+  const search = q.length > 1 ? INGREDIENTS.filter((i) => !have.has(i.id) && norm([i.name, ...i.aliases].join(' ')).includes(norm(q))).slice(0, 8) : [];
+  const toAdd = [...have].filter((id) => !inPantry.has(id));
+  return (
+    <Full title="Cosa cucino con quello che ho?">
+      {img && <div className="photo" style={{ borderRadius: 20, width: '100%', aspectRatio: '4/3' }}><img src={img} alt="La tua foto" />{busy && <span className="tag lime" style={{ zIndex: 1, fontSize: 15, padding: '10px 18px' }}><Loader2 size={17} className="spin" /> Guardo cosa c’è…</span>}</div>}
+      {busy && <p className="muted sm c">L’AI gira sul tuo PC: può volerci anche un minuto.</p>}
+      <div className="row g8"><PhotoButton camera onImage={scan} className="btn sm grow"><Camera size={18} /> Scatta foto</PhotoButton><PhotoButton onImage={scan} className="btn ghost sm grow"><ImagePlus size={18} /> Dalla galleria</PhotoButton></div>
+      {err && <div className="card peach sm" role="alert">{err}</div>}
+      {!ai && <><AiHint />{img && <p className="muted sm">Senza AI non posso leggere la foto, ma puoi indicarmi tu cosa vedi:</p>}</>}
+      <section className="col g8"><h2>Hai in casa</h2>
+        <input className="input" placeholder="Aggiungi: zucchine, uova…" aria-label="Aggiungi un alimento" value={q} onChange={(e) => setQ(e.target.value)} />
+        {search.length > 0 && <div className="row g6 wrap">{search.map((i) => <button key={i.id} className="chip" onClick={() => { flip(i.id); setQ(''); }}>+ {i.name}</button>)}</div>}
+        <div className="row g6 wrap">{[...have].map((id) => <button key={id} className="chip on" onClick={() => flip(id)} aria-label={`Togli ${ingById(id, s)?.name}`}>{ingById(id, s)?.name} ✕</button>)}{found.filter((f) => !f.id).map((f) => <span className="chip" key={f.name} style={{ opacity: 0.6 }}>{f.name}</span>)}{!have.size && <span className="muted sm">Ancora niente. Scatta una foto o scrivi qui sopra.</span>}</div>
+        {toAdd.length > 0 && <button className="link" onClick={() => { for (const id of toAdd) { const i = ingById(id, s)!; addLot(id, i.pack, opened.has(id)); } toast('Dispensa aggiornata: correggi le quantità se serve'); }}><Tick on /> Salva {toAdd.length} in dispensa</button>}
+      </section>
+      {ideas.length > 0 && <section className="col g8"><h2>Potresti fare</h2><div className="card list" style={{ padding: 4 }}>{ideas.map(({ r, ok, miss }) => <button className="meal" key={r.id} onClick={() => go({ t: 'recipe', id: r.id })}><Photo r={r} className="thumb" /><span className="grow"><h3>{r.name}</h3><span className="green xs b">Hai {ok.length} ingredienti su {ok.length + miss.length}</span><br /><span className="muted xs">{miss.length ? `Mancano: ${miss.map((x) => ingById(x.id, s)?.name.toLowerCase()).join(', ')}` : 'Hai già tutto! 🎉'}</span></span></button>)}</div></section>}
+    </Full>
+  );
+}

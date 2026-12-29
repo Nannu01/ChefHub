@@ -1,0 +1,8 @@
+{
+  "appId": "it.chefhub.app",
+  "appName": "ChefHub",
+  "webDir": "dist",
+  "backgroundColor": "#FDF6E3",
+  "android": { "allowMixedContent": true },
+  "plugins": { "SplashScreen": { "launchShowDuration": 400, "backgroundColor": "#12372A" } }
+}
