@@ -1,0 +1,375 @@
+Fagioli rossi e riso alla cajun|us|C|40||ka|w517
+fagioli_rossi 220, salsiccia 60, sedano 50, cipolle 60, peperoni 60, alloro 0.3, timo 0.5, paprika_aff 1, salsa_piccante 3, dado 2, basmati 50, o5
+Rosola la salsiccia a rondelle nell'olio, poi cipolla, sedano e peperone per 8 minuti. / Unisci fagioli scolati, erbe, paprika e 250 ml di brodo. / Cuoci 20 minuti schiacciando una parte dei fagioli. / [basmati] / Finisci con la salsa piccante e servi sul riso.
+
+Jambalaya di tacchino e funghi|us|PC|45|||w1757
+riso_insalate 80, fesa_tacchino 130, pelati 130, sedano 50, funghi 60, cipolle 50, timo 0.5, cumino 0.5, paprika 1, peperoncino 0.2, alloro 0.2, dado 3, burro 5, o7
+Rosola sedano, cipolla e funghi in burro e olio per 7 minuti con le spezie. / Unisci il tacchino a pezzetti e cuoci 4 minuti. / Aggiungi riso, pelati e 200 ml di brodo, copri e cuoci 20 minuti. / Fai riposare 5 minuti e sgrana con una forchetta.
+
+Jambalaya di gamberi e pollo|us|PC|45||c|p124
+riso_insalate 75, petto_pollo 80, gamberi 80, salame_piccante 20, cipolle 50, peperoni 50, sedano 40, pomodori 60, passata 50, worcester 5, timo 0.5, paprika_aff 1, dado 3, o6
+Rosola salame e pollo a pezzetti nell'olio, poi cipolla, peperone e sedano. / Unisci spezie, pomodori, passata, Worcester e riso e mescola 2 minuti. / Versa 250 ml di brodo, copri e cuoci 18 minuti. / Aggiungi i gamberi, copri altri 4 minuti e servi.
+
+Gumbo di pollo e salsiccia|us|C|75||ck|w646
+petto_pollo 100, salsiccia 60, farina 12, o12, peperoni 60, cipolle 60, sedano 50, dado 4, peperoncino 0.2, timo 0.5, alloro 0.2, basmati 45, cipollotti 12
+Rosola pollo e salsiccia a pezzi e mettili da parte. / Cuoci farina e olio a fuoco dolce mescolando sempre per 12 minuti, finché il colore è nocciola scuro. / Unisci cipolla, peperone e sedano, poi 450 ml di brodo poco per volta, spezie e carne e cuoci 35 minuti. / [basmati] / Servi con cipollotto.
+
+Gumbo di gamberi alla birra|us|C|60||x|p337
+gamberi 150, salsiccia 40, farina 12, o12, cipolle 60, peperoni 50, sedano 40, birra 60, worcester 4, aglio 0.4, timo 0.5, paprika 1, dado 4, basmati 50
+Cuoci farina e olio a fuoco dolce mescolando per 12 minuti, finché sono color nocciola. / Unisci le verdure tritate e l'aglio e cuoci 6 minuti. / Versa birra e 400 ml di brodo, aggiungi salsiccia rosolata e spezie e cuoci 25 minuti. / Unisci i gamberi per 3 minuti. / [basmati] / Servi insieme.
+
+Sloppy joe|us|PC|25||bk|w3199
+macinato_manzo 120, panini_burger 75, ketchup 20, salsa_bbq 18, cipolle 40, peperoni 50, aglio_polv 0.5, paprika 1, cavolo_cappuccio 80, yogurt_greco 25, limoni 0.1, o3
+Rosola carne, cipolla e peperone nell'olio per 8 minuti. / Unisci ketchup, salsa barbecue, spezie e due cucchiai d'acqua e cuoci 8 minuti. / Condisci il cavolo a striscioline con yogurt e limone. / Farcisci i panini tostati e servi con l'insalata.
+
+Philly cheesesteak|us|P|20||ck|w2657
+fettine_manzo 130, baguette 100, cipolle 60, peperoni 60, sottilette 35, o9, sp
+Rosola cipolla e peperone affettati nell'olio per 9 minuti e spostali di lato. / Cuoci la carne a striscioline sottilissime a fuoco vivo per 2 minuti e salala. / Mescola tutto e copri con il formaggio finché fonde. / Farcisci la baguette scaldata.
+
+Chicken parmesan con spaghetti|us|C|45|f|cb|w677
+petto_pollo 130, farina 8, uova 0.5, pangrattato 18, parmigiano 10, mozzarella 40, passata 130, spaghetti 45, basilico 3, origano 0.3, o10, sp
+[F200] / Batti il pollo, passalo in farina, uovo e pangrattato mescolato al parmigiano e rosolalo nell'olio 3 minuti per lato. / Scalda la passata con origano, sale e pepe per 8 minuti. / Copri il pollo con salsa e mozzarella e inforna 12 minuti. / Servi con gli spaghetti conditi con il resto della salsa e basilico.
+
+Caesar salad con pollo|us|P|25||c|w514
+petto_pollo 130, lattuga 130, pane 60, uova 1, parmigiano 15, acciughe 4, yogurt_greco 30, worcester 3, limoni 0.3, senape 3, aglio 0.3, o13, pepe 0.2
+Cuoci il pollo unto su piastra 6 minuti per lato e l'uovo in acqua per 7 minuti. / Tosta il pane a cubetti in padella con un cucchiaio d'olio e l'aglio. / Frulla o schiaccia acciughe, yogurt, Worcester, limone, senape e olio. / Condisci la lattuga e completa con pollo, uovo, crostini e parmigiano.
+
+Pulled pork veloce con coleslaw|us|C|110||a|w864
+spezzatino_maiale 150, salsa_bbq 25, paprika_aff 1, dado 1, panini_burger 70, cavolo_cappuccio 100, carote 40, cipolla_rossa 15, maionese 10, aceto_mele 6, o3
+Rosola la carne nell'olio con la paprika, copri a filo di brodo e cuoci coperto a fuoco dolcissimo per 1 ora e 30. / Condisci cavolo, carote e cipolla a striscioline con maionese e aceto. / Sfilaccia la carne e mescolala con la salsa barbecue e poco fondo. / Farcisci i panini e servi con il coleslaw.
+
+Mac and cheese al forno|us|C|45|f|ckb|w1986
+penne 70, cheddar 45, latte 130, burro 10, farina 9, senape 3, cipolla_rossa 20, paprika 0.5, panko 8, broccoli 120, pepe 0.2, s1
+Lessa la pasta un paio di minuti in meno, con i broccoli a cimette. / Rosola la cipolla nel burro, unisci farina e latte e addensa con senape e paprika. / Fuori dal fuoco aggiungi quasi tutto il formaggio. / [F200] / Mescola con pasta e broccoli, copri con panko e formaggio e cuoci 18 minuti.
+
+Pasta al formaggio in pentola|us|PC|20||kb|w3394
+penne 80, cheddar 35, panna 25, latte 60, burro 5, farina 4, uova 0.3, piselli 80, sp
+[pasta] / Sciogli burro e farina, unisci latte e panna e addensa. / Fuori dal fuoco aggiungi il formaggio e il tuorlo mescolando in fretta. / Unisci pasta e piselli lessati, aggiusta con acqua di cottura e servi.
+
+Fettuccine Alfredo con pollo|us|PC|30||ck|w644
+tagliatelle 70, petto_pollo 110, panna 40, parmigiano 18, scalogno 20, farina 3, latte 50, timo 0.3, prezzemolo 3, aglio 0.3, o5, sp
+Rosola il pollo a striscioline con lo scalogno nell'olio per 7 minuti. / Unisci aglio, farina e timo, poi latte e panna, e addensa 3 minuti. / [pasta] / Mescola pasta, salsa e parmigiano con un po' di acqua di cottura e finisci con prezzemolo.
+
+Spaghetti con polpette giganti|us|C|50||cb|w3281
+spaghetti 70, macinato_misto 100, pangrattato 12, parmigiano 8, uova 0.3, aglio 0.4, prezzemolo 4, passata 160, cipolle 40, origano 0.3, o7, s2
+Impasta carne, pangrattato, parmigiano, uovo, prezzemolo, metà aglio e sale e forma tre polpette per porzione. / Rosolale nell'olio e toglile. / Nello stesso tegame cuoci cipolla e aglio, unisci passata e origano, rimetti le polpette e cuoci 25 minuti. / [pasta] / Condisci e servi con le polpette sopra.
+
+Corn chowder|us|PC|35||k|w882
+mais 150, patate 150, cipolle 50, sedano 40, latte 150, panna 20, burro 7, dado 3, timo 0.3, bacon 20, pane 35, pepe 0.2
+Rosola il bacon nel burro e tienilo da parte; appassisci cipolla e sedano nel fondo. / Unisci patate a cubetti, mais, timo e 250 ml di brodo e cuoci 15 minuti. / Schiacciane una parte, versa latte e panna e scalda. / Servi con bacon e pane.
+
+New England fish chowder|us|PC|40||ck|w2261
+merluzzo 140, patate 180, cipolle 70, bacon 25, farina 6, latte 160, dado 3, timo 0.3, cracker 20, prezzemolo 3, burro 4, pepe 0.2
+Rosola il bacon nel burro, poi le cipolle affettate. / Spolvera di farina, unisci patate a cubetti e 250 ml di brodo e cuoci 14 minuti. / Aggiungi il pesce a pezzi e il latte e cuoci 7 minuti senza far bollire. / Servi con prezzemolo e cracker sbriciolati.
+
+Clam chowder|us|PC|40||c|p27
+vongole 300, patate 180, bacon 25, cipolle 60, aglio 0.4, farina 8, latte 140, panna 30, dado 1, burro 5, pane 40, pepe 0.2
+Apri le vongole spurgate in una pentola coperta, sgusciale e filtra il liquido. / Rosola bacon, cipolla e aglio nel burro e spolvera di farina. / Unisci patate a cubetti, il liquido delle vongole e 200 ml di brodo e cuoci 15 minuti. / Versa latte e panna, aggiungi le vongole, scalda e servi con il pane.
+
+Manhattan clam chowder|us|PC|40|||w2030
+vongole 300, patate 160, pelati 170, bacon 20, cipolle 50, carote 40, sedano 40, timo 0.5, dado 1, pane 55, o6, pepe 0.2
+Apri le vongole spurgate in una pentola coperta, sgusciale e filtra il liquido. / Rosola bacon, cipolla, carota e sedano nell'olio per 8 minuti. / Unisci patate, pelati, timo, liquido delle vongole e 200 ml d'acqua e cuoci 18 minuti. / Aggiungi le vongole, scalda e servi con il pane.
+
+Meatloaf glassato con purè|us|C|75|f|kba|p246
+macinato_manzo 125, pane 15, uova 0.3, latte 50, cipolle 30, ketchup 18, senape 4, zucchero_canna 2, patate 200, burro 7, fagiolini 80, worcester 3, sp
+[F180] / Impasta carne, pane ammollato in parte del latte, uovo, cipolla tritata, sale e pepe e forma un polpettone. / Copri con ketchup, senape, Worcester e zucchero mescolati e cuoci 50 minuti. / Prepara il purè con patate, latte e burro e lessa i fagiolini. / Fai riposare la carne 10 minuti prima di affettarla.
+
+Alette di pollo buffalo|us|C|50|f|c|w471
+ali_pollo 230, burro 8, salsa_piccante 10, concentrato 5, soia 4, sedano 80, carote 60, gorgonzola 15, yogurt_greco 40, patate 160, o4
+[F220] / Asciuga le alette, ungile e cuocile in teglia con le patate a spicchi per 40 minuti, girando a metà. / Sciogli il burro con salsa piccante, concentrato e soia. / Mescola gorgonzola e yogurt. / Passa le alette nella salsa e servi con sedano, carote e salsa al formaggio.
+
+Pollo al miele e aglio con broccoli|us|PC|30||b|w1609
+petto_pollo 150, miele 12, aglio 1, soia 6, broccoli 150, riso_int 65, o9, paprika 0.5, pepe 0.2
+[riso] / Rosola il pollo a cubetti nell'olio con paprika e pepe per 7 minuti. / Unisci aglio, miele e soia e lucida 2 minuti. / Cuoci i broccoli a cimette al vapore 6 minuti e servi insieme.
+
+Picadillo cubano|cu|C|35||c|w966
+macinato_manzo 120, peperoni 60, cipolle 50, aglio 0.5, passata 100, uvetta 10, olive_verdi 20, cumino 1, origano 0.5, aceto 4, basmati 70, o5, s1
+Rosola la carne in metà olio e scolala dal grasso. / Cuoci cipolla, peperone e aglio nell'olio rimasto per 7 minuti con le spezie. / Unisci carne, passata, uvetta, olive e aceto e cuoci 14 minuti. / [basmati] / Servi insieme.
+
+Ropa vieja|cu|C|120||ca|w2989
+spezzatino_manzo 170, peperoni 110, cipolle 70, aglio 0.6, passata 110, vino_rosso 40, alloro 0.2, cumino 0.5, dado 2, basmati 65, o8
+Copri la carne con acqua e brodo e cuocila 90 minuti, finché si sfilaccia, tenendo un po' di fondo. / Rosola cipolla, peperoni a strisce e aglio nell'olio per 9 minuti. / Unisci carne sfilacciata, passata, vino, cumino, alloro e un mestolo di fondo e cuoci 18 minuti. / [basmati] / Servi insieme.
+
+Panino cubano alla piastra|cu|P|20||c|w968
+ciabatta 95, prosciutto_cotto 50, lonza 60, emmental 25, cetriolini 25, senape 6, burro 7, insalata 50
+Rosola la lonza a fettine sottili 2 minuti per lato. / Apri il pane, spalmalo di senape e farciscilo con carne, prosciutto, formaggio e cetriolini. / Imburra l'esterno e tosta in padella 4 minuti per lato, premendo con un peso. / Servi con l'insalata.
+
+Jerk chicken con riso e fagioli|jm|C|45|f|c|w1751
+cosce_pollo 170, senape 5, timo 1, cannella 0.3, noce_moscata 0.2, zenzero_polv 0.5, peperoncino 0.5, limoni 0.4, basmati 50, fagioli_rossi 60, latte_cocco 30, o5, sp
+Massaggia il pollo con senape, tutte le spezie, scorza e succo di limone, sale e pepe. / [F210] / Ungi e cuoci il pollo 35 minuti, finché è ben scuro ai bordi. / Cuoci il riso con latte di cocco, fagioli e acqua pari a una volta e mezza il suo volume, coperto, per 13 minuti. / Servi insieme.
+
+Pollo al curry giamaicano|jm|C|55||a|w1750
+cosce_pollo 160, curry 5, lime 0.4, cipolle 70, cipollotti 20, peperoncino_fresco 5, patate 160, timo 0.5, dado 2, basmati 35, o8
+Condisci il pollo con lime, metà curry, cipollotto e peperoncino. / Rosola la cipolla nell'olio con il resto del curry, poi il pollo. / Aggiungi patate a pezzi, timo e 250 ml di brodo, copri e cuoci 32 minuti. / [basmati] / Servi insieme.
+
+Rice and peas con pesce al timo|jm|PC|40||x|w2916
+riso_int 60, fagioli_rossi 90, latte_cocco 80, merluzzo 140, timo 0.7, lime 0.5, cipollotti 15, aglio 0.4, peperoncino_fresco 3, o6, s2
+Cuoci il riso con latte di cocco, fagioli, metà timo, cipollotto, sale e due volumi d'acqua, coperto, per circa 30 minuti. / Condisci il pesce con lime, aglio, peperoncino e timo. / Rosolalo nell'olio 3-4 minuti per lato. / Servi insieme.
+
+Lomo saltado|pe|C|30||c|w1966
+bistecca 130, cipolla_rossa 70, pomodori 110, patatine 130, soia 11, aceto 6, vino_rosso 15, aglio 0.5, peperoncino_fresco 4, coriandolo 4, basmati 35, o6
+Cuoci le patatine in forno o friggitrice ad aria come da confezione. / [basmati] / Scotta la carne a strisce nell'olio a fuoco vivissimo per 2 minuti e toglila. / Salta cipolla a spicchi, aglio e peperoncino 2 minuti, poi pomodori, vino, soia e aceto. / Rimetti la carne, unisci patatine e coriandolo e servi con il riso.
+
+Arroz chaufa|pe|PC|25||c|p331
+basmati 80, petto_pollo 100, uova 1.5, cipollotti 25, peperoni 60, soia 11, zenzero 3, olio_sesamo 3, o8
+Cuoci il riso e raffreddalo. / Rosola il pollo a pezzetti nell'olio e toglilo; strapazza le uova. / Salta peperone, zenzero e bianco del cipollotto per 3 minuti. / Unisci tutto con riso, soia e olio di sesamo e salta 3 minuti.
+
+Ají de gallina|pe|C|45|r|k|w39
+petto_pollo 130, pane 35, latte 110, noci 12, parmigiano 8, cipolle 60, aglio 0.6, peperoni 60, peperoncino 0.3, dado 2, patate 130, uova 0.5, olive 10, o7, basmati 20
+Lessa il pollo in brodo per 13 minuti e sfilaccialo, tenendo il liquido. / Rosola cipolla, aglio, peperone e peperoncino nell'olio per 9 minuti. / Frulla con pane bagnato nel latte, noci e parmigiano, allungando con il brodo. / Scalda la salsa con il pollo. / [basmati] / Servi con patate lesse, riso, uovo sodo e olive.
+
+Causa di patate con pollo|pe|P|45||xa|w580
+patate 260, petto_pollo 90, maionese 12, yogurt_greco 30, lime 0.5, uova 0.5, olive 12, avocado 45, cipolla_rossa 12, lattuga 30, peperoncino 0.2, o6, s2
+Lessa le patate, schiacciale e condiscile con olio, lime, peperoncino e sale; fai raffreddare. / Lessa il pollo 12 minuti, sfilaccialo e mescolalo con maionese, yogurt e cipolla. / In uno stampino alterna patate, avocado, pollo e altre patate. / Sforma sulla lattuga e completa con uovo e olive.
+
+Papas a la huancaína|pe|P|35|r|x|w1638
+patate 260, primo_sale 60, latte 60, cracker 12, peperoni 50, peperoncino 0.2, aglio 0.3, senape 3, uova 1, olive 12, lattuga 40, o9, s1
+Lessa le patate con la buccia, sbucciale e affettale. / Rassoda l'uovo per 9 minuti. / Frulla formaggio, latte, cracker, peperone, peperoncino, aglio, senape e olio fino a una crema. / Disponi le patate sulla lattuga, copri con la salsa e completa con uovo e olive.
+
+Tacu tacu con uovo e banana|pe|PC|25||x
+riso_insalate 60, fagioli_borlotti 160, uova 1, banane 60, cipolla_rossa 40, aglio 0.5, cumino 0.5, peperoncino 0.2, lime 0.4, coriandolo 3, o12, s1
+Cuoci il riso al dente e scolalo. / Rosola aglio, metà cipolla e spezie nell'olio, unisci i fagioli schiacciati e il riso. / Compatta un disco in padella e cuocilo 6 minuti per lato, finché fa la crosta. / Servi con uovo e banana rosolati e il resto della cipolla condito con lime e coriandolo.
+
+Feijoada semplice|br|C|70||cka|w425
+fagioli_neri 200, costine 70, salsiccia 40, bacon 12, cipolle 60, aglio 0.8, alloro 0.4, arance 80, cavolo_nero 60, basmati 50, prezzemolo 3, s1
+Rosola costine, salsiccia e bacon a pezzi nel loro grasso e unisci cipolla e aglio. / Aggiungi acqua a coprire e alloro e cuoci 40 minuti. / Unisci i fagioli e cuoci 15 minuti, schiacciandone una parte. / [basmati] / Salta il cavolo a striscioline e servi tutto con fette d'arancia.
+
+Moqueca di pesce|br|C|35||c|w2206
+merluzzo 170, peperoni 90, pomodori 100, cipolle 60, latte_cocco 80, limoni 0.5, aglio 0.4, coriandolo 5, paprika 1, basmati 65, o8, sp
+Marina il pesce a pezzi con limone, aglio, sale e pepe. / In un tegame largo fai strati di cipolla, peperoni, pomodori e pesce, con olio e paprika. / Versa il latte di cocco, copri e cuoci 18 minuti senza mescolare. / [basmati] / Servi con coriandolo.
+
+Bobó di gamberi con patate dolci|br|C|35|r|x|w426
+gamberi 170, patate_dolci 150, patate 80, latte_cocco 90, cipolle 50, aglio 0.4, pomodori 90, coriandolo 5, basmati 40, o7, s2, peperoncino 0.2
+Lessa patate e patate dolci a pezzi per 14 minuti e frullale con il latte di cocco. / Rosola cipolla e aglio nell'olio, unisci pomodori e peperoncino e cuoci 8 minuti. / Aggiungi i gamberi per 3 minuti, poi la crema e il coriandolo. / [basmati] / Servi insieme.
+
+Bistecca con chimichurri e patate|ar|C|35|f|c|w719
+bistecca 160, patate 240, prezzemolo 12, origano 0.5, aglio 0.7, peperoncino 0.2, aceto 7, paprika 0.5, pomodori 100, o18, s2
+[F210] / Cuoci le patate a spicchi con un terzo dell'olio per 35 minuti. / Trita prezzemolo e aglio e mescolali con origano, peperoncino, paprika, aceto e il resto dell'olio. / Cuoci la bistecca su piastra rovente 3 minuti per lato e lasciala riposare. / Servi con salsa, patate e pomodori.
+
+Asado al forno con insalata mista|ar|C|120|f|a|p100
+costine 210, patate 220, insalata 60, pomodori 100, cipolla_rossa 20, aceto 5, origano 0.5, o7, s3
+[F190] / Porta la carne a temperatura ambiente, asciugala e salala bene. / Cuocila su una griglia sopra la teglia per 1 ora e 20 minuti, girandola a metà; aggiungi le patate negli ultimi 45 minuti. / Fai riposare 10 minuti. / Servi con insalata, pomodori e cipolla conditi con olio, aceto e origano.
+
+Empanadas di manzo al forno|ar|PC|50|f|ca
+brisee 75, macinato_manzo 90, cipolle 60, olive_verdi 15, uova 0.7, cumino 1, paprika 1, uvetta 5, insalata 60, o4, sp
+Rassoda mezzo uovo per porzione. / Rosola cipolla e carne nell'olio con spezie, olive e uvetta per 9 minuti e fai raffreddare. / [F200] / Ritaglia dischi di pasta, farciscili con carne e uovo, chiudili e spennellali con uovo sbattuto. / Cuoci 22 minuti e servi con l'insalata.
+
+Milanesa a caballo|ar|C|30||bk
+fettine_manzo 130, uova 1.5, pangrattato 22, prezzemolo 3, aglio 0.3, patatine 100, insalata 60, limoni 0.2, olio_semi 10, sp
+Cuoci le patatine in forno o friggitrice ad aria come da confezione. / Passa la carne in uovo sbattuto con aglio, prezzemolo, sale e pepe e poi nel pangrattato. / Friggila nell'olio caldo 2-3 minuti per lato. / Servi con uovo al tegamino, insalata e limone.
+
+Arepas con pollo e avocado|ve|PC|35||c|p43
+polenta 70, petto_pollo 120, avocado 60, maionese 6, lime 0.4, coriandolo 4, fagioli_neri 60, o7, s2
+Prepara la polenta istantanea densa con due volumi e mezzo d'acqua salata, falla intiepidire e forma dei dischi. / Rosolali nell'olio 6 minuti per lato, finché fanno la crosta. / Lessa il pollo 12 minuti, sfilaccialo e mescolalo con avocado schiacciato, maionese, lime e coriandolo. / Farcisci e servi con i fagioli.
+
+Arepas al formaggio con uova|co|BP|30||k|w898
+polenta 50, primo_sale 40, uova 1.5, latte 40, burro 6, pomodori 60, s1
+Cuoci la polenta istantanea densa con acqua, latte e sale, unisci metà formaggio e fai intiepidire. / Forma dei dischi e rosolali nel burro 5 minuti per lato. / Strapazza le uova con il pomodoro a dadini. / Servi con il resto del formaggio.
+
+Pabellón criollo|ve|C|45||c|w2534
+bistecca 120, fagioli_neri 130, basmati 45, banane 60, pelati 100, cipolle 50, aglio 0.5, cumino 0.7, coriandolo 3, o10, s2
+Cuoci la bistecca intera in padella e tagliala a striscioline sottili. / Rosola cipolla e aglio in metà olio, unisci pelati, cumino e carne e cuoci 18 minuti. / Scalda i fagioli con poca acqua e sale. / [basmati] / Dora la banana a fette nell'olio rimasto e servi tutto vicino con il coriandolo.
+
+Chivito uruguaiano|uy|P|20||k|w741
+bistecca 110, ciabatta 90, uova 1, prosciutto_cotto 25, mozzarella 30, peperoni 40, lattuga 25, pomodori 50, maionese 7, o5, sp
+Rosola i peperoni a strisce nell'olio per 6 minuti e toglili. / Cuoci la bistecca sottile 1-2 minuti per lato e l'uovo al tegamino. / Copri la carne con prosciutto e mozzarella finché fonde. / Farcisci il pane con tutto e servi subito.
+
+Ajiaco colombiano|co|C|60||kc|w2750
+petto_pollo 130, patate 230, mais 70, carote 40, cipollotti 20, aglio 0.4, capperi 6, panna 20, avocado 50, coriandolo 4, timo 0.3, dado 4, cumino 0.3
+Cuoci il pollo in 700 ml di brodo con cipollotto, carota, aglio, timo e cumino per 18 minuti; toglilo e sfilaccialo. / Aggiungi le patate, metà a fette sottili e metà a cubi, e cuoci 25 minuti: quelle sottili addensano la zuppa. / Unisci mais e pollo e cuoci 5 minuti. / Servi con capperi, panna, avocado e coriandolo.
+
+Fagioli antioqueños con banana|co|C|40||a|w1304
+fagioli_rossi 230, pancetta 25, pomodori 80, cipollotti 25, cumino 1, banane 60, carote 50, dado 2, riso_int 40, avocado 30, coriandolo 3, o4
+Rosola pancetta, cipollotto e cumino nell'olio, poi i pomodori. / Unisci fagioli, carota a dadini, banana a tocchetti e 250 ml di brodo. / Cuoci 20 minuti finché la salsa è cremosa. / [riso] / Servi con avocado e coriandolo.
+
+Spaghetti alla dominicana|do|PC|30||b|p317
+spaghetti 85, salame 25, cipolle 50, peperoni 50, aglio 0.4, passata 110, concentrato 6, latte 30, olive_verdi 15, burro 5, origano 0.3, o5, zucchero 1
+Rosola cipolla, peperone, aglio e salame a dadini nell'olio per 7 minuti. / Unisci concentrato, passata, origano, zucchero e olive e cuoci 10 minuti. / [pasta] / Aggiungi latte, burro e pasta con un po' di acqua di cottura e lega un minuto.
+
+Locrio di pollo|do|C|45|||w1964
+cosce_pollo 150, riso_insalate 80, peperoni 60, cipolle 50, concentrato 12, olive_verdi 15, aglio 0.5, origano 0.5, lime 0.4, dado 3, coriandolo 4, o8
+Condisci il pollo con lime, aglio e origano e rosolalo nell'olio finché è ben colorito. / Unisci cipolla, peperone, olive e concentrato e cuoci 5 minuti. / Aggiungi il riso e due volumi di brodo e fai bollire finché l'acqua scende al livello del riso. / Copri e cuoci 15 minuti a fuoco minimo. Completa con coriandolo.
+
+Riso portoricano con ceci e maiale|pr|C|50||c|w131
+riso_insalate 75, ceci 80, spezzatino_maiale 90, peperoni 60, pomodori 60, cipolle 40, aglio 0.8, coriandolo 6, olive_verdi 12, concentrato 6, curcuma 0.3, dado 3, o8
+Trita peperone, cipolla, aglio, pomodoro e coriandolo: è il sofrito. / Rosola la carne a pezzettini nell'olio per 10 minuti e unisci il sofrito per altri 6. / Aggiungi concentrato, curcuma, olive, ceci e riso. / Versa due volumi di brodo, copri e cuoci 20 minuti, poi fai riposare.
+
+Poutine con pollo|ca|C|35||k|w2795
+patatine 200, mozzarella 50, petto_pollo 80, farina 6, burro 6, dado 3, worcester 3, cipolle 30, pepe 0.2, insalata 60, o4
+Cuoci le patatine in forno o friggitrice ad aria come da confezione. / Rosola il pollo a striscioline nell'olio. / Cuoci la cipolla nel burro, unisci farina, 180 ml di brodo e Worcester e addensa. / Copri le patatine calde con mozzarella ben asciutta a pezzetti, pollo e salsa bollente e servi con l'insalata.
+
+Pâté chinois|ca|C|55|f|kba|p261
+macinato_manzo 110, mais 110, patate 230, cipolle 50, latte 40, burro 8, worcester 3, timo 0.3, o3, sp
+Rosola cipolla e carne nell'olio con timo, Worcester, sale e pepe. / Prepara un purè con patate, latte e burro. / [F190] / In pirofila fai tre strati: carne, mais e purè. / Cuoci 25 minuti, finché è dorato.
+
+Merluzzo in zuppa di Terranova|ca|PC|45||k|p115
+merluzzo 150, bacon 25, cipolle 80, patate 200, carote 60, latte 120, timo 0.3, prezzemolo 4, dado 2, pane 40, pepe 0.2
+Rosola il bacon finché è croccante e toglilo, lasciando un cucchiaio di grasso. / Cuoci le cipolle nel fondo, unisci patate, carote, timo e 300 ml di brodo e cuoci 14 minuti. / Aggiungi il pesce e cuoci 7 minuti, poi il latte. / Servi con bacon, prezzemolo e pane.
+
+Fagiolini in casseruola con funghi|us|C|40|f|k|w1445
+fagiolini 220, funghi 110, latte 120, farina 8, burro 10, cipolle 60, panko 12, soia 4, petto_pollo 110, o5, pepe 0.2
+Lessa i fagiolini 7 minuti. / Rosola le cipolle nell'olio finché sono brune e mescolale con il panko. / Cuoci funghi e pollo a pezzetti nel burro, unisci farina, latte, soia e pepe e addensa. / [F200] / Mescola con i fagiolini in pirofila, copri con cipolle e panko e cuoci 15 minuti.
+
+Gamberi alla creola|us|PC|35||c|p76
+gamberi 170, pelati 170, peperoni 80, sedano 60, cipolle 60, aglio 0.4, timo 0.5, curry 0.5, salsa_piccante 4, uvetta 8, mandorle 8, basmati 65, prezzemolo 3, o7, s1
+Rosola cipolla, sedano e peperone nell'olio per 8 minuti con aglio e timo. / Unisci pelati, curry, uvetta e salsa piccante e cuoci 15 minuti. / Aggiungi i gamberi per 3 minuti. / [basmati] / Servi con mandorle e prezzemolo.
+
+Shrimp and grits con polenta|us|C|30||ck|w1975
+gamberi 160, polenta 55, bacon 25, cheddar 15, panna 25, cipolle 30, aglio 0.5, paprika 1, lime 0.3, cipollotti 15, burro 4, dado 1, pepe 0.2
+Cuoci la polenta morbida con cinque volumi d'acqua e unisci burro e formaggio. / Rosola il bacon e toglilo; nel fondo cuoci cipolla e aglio. / Aggiungi i gamberi con la paprika per 2 minuti, poi panna e un goccio di brodo. / Finisci con lime e servi sulla polenta con bacon e cipollotto.
+
+Loco moco hawaiano|us|C|30||k|w1963
+hamburger_manzo 120, uova 1, basmati 70, cipolle 50, funghi 60, farina 4, soia 6, worcester 3, dado 1, cipollotti 10, o4
+[basmati] / Cuoci l'hamburger in padella 4 minuti per lato e toglilo. / Nel fondo rosola cipolla e funghi con l'olio, unisci farina, soia, Worcester e 150 ml di brodo e addensa. / Servi riso, hamburger, uovo al tegamino e salsa con cipollotto.
+
+Poke bowl di tonno e mango|us|P|25||c
+riso_sushi 70, tonno_fresco 110, mango 80, avocado 50, cetrioli 70, edamame 40, soia 10, olio_sesamo 4, sesamo 3, lime 0.3, cipollotti 10
+[riso] / Usa solo tonno venduto per il consumo a crudo; altrimenti scottalo un minuto per lato in padella rovente. / Taglialo a cubetti e condiscilo con soia, olio di sesamo e lime. / Componi la ciotola con riso tiepido, tonno, mango, avocado, cetriolo ed edamame. / Completa con sesamo e cipollotto.
+
+Insalata Waldorf con pollo|us|P|20||c|w3780
+petto_pollo 120, mele 130, sedano 60, noci 15, uva 60, lattuga 50, yogurt_greco 50, maionese 8, limoni 0.3, pane 50, o3, s1
+Cuoci il pollo unto su piastra 6 minuti per lato. / Taglia mela e sedano a cubetti e bagnali con il limone. / Mescola yogurt e maionese e condisci frutta, sedano e noci. / Servi sulla lattuga con il pollo a fette e il pane.
+
+Cornbread salad del sud-ovest|us|P|30|f|x|p203
+polenta 40, farina 15, uova 0.4, latte 40, lievito 1, fagioli_neri 100, lattuga 70, pomodori 110, cheddar 15, bacon 18, yogurt_greco 40, cipollotti 12, o7, s1
+[F200] / Mescola polenta istantanea, farina, lievito, uovo, latte e metà olio, versa in uno stampo basso e cuoci 16 minuti. / Rosola il bacon finché è croccante. / Taglia il pane di mais a cubetti. / Componi con lattuga, fagioli, pomodori, formaggio, bacon e cipollotto e condisci con yogurt e olio.
+
+Nashville hot chicken burger|us|C|35||x|p282
+petto_pollo 130, panini_burger 75, kefir 60, farina 18, maizena 4, paprika 2, peperoncino 0.4, aglio_polv 0.5, miele 4, cetriolini 25, cavolo_cappuccio 60, maionese 7, olio_semi 10, s1
+Marina il pollo battuto nel kefir con sale e metà spezie per 15 minuti. / Passalo in farina e maizena e friggilo nell'olio caldo 4 minuti per lato. / Scalda un cucchiaio del suo olio con miele, paprika e peperoncino e spennella il pollo. / Servi nel panino con cavolo, maionese e cetriolini.
+
+Cheeseburger classico con insalata|us|C|20||cb|w1519
+hamburger_manzo 130, panini_burger 75, cheddar 20, lattuga 40, pomodori 80, cipolla_rossa 15, ketchup 10, senape 3, cetriolini 15, o5, sp
+Porta la carne a temperatura ambiente, salala e pepala solo all'ultimo. / Cuocila in padella rovente 3-4 minuti per lato e copri con il formaggio nell'ultimo minuto. / Tosta il pane. / Componi il burger con salse, cetriolini e verdure e servi il resto dell'insalata condito.
+
+Burger ai funghi e avena|us|C|30|||w1520
+macinato_manzo 100, avena 12, uova 0.3, funghi 70, cipolle 40, senape 4, worcester 3, salsa_bbq 12, panini_burger 75, valeriana 40, emmental 15, burro 4, sp
+Rosola funghi e cipolla nel burro per 8 minuti. / Impasta carne, avena, uovo, senape, Worcester, sale e pepe e forma il burger. / Cuocilo in padella 5 minuti per lato, aggiungi il formaggio e spennella di salsa barbecue. / Servi nel pane tostato con funghi, cipolla e valeriana.
+
+Burger piccante al bacon|us|C|25||k|w1216
+hamburger_manzo 120, panini_burger 75, bacon 20, cheddar 15, maionese 8, salsa_piccante 5, lattuga 30, pomodori 70, cipolla_rossa 15, pepe 0.2, sale 1
+Rosola il bacon finché è croccante. / Cuoci l'hamburger nel suo grasso 4 minuti per lato, sala e copri con il formaggio. / Mescola maionese e salsa piccante. / Farcisci i panini tostati con salsa, carne, bacon e verdure.
+
+Burger cajun con peperoni|us|C|25|||w516
+macinato_manzo 125, panini_burger 75, paprika_aff 1, aglio_polv 0.5, timo 0.3, peperoncino 0.2, peperoni 90, emmental 15, yogurt_greco 30, maionese 5, insalata 40, o4, s1
+Mescola yogurt e maionese con un terzo delle spezie. / Impasta la carne con il resto delle spezie e il sale e forma il burger. / Rosola i peperoni nell'olio e poi cuoci la carne 4 minuti per lato con il formaggio sopra. / Servi nel pane con peperoni, salsa e insalata.
+
+Tetrazzini di pollo in una pentola|us|C|30||kb|p94
+tagliatelle 70, petto_pollo 100, funghi 90, peperoni 50, piselli 40, latte 150, farina 8, burro 9, formaggio_fresco 20, worcester 4, prezzemolo 3, cipolle 30, sp
+Rosola cipolla, funghi, peperone e pollo a dadini nel burro per 9 minuti. / Unisci farina, latte e Worcester e addensa con il formaggio. / [pasta] / Aggiungi pasta, piselli e un po' di acqua di cottura e mescola 2 minuti. / Completa con prezzemolo.
+
+Manzo e broccoli all'americana|us|PC|20||c|p105
+fettine_manzo 130, broccoli 130, carote 60, germogli_soia 50, zenzero 5, aglio 0.5, maizena 5, soia 10, dado 1, basmati 65, o9
+[basmati] / Rosola la carne a strisce nell'olio con zenzero e aglio per 2 minuti e spostala di lato. / Aggiungi broccoli e carote, un goccio d'acqua, copri e cuoci 5 minuti. / Unisci germogli, soia e maizena sciolta in 100 ml di brodo e fai addensare.
+
+Insalata di patate, ravanelli e uova|us|P|30||a|p113
+patate 250, uova 1.5, yogurt_greco 60, maionese 10, rafano 4, ravanelli 30, sedano 40, cipollotti 15, aneto 1, prezzemolo 3, pane 30, s2
+Lessa le patate a pezzi per 13 minuti e rassoda le uova. / Mescola yogurt, maionese, rafano, sale ed erbe. / Condisci le patate tiepide con la salsa. / Unisci uova, ravanelli, sedano e cipollotto e servi con il pane.
+
+Zuppa di lenticchie e prosciutto|us|PC|45||a|p116
+lenticchie 75, prosciutto_cotto 60, cipolle 60, sedano 50, carote 50, aglio 0.4, alloro 0.3, pane 45, o9, sp
+Rosola cipolla, sedano e carota nell'olio. / Unisci aglio, lenticchie, alloro e un litro scarso d'acqua ogni due porzioni e cuoci 28 minuti. / Aggiungi il prosciutto a dadini e cuoci 5 minuti. / [salepepe] / Accompagna con il pane.
+
+Sformato di riso e spinaci|us|C|50|f|a|p123
+riso_int 60, spinaci_surg 150, uova 1, latte 70, cheddar 30, cipolle 40, aglio 0.4, semi_girasole 8, soia 4, noce_moscata 0.1, paprika 0.3, burro 6, o3
+Cuoci il riso e scongela gli spinaci, strizzandoli. / Rosola cipolla e aglio in burro e olio e unisci gli spinaci. / [F180] / Mescola tutto con uova, latte, formaggio, soia e noce moscata e versa in pirofila. / Copri con semi e paprika e cuoci 28 minuti.
+
+Zuppa gipsy di patate dolci e ceci|us|PC|35||a|p127
+patate_dolci 170, ceci 140, pomodori 100, peperoni 60, sedano 40, cipolle 60, aglio 0.4, paprika 2, curcuma 0.5, cannella 0.1, alloro 0.2, dado 3, soia 4, pane 30, o12
+Rosola cipolla, aglio, sedano e patate dolci a cubetti nell'olio per 6 minuti. / Unisci spezie, alloro e 400 ml di brodo e cuoci 14 minuti. / Aggiungi pomodori, peperone e ceci e cuoci 10 minuti. / Finisci con la soia e servi con il pane.
+
+Cosce di pollo al miele piccante|us|C|45|f|b|p172
+cosce_pollo 180, miele 12, salsa_piccante 8, sesamo 3, carote 100, patate 180, soia 4, o7, sp
+[F200] / Asciuga il pollo, condiscilo con sale, pepe e metà olio e mettilo in teglia con carote e patate a pezzi. / Cuoci 28 minuti. / Mescola miele, salsa piccante e soia, spennella il pollo e cuoci altri 10 minuti. / Completa con il sesamo.
+
+Pollo in crosta di cheddar|us|C|30|f|b|p120
+petto_pollo 150, maionese 8, panko 14, cheddar 15, paprika_aff 1, aglio_polv 0.5, patate_dolci 170, broccoli 100, o6, s1
+[F220] / Condisci le patate dolci a bastoncini con l'olio e cuocile 10 minuti. / Spalma il pollo aperto a libro con la maionese e premi sopra panko, formaggio, paprika e aglio. / Aggiungilo in teglia con i broccoli e cuoci 16 minuti.
+
+Pollo in salsa all'arancia|us|C|30||b|p321
+petto_pollo 150, arance 150, cipolle 50, peperoni 90, soia 8, miele 6, farina 6, burro 8, basmati 65, o4
+[basmati] / Rosola cipolla e peperoni a pezzetti nel burro per 7 minuti. / Unisci il pollo a cubetti infarinato e l'olio e cuoci 6 minuti. / Versa succo d'arancia, soia e miele e fai addensare 5 minuti.
+
+Pasta con macinato e pomodoro in pentola|us|PC|30||kb|p343
+penne 75, macinato_manzo 90, passata 140, cipolle 40, peperoni 50, aglio 0.4, origano 0.5, paprika 0.5, salsa_piccante 2, mozzarella 20, dado 2, o4
+Rosola cipolla, peperone, aglio e carne nell'olio con le spezie. / Unisci passata, 250 ml di brodo e la pasta cruda. / Copri e cuoci 12 minuti, mescolando spesso, finché la pasta è al dente e il sugo cremoso. / Spegni e aggiungi mozzarella e salsa piccante.
+
+Braciole glassate al miele e soia|us|C|35|||p362
+lonza 150, soia 14, miele 10, aglio 0.5, zenzero 5, cannella 0.1, semi_finocchio 0.2, noodles 60, cavolo_cinese 100, o6
+Mescola soia, miele, aglio, zenzero, cannella e semi di finocchio e marina la carne 15 minuti. / Rosolala nell'olio 4 minuti per lato, poi versa la marinata con due cucchiai d'acqua e lucida 2 minuti. / [noodles] / Salta il cavolo cinese nel fondo e servi tutto insieme.
+
+Maque choux con salsiccia|us|PC|25|||p373
+mais 170, salsiccia 80, peperoni 60, cipolle 40, pomodori 80, burro 5, paprika_aff 0.5, cipollotti 10, pane 40, pepe 0.2
+Rosola la salsiccia sbriciolata e toglila, lasciando poco grasso. / Cuoci cipolla e peperone nel burro per 6 minuti. / Unisci mais, pomodori e paprika e cuoci 10 minuti, schiacciando un po' di chicchi. / Rimetti la salsiccia e servi con cipollotto e pane.
+
+Chili con carne al salame piccante e vino|us|C|50||a|p382
+macinato_misto 90, salame_piccante 20, bacon 10, fagioli_rossi 130, passata 140, vino_rosso 30, cipolle 50, peperoncino 0.3, cumino 1, paprika 1, burro 3, riso_int 45, s1
+Rosola salame, bacon e carne in padella con il burro finché sono ben coloriti. / Aggiungi cipolla e spezie, poi il vino. / Unisci passata e fagioli e cuoci 35 minuti a fuoco dolce. / [riso] / Servi insieme.
+
+Chili bianco di pollo|us|C|35||x
+petto_pollo 130, fagioli_cannellini 180, mais 40, peperoncino_fresco 5, cipolle 50, aglio 0.5, cumino 1, origano 0.5, formaggio_fresco 20, lime 0.4, coriandolo 4, dado 3, tortillas 35, o6
+Rosola cipolla, aglio e peperoncino nell'olio con le spezie per 6 minuti. / Unisci pollo intero, fagioli e 350 ml di brodo e cuoci 16 minuti. / Sfilaccia il pollo, aggiungi mais e formaggio e mescola finché è cremoso. / Servi con lime, coriandolo e strisce di tortilla tostate.
+
+Chili alla Cincinnati|us|C|60||k|w814
+spaghetti 60, macinato_manzo 110, passata 80, cipolle 50, aglio 0.4, cannella 0.3, cumino 0.5, cacao 2, worcester 3, aceto 3, fagioli_rossi 50, cheddar 18, peperoncino 0.2, dado 2, o3
+Rosola carne e cipolla nell'olio e sbriciola bene. / Unisci aglio, spezie, cacao, passata, Worcester, aceto e 250 ml di brodo e cuoci 40 minuti. / [pasta] / Servi gli spaghetti coperti di chili, fagioli caldi e formaggio.
+
+Frito pie|us|C|45||k|w1309
+macinato_manzo 110, nachos 40, fagioli_neri 80, pelati 100, cipolle 50, cumino 1, origano 0.5, peperoncino 0.2, aglio 0.4, cheddar 20, cipollotti 10, lattuga 50, s1
+Rosola la carne in padella calda e unisci cipolla, aglio e spezie. / Aggiungi pelati e mezzo bicchiere d'acqua e cuoci 22 minuti, poi i fagioli per 5. / Disponi i nachos nel piatto e copri con il chili e il formaggio. / Completa con lattuga e cipollotto.
+
+Stufato di manzo al peperoncino verde|us|C|110||a|w1450
+spezzatino_manzo 160, patate 170, mais 60, peperoni 100, peperoncino_fresco 5, sedano 40, cipolle 60, aglio 0.4, origano 0.3, dado 3, tortillas 40, o8
+Rosola la carne nell'olio, poi cipolla e aglio. / Unisci peperoni, peperoncino, origano e 400 ml di brodo e cuoci coperto 1 ora e 10. / Aggiungi patate e sedano e cuoci 22 minuti, poi il mais. / Servi con tortillas calde.
+
+Burger con maionese al peperoncino affumicato|us|C|25|||w304
+macinato_manzo 125, panini_burger 75, maionese 11, paprika_aff 1, peperoncino 0.2, lattuga 30, avocado 40, pomodori 70, sp
+Mescola maionese, paprika e peperoncino. / Forma il burger senza schiacciarlo troppo, salalo e pepalo. / Cuocilo in padella rovente 3-4 minuti per lato. / Servi nel pane tostato con maionese, lattuga, avocado e pomodoro.
+
+Filetto di maiale glassato all'acero|us|C|40|f|x|w736
+filetto_maiale 160, sciroppo_acero 14, lime 0.5, paprika_aff 1, peperoncino 0.2, aglio_polv 0.5, patate_dolci 200, fagiolini 90, o8, sp
+[F200] / Mescola sciroppo, lime, paprika, peperoncino e aglio. / Rosola il filetto salato nell'olio su tutti i lati. / Mettilo in teglia con le patate dolci a cubetti, spennellalo e cuoci 22 minuti, glassandolo un'altra volta. / Lessa i fagiolini, fai riposare la carne 5 minuti e affettala.
+
+Zuppa di pollo e noodles|us|PC|35||kb|w674
+petto_pollo 130, noodles 60, carote 70, sedano 40, cipolle 50, aglio 0.4, timo 0.5, alloro 0.2, dado 5, prezzemolo 4, o8, pepe 0.2
+Rosola carote, sedano e cipolla nell'olio per 6 minuti con aglio e timo. / Versa 650 ml di brodo, aggiungi alloro e pollo intero e cuoci 14 minuti. / Togli il pollo e sfilaccialo; cuoci i noodles nel brodo. / Rimetti il pollo e servi con prezzemolo.
+
+Chicken pot pie|us|C|50|f|kb|w679
+petto_pollo 110, sfoglia 60, carote 60, piselli 50, funghi 60, cipolle 30, latte 110, farina 7, burro 6, dado 1, uova 0.1, timo 0.3, pepe 0.2
+Rosola cipolla, carote e funghi nel burro per 8 minuti, poi il pollo a cubetti. / Unisci farina, latte e poco brodo con il timo e addensa; aggiungi i piselli. / [F200] / Versa in pirofila, copri con la sfoglia, incidila e spennella con l'uovo. / Cuoci 24 minuti.
+
+Panino buffalo chicken|us|P|25||k|w470
+petto_pollo 120, panini_burger 75, latte 20, farina 12, salsa_piccante 7, burro 4, gorgonzola 12, yogurt_greco 25, lattuga 30, pomodori 60, cipolla_rossa 10, olio_semi 7, s1
+Bagna il pollo battuto nel latte e passalo nella farina salata. / Friggilo nell'olio caldo 3-4 minuti per lato. / Sciogli burro e salsa piccante e lucida il pollo. / Servi nel panino con lattuga, pomodoro, cipolla e salsa di yogurt e gorgonzola.
+
+Grilled cheese con zuppa di pomodoro|us|PC|25||ckb|w1459
+pancarre 66, cheddar 40, burro 8, passata 220, cipolle 40, panna 15, basilico 3, dado 2, o4, zucchero 1
+Rosola la cipolla nell'olio, unisci passata, zucchero e 100 ml di brodo e cuoci 14 minuti; finisci con panna e basilico. / Imburra il pane all'esterno e farciscilo con il formaggio. / Tostalo in padella a fuoco medio-basso 3-4 minuti per lato, finché fila. / Servi il toast da intingere nella zuppa.
+
+BLT con uovo|us|P|15||c|w380
+pancarre 80, bacon 35, lattuga 40, pomodori 110, maionese 10, uova 1, pepe 0.2
+Rosola il bacon finché è croccante e asciugalo su carta. / Rassoda l'uovo e affettalo. / Tosta il pane e spalmalo di maionese. / Farcisci con lattuga, pomodoro, bacon, uovo e pepe.
+
+Reuben sandwich con bresaola|us|P|15||x|w2904
+pane_segale 95, bresaola 50, crauti 70, emmental 40, maionese 8, ketchup 5, cetriolini 20, burro 6
+Mescola maionese, ketchup e cetriolini tritati. / Farcisci il pane con salsa, bresaola, crauti ben strizzati e formaggio. / Imburra l'esterno e tosta in padella 3-4 minuti per lato, premendo, finché il formaggio fonde.
+
+Tuna melt|us|P|15||kb|w3683
+tonno_nat 80, ciabatta 85, cheddar 25, maionese 9, yogurt_greco 20, sedano 25, cipolla_rossa 8, limoni 0.2, pomodori 80, pepe 0.2, o3
+Mescola tonno sgocciolato, maionese, yogurt, sedano e cipolla tritati, limone e pepe. / Distribuisci sul pane con fette di pomodoro e copri con il formaggio. / [F220] / Gratina 6 minuti e finisci con un filo d'olio.
+
+Muffuletta|us|P|15||x|w2218
+ciabatta 90, salame 20, mortadella 25, prosciutto_cotto 25, mozzarella 30, olive_verdi 25, carciofini 25, capperi 4, peperoni 30, origano 0.3, o4
+Trita olive, carciofini, capperi e peperone e condiscili con olio e origano. / Apri il pane e distribuisci l'insalata di olive su entrambi i lati. / Farcisci con salumi e mozzarella ben asciutta. / Avvolgi, schiaccia con un peso per 10 minuti e taglia a spicchi.
+
+Three sisters stew|us|PC|35||a|w3589
+zucca 180, mais 80, fagioli_borlotti 150, pomodori 80, cipolle 50, aglio 0.4, cumino 0.5, origano 0.3, peperoncino 0.2, dado 3, polenta 30, o13
+Rosola cipolla e aglio nell'olio con le spezie. / Unisci zucca a cubetti, pomodori e 300 ml di brodo e cuoci 14 minuti. / Aggiungi mais e fagioli e cuoci 10 minuti. / Prepara la polenta istantanea e servi insieme.
+
+Sticky ribs alla salsa barbecue|us|C|100|f|ka|w3259
+costine 220, salsa_bbq 30, paprika_aff 1, aglio_polv 0.5, aceto_mele 6, zucchero_canna 2, mais 90, cavolo_cappuccio 80, yogurt_greco 25, limoni 0.1, sale 1
+[F160] / Massaggia le costine con paprika, aglio, zucchero e sale, bagnale con aceto e avvolgile bene nella carta d'alluminio. / Cuocile 75 minuti. / Aprile, spennella di salsa barbecue e cuoci a 220 °C per 12 minuti. / Servi con mais lessato e cavolo condito con yogurt e limone.
+
+Succotash con gamberi|us|PC|20||x
+gamberi 150, mais 100, fave 120, pomodorini 100, bacon 18, cipolle 30, burro 5, basilico 4, limoni 0.2, pane 45, pepe 0.2
+Sbollenta le fave 4 minuti. / Rosola bacon e cipolla nel burro, unisci mais, fave e pomodorini e cuoci 7 minuti. / Aggiungi i gamberi per 3 minuti. / Finisci con basilico, limone e pepe e servi con il pane.

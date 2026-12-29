@@ -1,0 +1,243 @@
+Mafé di manzo alle arachidi|sn|C|90||ca|w1999
+spezzatino_manzo 140, burro_arachidi 22, pelati 110, cipolle 60, aglio 0.6, carote 60, patate_dolci 90, cumino 0.5, paprika 1, dado 3, basmati 40, o5
+Rosola la carne nell'olio, poi cipolla e aglio. / Unisci spezie, pelati e 400 ml di brodo e cuoci coperto 45 minuti. / Aggiungi carote e patate dolci e cuoci 20 minuti. / Sciogli il burro d'arachidi in un mestolo di fondo, uniscilo e cuoci 8 minuti. / [basmati] / Servi insieme.
+
+Yassa di pollo al limone e senape|sn|C|60||c|w3838
+cosce_pollo 170, cipolle 180, limoni 0.8, senape 12, aglio 0.8, paprika_aff 1, peperoncino 0.2, dado 2, basmati 70, o9
+Marina il pollo con cipolle affettate, limone, senape, aglio e spezie per almeno 15 minuti. / Sgocciola il pollo e rosolalo nell'olio finché è dorato. / Cuoci le cipolle della marinata nello stesso tegame per 14 minuti. / Rimetti il pollo con 200 ml di brodo e cuoci 25 minuti. / [basmati] / Servi con tanta cipolla.
+
+Yassa di pollo allo zenzero|gm|C|50|||w1347
+petto_pollo 150, cipolle 170, limoni 0.7, zenzero 5, aglio 0.5, senape 5, prezzemolo 4, basmati 75, o11, sp
+Marina il pollo a pezzi con limone, zenzero, aglio, senape, sale e pepe. / Cuoci le cipolle affettate nell'olio per 18 minuti a fuoco dolce, finché sono dorate. / Alza la fiamma, unisci il pollo e rosolalo, poi versa la marinata e mezzo bicchiere d'acqua. / Cuoci 12 minuti. / [basmati] / Servi con prezzemolo.
+
+Zuppa di arachidi e pollo del Ghana|gh|PC|50||x|w1386
+petto_pollo 130, burro_arachidi 24, pomodori 130, cipolle 50, zenzero 5, aglio 0.4, peperoncino 0.3, alloro 0.2, dado 4, riso 55, spinaci 50, o2
+Cuoci pollo, pomodori, cipolla, aglio, zenzero e alloro in 600 ml di brodo per 18 minuti. / Togli il pollo e sfilaccialo; togli l'alloro e frulla le verdure con il burro d'arachidi e un po' di brodo. / Riunisci tutto con peperoncino e spinaci e cuoci 12 minuti. / [riso] / Servi insieme.
+
+Jollof rice con pollo|ng|C|50||c|w566
+cosce_pollo 150, riso_insalate 75, passata 110, peperoni 70, cipolle 60, carote 50, concentrato 10, curry 1, timo 0.5, peperoncino 0.4, alloro 0.2, dado 3, o7
+Dora il pollo nell'olio con timo e curry e toglilo. / Frulla o trita peperone, metà cipolla e peperoncino. / Rosola il resto della cipolla e il concentrato, unisci la crema e la passata e cuoci 10 minuti. / Aggiungi riso, carote, alloro e un volume e mezzo di brodo, appoggia il pollo, copri e cuoci 22 minuti.
+
+Spaghetti jollof|ng|PC|30||x|w3389
+spaghetti 85, peperoni 80, pomodori 100, cipolle 50, petto_pollo 80, curry 1.5, timo 0.5, concentrato 8, peperoncino 0.3, dado 3, o9
+Rosola pollo e cipolla a pezzetti nell'olio. / Unisci peperoni e pomodori frullati o tritati, concentrato e spezie e cuoci 9 minuti. / Aggiungi gli spaghetti spezzati e 350 ml di brodo. / Cuoci mescolando finché il liquido è assorbito.
+
+Doro wat, pollo etiope con uovo|et|C|60||c|w1048
+cosce_pollo 150, uova 1, cipolle 130, burro 10, concentrato 12, paprika 3, peperoncino 0.4, zenzero_polv 0.5, cardamomo 0.2, coriandolo_semi 0.5, aglio 0.6, vino_rosso 20, bulgur 50, s2
+Cuoci le cipolle tritate finissime nel burro per 15 minuti a fuoco dolce. / Unisci aglio, tutte le spezie e il concentrato, poi il pollo, il vino e un bicchiere d'acqua. / Copri e cuoci 28 minuti; aggiungi l'uovo sodo intero negli ultimi 5. / [bulgur] / Servi insieme.
+
+Misir wat di lenticchie rosse|et|PC|35||ca|w2115
+lenticchie_rosse 85, cipolle 90, aglio 0.7, paprika 2, peperoncino 0.3, zenzero_polv 0.5, cumino 0.5, curcuma 0.3, concentrato 8, piadina 60, o13, s2, coriandolo 3
+Cuoci la cipolla tritata nell'olio per 9 minuti. / Unisci aglio, spezie e concentrato e tosta 2 minuti. / Aggiungi lenticchie e tre volumi d'acqua, sala e cuoci 20 minuti, finché è una crema densa. / Servi con coriandolo e piadina calda da usare come posata.
+
+Atkilt wat di cavolo, carote e patate|et|PC|40|||w153
+cavolo_cappuccio 180, patate 150, carote 80, ceci 100, cipolle 50, aglio 0.5, zenzero 4, curcuma 1, cumino 0.5, coriandolo_semi 0.5, piadina 40, o14, s2
+Rosola la cipolla nell'olio, unisci aglio, zenzero e spezie. / Aggiungi carote e patate a bastoncini con mezzo bicchiere d'acqua, copri e cuoci 12 minuti. / Unisci il cavolo a strisce e i ceci e cuoci 14 minuti. / [salepepe] / Accompagna con la piadina.
+
+Awaze tibs di manzo|et|C|25|||w166
+bistecca 140, cipolle 80, peperoni 60, pomodori 70, aglio 0.5, paprika 2, peperoncino 0.4, zenzero_polv 0.5, concentrato 5, soia 4, basmati 65, rosmarino 1, o9
+[basmati] / Rosola la cipolla nell'olio per 6 minuti e unisci aglio, spezie e concentrato. / Alza la fiamma, aggiungi la carne a cubetti e scottala 3 minuti. / Unisci peperone, pomodoro, soia e rosmarino e cuoci 4 minuti.
+
+Doro tibs, pollo etiope al limone|et|PC|30|||w1047
+petto_pollo 150, cipolle 80, aglio 0.5, paprika 1.5, peperoncino 0.3, cumino 0.5, coriandolo_semi 0.5, curcuma 0.3, limoni 0.4, coriandolo 4, couscous 65, o9, s2
+Rosola la cipolla nell'olio per 7 minuti. / Unisci aglio e spezie, poi il pollo a cubetti, sala e cuoci 9 minuti. / [couscous] / Finisci con limone e coriandolo e servi.
+
+Fagiolini etiopi con patate e uova|et|PC|35|||w1199
+fagiolini 200, patate 150, pomodori 120, cipolle 60, aglio 0.6, paprika 1.5, cumino 0.5, coriandolo_semi 0.5, curcuma 0.3, peperoncino 0.2, uova 1.5, pane 25, o12, s2
+Rosola cipolla e aglio nell'olio e unisci le spezie. / Aggiungi pomodori, patate a cubetti e un bicchiere d'acqua e cuoci 10 minuti. / Unisci i fagiolini e cuoci 14 minuti. / Servi con uova sode e pane.
+
+Shiro, crema di ceci speziata|et|PC|25||x|w3149
+farina_ceci 55, cipolle 80, pomodori 80, aglio 0.7, zenzero_polv 0.3, paprika 2, peperoncino 0.3, cumino 0.3, piadina 55, spinaci 80, o12, s2
+Rosola la cipolla nell'olio finché è dorata e unisci aglio, spezie e pomodori per 5 minuti. / Versa 350 ml d'acqua, porta a bollore e aggiungi la farina di ceci a pioggia, mescolando con una frusta. / Cuoci 10 minuti finché è cremosa. / Servi con spinaci scottati e piadina.
+
+Sukuma wiki con manzo|ke|PC|30|||w3437
+macinato_manzo 110, cavolo_nero 160, pomodori 90, cipolle 50, aglio 0.5, coriandolo_semi 0.5, paprika_aff 1, curry 0.5, polenta 50, dado 2, o6
+Rosola cipolla e aglio nell'olio, unisci la carne e cuocila 5 minuti con le spezie. / Aggiungi il cavolo a striscioline e i pomodori, bagna con poco brodo e cuoci 12 minuti. / Prepara la polenta istantanea piuttosto soda. / Servi insieme.
+
+Pilau di manzo dell'Africa orientale|ke|C|75||a|w1084
+spezzatino_manzo 130, basmati 75, cipolle 80, pomodori 60, aglio 0.5, zenzero 4, cumino 1.5, cardamomo 0.3, cannella 0.3, chiodi_garofano 0.1, curcuma 0.5, yogurt_greco 40, o9, s2
+Cuoci la carne a pezzetti in 500 ml d'acqua con metà cipolla, pomodoro, aglio e zenzero per 45 minuti e tieni il brodo. / Rosola il resto della cipolla nell'olio finché è bruna e unisci le spezie. / Aggiungi carne, riso e una volta e mezza il suo volume di brodo filtrato. / Copri, cuoci 14 minuti e servi con lo yogurt.
+
+Irio, purè verde con manzo speziato|ke|C|40||x|w1703
+patate 200, piselli 80, mais 50, spinaci 60, fettine_manzo 120, cipolle 40, paprika 0.5, cumino 0.5, burro 10, o5, sp
+Lessa le patate, aggiungendo piselli e spinaci negli ultimi 4 minuti. / Scola e schiaccia con burro e sale, poi unisci il mais. / Rosola carne a listarelle e cipolla nell'olio con le spezie per 5 minuti. / Servi la carne sul purè.
+
+M'batata, zuppa di patate dolci e arachidi|gh|PC|35|r|xa|w1983
+patate_dolci 220, burro_arachidi 14, latte_cocco 60, cipolle 60, aglio 0.4, cumino 1, coriandolo_semi 0.5, dado 4, ceci 80, coriandolo 3, lime 0.2, o5
+Rosola cipolla e aglio nell'olio con le spezie. / Unisci patate dolci a cubetti e 450 ml di brodo e cuoci 16 minuti. / Aggiungi burro d'arachidi e latte di cocco e frulla. / Unisci i ceci, scalda e servi con lime e coriandolo.
+
+Bobotie|za|C|60|f|c|w386
+macinato_manzo 120, pane 20, latte 70, uova 1, cipolle 60, curry 3, curcuma 0.5, uvetta 10, mandorle 8, albicocche_secche 10, alloro 0.4, basmati 45, limoni 0.2, o4, s2
+Rosola cipolla e carne nell'olio con curry e curcuma. / Unisci pane bagnato in poco latte, uvetta, albicocche a pezzetti, mandorle, limone e sale. / [F180] / Pressa in pirofila, versa sopra uova e latte sbattuti e appoggia l'alloro. / Cuoci 32 minuti. / [basmati] / Servi insieme.
+
+Pollo al burro di Città del Capo|za|C|45||x|w544
+petto_pollo 145, yogurt 50, burro 13, aglio 0.5, zenzero 4, limoni 0.4, cannella 0.2, cardamomo 0.2, chiodi_garofano 0.1, passata 90, panna 15, basmati 70, pepe 0.4, s2
+Marina il pollo con yogurt, aglio, zenzero, metà limone, spezie, pepe e sale. / Rosolalo nel burro per 8 minuti. / Unisci la passata e cuoci 14 minuti. / [basmati] / Finisci con panna e limone e servi.
+
+Bredie di agnello e cavolfiore|za|C|95||ka|w438
+agnello 170, patate 160, cavolfiore 120, cipolle 70, farina 5, zenzero_polv 0.5, cannella 0.2, chiodi_garofano 0.1, alloro 0.2, dado 3, pane 30, o4, pepe 0.2
+Infarina l'agnello e rosolalo nell'olio, poi unisci cipolla e spezie. / Versa 400 ml di brodo e cuoci coperto 50 minuti. / Aggiungi le patate e cuoci 15 minuti, poi il cavolfiore per altri 12. / Servi con il pane.
+
+Bunny chow di ceci|za|PC|40||x|w479
+ciabatta 90, ceci 130, patate 100, pomodori 100, cipolle 60, aglio 0.4, curry 3, garam_masala 1, carote 40, aceto 4, coriandolo 4, o8, s2
+Rosola cipolla e aglio nell'olio con il curry. / Unisci pomodori e patate a dadini con un bicchiere d'acqua e cuoci 16 minuti. / Aggiungi ceci e garam masala e cuoci 6 minuti. / Svuota il pane, riempilo con il curry e servi con carote grattugiate all'aceto e coriandolo.
+
+Zuppa di pesce di Capo Verde|cv|PC|35|||w521
+merluzzo 150, patate 120, patate_dolci 100, peperoni 70, pomodori 100, cipolle 50, cipollotti 15, prezzemolo 4, dado 3, o11, pane 25, pepe 0.2
+Rosola cipolla e peperoni nell'olio per 6 minuti. / Unisci patate e patate dolci a dadini, pomodori e 450 ml di brodo e cuoci 14 minuti. / Aggiungi il pesce a pezzi e cuoci 7 minuti. / Servi con cipollotto, prezzemolo e pane.
+
+Couscous senegalese con manzo e verdure|sn|C|80||a|w283
+couscous 70, spezzatino_manzo 110, carote 60, patate 60, cavolo_cappuccio 50, pomodori 70, cipolle 50, concentrato 14, aglio 0.4, peperoncino_fresco 3, dado 3, o8
+Rosola la carne a pezzetti nell'olio con la cipolla. / Unisci concentrato, pomodori, aglio e 500 ml di brodo e cuoci coperto 40 minuti. / Aggiungi carote, patate e cavolo e cuoci 20 minuti. / Prepara il couscous con il brodo della carne e servi con il peperoncino.
+
+Riso e fagioli waakye con uovo|gh|PC|40||a|w3775
+riso_insalate 65, fagioli_neri 130, uova 1.5, pomodori 110, cipolla_rossa 40, peperoncino 0.3, zenzero 3, aglio 0.3, o12, s2, spinaci 50
+Cuoci il riso con i fagioli, il loro liquido e acqua fino a due volumi, coperto, per 17 minuti. / Rosola cipolla, aglio, zenzero e peperoncino nell'olio, unisci i pomodori e cuoci 12 minuti. / Scotta gli spinaci e rassoda le uova. / Servi il riso con la salsa, gli spinaci e le uova.
+
+Nyama choma con kachumbari|ke|C|40||x
+costine 170, pomodori 130, cipolla_rossa 30, avocado 40, coriandolo 5, lime 0.6, polenta 50, peperoncino_fresco 3, s3
+Sala la carne e cuocila su piastra o griglia a fuoco medio per 30 minuti, girandola spesso, finché è ben rosolata e cotta. / Mescola pomodori, cipolla, avocado, coriandolo, peperoncino e lime a dadini. / Prepara una polenta istantanea soda. / Servi la carne tagliata piccola con insalata e polenta.
+
+Meat pie australiana|au|C|60|f|kb
+macinato_manzo 115, sfoglia 60, cipolle 50, farina 5, dado 2, worcester 5, concentrato 6, piselli 80, patate 100, latte 20, uova 0.1, o3, pepe 0.2
+Rosola cipolla e carne nell'olio, unisci farina, concentrato, Worcester e 150 ml di brodo e cuoci 15 minuti. / [F200] / Versa in stampini, copri con la sfoglia, incidila e spennella con l'uovo. / Cuoci 24 minuti. / Servi con purè e piselli schiacciati.
+
+Pesce al cartoccio con lime e cocco|au|C|30|f|x
+orata 170, latte_cocco 60, lime 0.5, zenzero 5, zucchine 100, carote 50, peperoncino_fresco 3, coriandolo 4, riso_venere 65, o5, s2
+Cuoci il riso venere in acqua salata per il tempo indicato sulla confezione. / [F200] / Disponi su carta forno verdure a nastro, pesce, zenzero, lime e peperoncino. / Bagna con il latte di cocco, chiudi bene e cuoci 16 minuti. / Servi con riso, olio a crudo e coriandolo.
+
+Burger australiano con barbabietola e uovo|au|C|25||x
+hamburger_manzo 120, panini_burger 75, barbabietola 50, uova 1, ananas 40, lattuga 30, cipolle 30, salsa_bbq 12, o4, sp
+Rosola le cipolle nell'olio per 8 minuti e toglile. / Cuoci l'hamburger 4 minuti per lato e scotta l'ananas nella stessa padella. / Cuoci l'uovo al tegamino. / Farcisci il pane con salsa, lattuga, barbabietola, carne, ananas, cipolle e uovo.
+
+Pasta con crema di zucca, gochujang e salsiccia|mo|PC|35|r|x
+penne 75, zucca 180, salsiccia 55, gochujang 9, latte 40, cipolle 30, pecorino 8, sesamo 3, o4, s1
+Rosola cipolla e zucca a cubetti nell'olio, bagna con un bicchiere d'acqua e cuoci 14 minuti. / Frulla con latte e gochujang. / Rosola la salsiccia sbriciolata finché è croccante. / [pasta] / Condisci con la crema, la salsiccia, il pecorino e il sesamo.
+
+Cacio e pepe di udon|mo|PC|15||x
+udon 230, pecorino 35, pepe 0.6, burro 5, zucchine 120, limoni 0.2, o4
+Tosta il pepe pestato con il burro. / Rosola le zucchine a nastri sottili nell'olio per 4 minuti. / Scalda gli udon in acqua bollente per 2 minuti e tieni un po' d'acqua. / Fuori dal fuoco manteca udon, burro al pepe, pecorino e poca acqua tiepida fino a una crema; finisci con zucchine e scorza di limone.
+
+Risotto al miso, funghi e burro|mo|C|35||x
+riso 80, funghi 130, miso 12, scalogno 20, burro 10, parmigiano 12, vino_bianco 25, cipollotti 10, dado 2, o6
+[brodo] / Rosola i funghi in metà olio a fuoco vivo e tienili da parte. / Appassisci lo scalogno nell'olio rimasto, tosta il riso e sfuma con il vino. / [cuociriso] / Spegni, unisci miso, burro e parmigiano e manteca. / Completa con funghi e cipollotto.
+
+Gnocchi croccanti con cavolo nero e salame piccante|mo|PC|25||x
+gnocchi 200, cavolo_nero 90, salame_piccante 25, burrata 50, aglio 0.4, limoni 0.2, o7, s1
+Rosola il salame tritato nell'olio con l'aglio finché si scioglie. / Aggiungi gli gnocchi crudi e saltali 8 minuti, finché sono dorati. / Unisci il cavolo a striscioline con un goccio d'acqua e cuoci 5 minuti. / Servi con la burrata e la scorza di limone.
+
+Lasagne di piadina e verdure|mo|C|45|f|x
+piadina 75, zucchine 120, melanzane 100, passata 150, mozzarella 50, parmigiano 12, basilico 4, aglio 0.3, o11, s2
+[F200] / Griglia o rosola zucchine e melanzane a fette sottili con metà olio. / Cuoci la passata con aglio e basilico per 10 minuti. / In pirofila alterna piadina a pezzi, salsa, verdure, mozzarella e parmigiano. / Cuoci 22 minuti e fai riposare 5.
+
+Carbonara di zucchine e curcuma|mo|PC|20||x
+spaghetti 85, zucchine 160, uova 1.5, pecorino 20, curcuma 0.4, menta 2, aglio 0.3, o10, pepe 0.4, s1
+[pasta] / Rosola le zucchine a bastoncini nell'olio con l'aglio e la curcuma per 8 minuti. / Sbatti uova, pecorino e pepe. / Fuori dal fuoco mescola pasta, zucchine e uova con un po' di acqua di cottura finché la crema avvolge tutto. Finisci con la menta.
+
+Pasta fredda al tonno, pesca e basilico|mo|P|20||xa
+penne 80, tonno 70, pesche 120, pomodorini 80, basilico 5, cipolla_rossa 12, limoni 0.3, o9, sp
+Cuoci la pasta, scolala al dente e raffreddala con un filo d'olio. / Taglia pesca, pomodorini e cipolla a pezzetti e condiscili con limone, sale e pepe. / Unisci pasta, tonno sgocciolato e basilico e lascia insaporire 10 minuti.
+
+Hummus bowl con agnello croccante|mo|PC|25||x
+hummus 90, macinato_agnello 90, pane_pita 60, pomodori 100, cetrioli 80, pinoli 6, cannella 0.2, cumino 0.5, menta 3, limoni 0.3, melograno 20, o4, s1
+Rosola la carne in padella calda con cumino, cannella e sale finché è croccante, unendo i pinoli alla fine. / Condisci pomodoro e cetriolo a dadini con limone, olio e menta. / Stendi l'hummus nel piatto, copri con carne, insalata e melograno e servi con la pita.
+
+Taco di piadina con gamberi e pesto|mo|PC|20||x
+piadina 100, gamberi 130, pesto 15, pomodorini 90, rucola 30, limoni 0.3, stracchino 25, aglio 0.3, o3
+Rosola i gamberi nell'olio con l'aglio per 3 minuti e bagnali con il limone. / Scalda la piadina, tagliala in due e spalma lo stracchino. / Farcisci con rucola, gamberi, pomodorini e pesto e ripiega.
+
+Polpette di lenticchie al curry con salsa di cocco|mo|C|40||xa
+lenticchie_scatola 200, pangrattato 25, uova 0.6, curry 3, latte_cocco 70, passata 60, zenzero 4, spinaci 60, basmati 35, coriandolo 3, o9, s2
+Schiaccia le lenticchie scolate con pangrattato, uovo, metà curry e sale e fai riposare 10 minuti. / Forma polpettine e rosolale in metà olio. / Scalda zenzero e curry nell'olio rimasto, unisci passata, latte di cocco e spinaci e cuoci 8 minuti. / [basmati] / Servi le polpette nella salsa con coriandolo.
+
+Pizza con pere, gorgonzola e noci|mo|C|25|f|x
+pasta_pizza 170, pere 100, gorgonzola 30, mozzarella 40, noci 10, rucola 25, miele 4, o4
+[F250] / Stendi la pasta su una teglia unta. / Copri con mozzarella ben asciutta, pere a fettine sottili e gorgonzola. / Cuoci 13 minuti, aggiungendo le noci negli ultimi 3. / Finisci con rucola e miele.
+
+Pizza kebab di pollo|mo|C|35|f|kb
+pasta_pizza 160, petto_pollo 80, passata 50, mozzarella 40, cipolla_rossa 20, cumino 0.5, paprika 1, yogurt_greco 35, aglio 0.2, lattuga 25, o6, s1
+Condisci il pollo a striscioline sottili con cumino, paprika, sale e metà olio e rosolalo 5 minuti. / [F250] / Stendi la pasta, copri con passata, mozzarella, pollo e cipolla e cuoci 13 minuti. / Servi con lattuga e yogurt all'aglio.
+
+Insalata tiepida di farro, zucca e feta al miele|mo|PC|35|f|x
+farro 65, zucca 180, feta 55, cavolo_nero 60, miele 6, nocciole 10, senape 4, aceto_mele 6, o9, s1
+[farro] / [F210] / Cuoci in teglia la zucca a cubetti con metà olio per 22 minuti, aggiungendo il cavolo negli ultimi 5. / Emulsiona senape, miele, aceto e olio. / Mescola tutto con feta e nocciole.
+
+Bowl di salmone, lenticchie e agrumi|mo|PC|25||x
+salmone 110, lenticchie_scatola 130, arance 100, finocchi 90, valeriana 40, senape 4, aneto 1, limoni 0.2, pane 40, o7, s1
+Cuoci il salmone in padella con un filo d'olio, 4 minuti per lato. / Scalda le lenticchie e condiscile con senape, limone e olio. / Pela l'arancia a vivo e affetta il finocchio. / Componi la ciotola con valeriana, salmone a scaglie e aneto e servi con il pane.
+
+Tacos di cavolfiore croccante|mo|PC|40|f|x
+cavolfiore 220, tortillas 80, farina_ceci 25, paprika_aff 1, cumino 0.5, avocado 50, yogurt_greco 45, lime 0.5, cavolo_viola 50, coriandolo 4, o10, s2
+[F220] / Mescola farina di ceci, spezie, sale e acqua in una pastella e passaci le cimette piccole. / Ungile e cuocile 25 minuti, girandole. / Schiaccia l'avocado con yogurt e metà lime e condisci il cavolo con il resto. / Farcisci le tortillas con tutto e il coriandolo.
+
+Ramen all'italiana con brodo di parmigiano|mo|PC|35||xk
+ramen 70, parmigiano 20, funghi_secchi 4, funghi 80, uova 1, spinaci 60, dado 3, soia 5, pancetta 20, burro 4, noce_moscata 0.1
+Ammolla i funghi secchi e fai sobbollire 550 ml di brodo con la loro acqua filtrata e metà parmigiano per 15 minuti. / Rosola pancetta e funghi freschi nel burro. / Cuoci l'uovo 7 minuti e i ramen a parte. / Componi la ciotola con brodo, soia, ramen, spinaci, funghi, pancetta, uovo e parmigiano.
+
+Okonomiyaki di verza e speck|mo|PC|25||x
+verza 140, farina 50, uova 1.3, speck 30, latte 50, emmental 20, yogurt_greco 30, senape 4, erba_cipollina 2, o8, pepe 0.2
+Affetta la verza sottilissima e mescolala con farina, uova, latte, formaggio e pepe. / Versa in padella unta un disco alto un dito e copri con lo speck. / Cuoci 7 minuti per lato, coperto. / Servi con yogurt alla senape ed erba cipollina.
+
+Spiedini di pollo, pesca e rosmarino|mo|C|30||x
+petto_pollo 150, pesche 130, rosmarino 1, miele 5, aceto_bals 6, bulgur 65, rucola 40, feta 20, o8, s2
+[bulgur] / Alterna sugli spiedini pollo e pesca a cubi. / Cuocili su piastra unta 10 minuti, girandoli, e lucidali con miele, aceto balsamico e rosmarino. / Servi con bulgur, rucola e feta.
+
+Curry di zucca, ceci e salsiccia|mo|C|40||xk
+zucca 200, salsiccia 70, ceci 90, latte_cocco 60, curry 3, cipolle 50, zenzero 4, riso_int 50, spinaci 50, o3, s1
+Rosola la salsiccia a pezzetti e toglila. / Cuoci cipolla, zenzero e curry nell'olio, unisci zucca a cubetti, latte di cocco e un bicchiere d'acqua e cuoci 15 minuti. / Aggiungi ceci, spinaci e salsiccia e cuoci 6 minuti. / [riso] / Servi insieme.
+
+Gnocchi di patate dolci con burro e salvia|mo|C|45||x
+patate_dolci 230, farina 65, parmigiano 15, burro 14, salvia 1.5, noci 10, uova 0.3, noce_moscata 0.1, s2
+Cuoci le patate dolci intere a vapore o in microonde finché sono tenere, sbucciale e schiacciale. / Fai asciugare la polpa e impastala con farina, uovo, metà parmigiano, noce moscata e sale. / Forma gli gnocchi e lessali finché vengono a galla. / Condisci con burro, salvia, noci tostate e parmigiano.
+
+Hamburger di tonno fresco e zenzero|mo|C|25||x
+tonno_fresco 140, panini_burger 75, zenzero 5, cipollotti 15, soia 6, sesamo 4, maionese 8, limoni 0.2, cetrioli 60, lattuga 30, olio_sesamo 4
+Trita il tonno a coltello con zenzero, cipollotto e soia, forma un burger e compattalo in frigo. / Passa i bordi nel sesamo e cuocilo nell'olio 2-3 minuti per lato. / Mescola maionese e limone. / Servi nel pane tostato con cetriolo e lattuga.
+
+Pancake salati di piselli e menta con salmone|mo|PC|25|r|x
+piselli 130, farina 45, uova 1, latte 50, lievito 2, menta 2, salmone_affumicato 55, yogurt_greco 45, limoni 0.2, o7, s1
+Lessa i piselli 4 minuti e frullane tre quarti con uova e latte. / Unisci farina, lievito, menta, sale e i piselli interi. / Cuoci a cucchiaiate nell'olio 3 minuti per lato. / Servi con yogurt al limone e salmone.
+
+Zuppa di pomodoro, pesche e burrata|mo|P|20|r|x
+pomodori 280, pesche 100, burrata 70, pane 70, basilico 4, aceto 4, cipolla_rossa 8, o9, s2
+Frulla pomodori, pesca, cipolla, aceto, sale e metà olio. / Filtra se vuoi una crema più fine e raffredda in frigo. / Tosta il pane. / Servi la zuppa fredda con burrata, basilico, pane e olio.
+
+Spaghetti al limone, burrata e pistacchi|mo|PC|20||x
+spaghetti 85, limoni 0.6, burrata 50, pistacchi 12, burro 7, parmigiano 8, menta 1, pepe 0.2
+[pasta] / Sciogli il burro con scorza e succo di limone e un mestolo di acqua di cottura. / Salta la pasta nella salsa con il parmigiano finché è cremosa. / Servi con burrata, pistacchi tritati, menta e pepe.
+
+Insalata di anguria, feta e gamberi|mo|P|15||x
+anguria 250, gamberi 120, feta 50, cetrioli 80, menta 3, lime 0.5, cipolla_rossa 10, pane 60, o8, pepe 0.2
+Scotta i gamberi in padella con metà olio per 3 minuti e bagnali con il lime. / Taglia anguria e cetriolo a cubetti. / Unisci feta, menta, cipolla, pepe e il resto dell'olio. / Aggiungi i gamberi tiepidi e servi con il pane.
+
+Melanzane glassate al miso e miele con riso|mo|PC|35|f|x
+melanzane 280, miso 16, miele 8, aceto_riso 5, sesamo 4, riso_sushi 65, edamame 70, cipollotti 12, o9
+[F210] / Incidi le melanzane a metà, ungile e cuocile 24 minuti dal lato del taglio. / Mescola miso, miele e aceto, spennella e rimetti in forno 6 minuti. / [riso] / Servi con edamame, sesamo e cipollotto.
+
+Tortino di quinoa, broccoli e cheddar|mo|PC|45|f|xab
+quinoa 60, broccoli 140, uova 1.3, cheddar 30, cipollotti 15, pangrattato 10, yogurt_greco 40, paprika_aff 0.5, o6, s1
+[quinoa] / Lessa i broccoli 5 minuti e tritali. / [F190] / Mescola quinoa, broccoli, uova, formaggio, cipollotto, paprika e sale. / Versa in uno stampo unto, copri con pangrattato e cuoci 25 minuti. Servi con lo yogurt.
+
+Strudel salato di verza e salsiccia|mo|C|55|f|xk
+sfoglia 70, verza 150, salsiccia 65, cipolle 40, mele 50, senape 4, uova 0.1, semi_finocchio 0.5, o3, pepe 0.2
+Rosola salsiccia sbriciolata e cipolla nell'olio, unisci verza a striscioline, mela e semi di finocchio e cuoci 15 minuti. / Fai raffreddare e asciugare bene. / [F200] / Spalma la sfoglia di senape, farcisci, arrotola e spennella con l'uovo. / Cuoci 28 minuti.
+
+Couscous di cavolfiore con pollo e melograno|mo|PC|25|r|x
+cavolfiore 250, petto_pollo 140, melograno 40, mandorle 14, menta 3, prezzemolo 5, limoni 0.4, feta 25, cumino 0.5, o11, s2
+Frulla il cavolfiore crudo fino a ottenere dei granelli e saltalo in padella con un terzo dell'olio per 5 minuti. / Rosola il pollo a cubetti con cumino e sale per 8 minuti. / Mescola tutto con erbe, limone, mandorle, feta, melograno e il resto dell'olio.
+
+Toast di pane di segale con hummus di barbabietola|mo|P|15|r|x
+pane_segale 90, barbabietola 80, ceci 120, tahina 8, limoni 0.3, uova 1, aneto 1, cumino 0.3, o5, s1
+Frulla barbabietola, ceci, tahina, limone, cumino, olio e sale con poca acqua. / Cuoci l'uovo 7 minuti. / Tosta il pane e spalma l'hummus. / Completa con l'uovo a metà e l'aneto.
+
+Wrap di lattuga con tofu, mango e arachidi|mo|P|20||x
+tofu 170, lattuga 90, mango 90, carote 50, arachidi 14, soia 9, lime 0.4, burro_arachidi 8, spaghetti_riso 35, menta 2, o6
+[tofu] / Rosola il tofu nell'olio e glassalo con metà soia. / Ammolla gli spaghetti di riso in acqua bollente e scolali. / Mescola burro d'arachidi, lime, soia e poca acqua. / Farcisci le foglie di lattuga con spaghetti, tofu, mango, carote, menta, arachidi e salsa.
+
+Penne al ragù di funghi e lenticchie|mo|PC|40||xa
+penne 80, funghi 120, lenticchie_scatola 90, carote 30, sedano 20, cipolle 30, passata 120, soia 4, rosmarino 0.5, parmigiano 8, o9, s1
+[trito] / Unisci i funghi tritati e cuocili finché sono asciutti e dorati. / Aggiungi lenticchie, passata, soia e rosmarino e cuoci 18 minuti. / [pasta] / Condisci e completa con il parmigiano.
+
+Sushi bowl di salmone cotto e cavolo viola|mo|P|25||x
+riso_sushi 70, salmone 100, cavolo_viola 60, mele 60, avocado 40, soia 8, aceto_riso 8, zucchero 2, nori 1, sesamo 3, o2
+[riso] / Condisci il riso tiepido con aceto e zucchero. / Cuoci il salmone in padella con l'olio e sfaldalo. / Componi la ciotola con cavolo sottilissimo, mela a fiammifero e avocado. / Completa con soia, nori e sesamo.

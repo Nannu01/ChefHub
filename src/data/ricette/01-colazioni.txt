@@ -94,7 +94,7 @@ Skyr bowl mirtilli e limone|mo|B|5||
 yogurt_greco 200, mirtilli 80, muesli 35, limoni 0.2, miele 8
 Mescola lo yogurt con la scorza grattugiata del limone e il miele. / Copri con mirtilli e granola.
 
-Parfait ai cachi e zenzero|mo|B|8||x
+Parfait alle pere e zenzero|mo|B|8||x
 yogurt_greco 170, pere 130, muesli 35, zenzero 3, miele 8
 Frulla o schiaccia la pera matura con lo zenzero grattugiato. / Alterna in un bicchiere yogurt, crema di pera e granola. / Finisci con il miele.
 
@@ -490,7 +490,7 @@ Gallette, avocado e uovo sodo|mo|B|12||
 gallette 32, avocado 75, uova 1, limoni 0.1, paprika_aff 0.5, s1
 Cuoci l'uovo sodo per 9 minuti e taglialo a fettine. / Schiaccia l'avocado con limone e sale sulle gallette. / Copri con l'uovo e spolvera di paprika.
 
-Miglio dolce di riso, latte e cannella|pt|B|35||ck
+Arroz doce, riso al latte e cannella|pt|B|35||ck
 riso_sushi 45, latte 250, zucchero 12, cannella 1, limoni 0.1
 Porta a bollore il latte con scorza di limone e zucchero. / Unisci il riso e cuoci 28 minuti a fuoco dolcissimo, mescolando spesso. / Servi tiepido con la cannella.
 

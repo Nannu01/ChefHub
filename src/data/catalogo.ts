@@ -19,7 +19,7 @@ fam('me', 'me gr es tr ma tn dz ly eg lb sy il ps jo ir iq hr pt cy al mt ge am 
 fam('eu', 'eu fr de gb ie at ch be nl dk se no fi pl cz sk hu ro bg rs ua ru lt ee');
 fam('am', 'am us ca br ar pe cl co ve ec cu jm do pr uy bo hn sv tt ht');
 fam('as', 'as cn hk jp kr th vn id my sg ph tw kh la mm mn uz');
-fam('mo', 'mo et sn ng gh ke za tz au nz');
+fam('mo', 'mo et sn gm ng gh ke za tz cv au nz');
 
 export const MACRO: Record<string, string> = {
   pasta: 'Cuoci la pasta in abbondante acqua bollente salata e scolala al dente, tenendo da parte una tazza di acqua di cottura.',

@@ -49,7 +49,7 @@ for (const r of RECIPES) {
   // un ingrediente crudo in lista deve comparire nei passaggi
   const text = r.steps.join(' ').toLowerCase();
   for (const id of RAW) if (ids.includes(id)) {
-    const w = { petto_pollo: /poll|carne/, cosce_pollo: /poll|carne/, macinato_manzo: /carne|manzo|macinat|polpett|ragù|hamburger/, salsiccia: /salsicc|carne/, lonza: /carne|lonza|maiale/, merluzzo: /merluzz|pesc|filett/, salmone: /salmon|pesc|filett/, gamberi: /gamber|pesc/, uova: /uov|tuorl|album|frittata/ }[id]!;
+    const w = { petto_pollo: /poll|carne/, cosce_pollo: /poll|carne/, macinato_manzo: /carne|manzo|macinat|polpett|ragù|burger/, salsiccia: /salsicc|carne/, lonza: /carne|lonza|maiale/, merluzzo: /merluzz|pesc|filett/, salmone: /salmon|pesc|filett/, gamberi: /gamber|pesc/, uova: /uov|tuorl|album|frittata/ }[id]!;
     if (!w.test(text)) bad(r, `${id} non compare nei passaggi`);
   }
 }
