@@ -1,5 +1,5 @@
 import { Camera, ChevronRight, ClipboardPaste, ImagePlus, Loader2, Plus, Sparkles, Trash2 } from 'lucide-react';
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useRef, useState, useMemo } from 'react';
 import { CUISINES, MEALS, type Cuisine, type MealType, type Recipe } from '../data/recipes';
 import { INGREDIENTS, isStaple, type Ingredient } from '../data/ingredients';
 import { aiFridge, aiRecipe, type FridgeItem } from '../lib/ai';
@@ -125,11 +125,14 @@ export function Fridge({ image }: { image?: string }) {
   const once = useRef(false);
   useEffect(() => { if (image && !once.current) { once.current = true; void scan(image); } });
   const flip = (id: string) => { buzz(); setHave((h) => { const n = new Set(h); if (!n.delete(id)) n.add(id); return n; }); };
-  const opened = new Set([...found.filter((f) => f.opened && f.id).map((f) => f.id!), ...s.pantry.filter((l) => l.opened).map((l) => l.id)]);
-  const ideas = allRecipes(s).filter((r) => fits(r, s.profile, (id) => ingById(id, s), { time: false })).map((r) => {
+  const ideas = useMemo(() => {
+    const opened = new Set([...found.filter((f) => f.opened && f.id).map((f) => f.id!), ...s.pantry.filter((l) => l.opened).map((l) => l.id)]);
+    return allRecipes(s).filter((r) => fits(r, s.profile, (id) => ingById(id, s), { time: false })).map((r) => {
     const need = r.ings.filter((x) => { const i = ingById(x.id, s); return i && !isStaple(i); }), ok = need.filter((x) => have.has(x.id));
     return { r, ok, miss: need.filter((x) => !have.has(x.id)), sc: ok.length / Math.max(1, need.length) + ok.length * 0.08 + ok.filter((x) => opened.has(x.id)).length * 0.15 };
   }).filter((x) => x.ok.length > 1 || (x.ok.length === 1 && x.miss.length < 3)).sort((a, b) => b.sc - a.sc).slice(0, 10);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [have, found, s.profile, s.pantry, s.userRecipes]);
   const search = q.length > 1 ? INGREDIENTS.filter((i) => !have.has(i.id) && norm([i.name, ...i.aliases].join(' ')).includes(norm(q))).slice(0, 8) : [];
   return (
     <Full title="Cosa cucino con quello che ho?">

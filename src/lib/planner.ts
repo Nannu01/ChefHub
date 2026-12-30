@@ -212,7 +212,7 @@ const MAIN = ['pollo', 'manzo', 'maiale', 'agnello', 'pesce', 'crostacei', 'legu
 const PASTA = new Set('spaghetti penne pasta_int gnocchi lasagne tortellini tagliatelle orecchiette fregola ravioli tagliatelle_fresche'.split(' '));
 
 /** Premia ciò che è di stagione, scoraggia ciò che costerebbe caro o arriverebbe da lontano */
-const seasonScore = (r: Recipe, month: number) => { const x = recipeSeason(r, month); return x.out * 1.1 - Math.min(2, x.best) * 0.5; };
+const seasonScore = (r: Recipe, month: number) => { const x = recipeSeason(r, month); return x.out * 2.2 - Math.min(2, x.best) * 0.5; };
 
 export function makeScorer(ctx: PlanCtx, month = monthOf(ctx.shopDate)) {
   const tg = targets(ctx.profile);

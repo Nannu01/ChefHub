@@ -7,7 +7,7 @@ import { short, today } from '../lib/dates';
 import type { ShopItem } from '../lib/planner';
 import { eur, STORES } from '../lib/prices';
 import { refreshObserved } from '../lib/observed';
-import { addManual, buy, dropManual, forget, ingById, toggleManual, unbuy, useStore, useWeek } from '../lib/store';
+import { addManual, buy, dropManual, forget, ingById, toggleManual, unbuy, useStore, useWeek, weekView } from '../lib/store';
 import { fmtPack, fmtQty } from '../ui/format';
 import { Bar, Count, Empty, go, home, Icon, Pill, Ring, Tick, toast } from '../ui/kit';
 import { Emo } from '../ui/emo';
@@ -21,7 +21,7 @@ const TONE: Record<Dept, string> = { V: 'prato', C: 'corallo', P: 'cielo', S: 'r
 export function Shop({ week }: { week: string }) {
   const s = useStore(), v = useWeek(week), [txt, setTxt] = useState(''), [busy, setBusy] = useState(false), [shut, setShut] = useState<string[]>([]);
   const st = STORES[s.profile.store], manual = s.manual[week] ?? [], t = today();
-  const got = Object.entries(v.bought), total = v.sim.shop.length + got.length, left = v.sim.shop.length + manual.filter((m) => !m.done).length;
+  const got = Object.entries(v.bought), total = v.sim.shop.length + got.length;
   const byDept = (Object.keys(DEPTS) as Dept[]).map((d) => ({ d, items: v.sim.shop.filter((x) => ingById(x.id, s)?.dept === d) })).filter((x) => x.items.length);
   const text = () => [`🛒 Spesa ${short(week)} (${st.name})`, ...byDept.map(({ d, items }) => `\n${DEPTS[d].name}\n${items.map((x) => { const i = ingById(x.id, s)!; return `☐ ${i.name}: ${fmtPack(i, x.packs, x.price.pack)}`; }).join('\n')}`), manual.length ? `\nAltro\n${manual.filter((m) => !m.done).map((m) => `☐ ${m.name}`).join('\n')}` : '', `\nTotale previsto: ${eur(v.sim.cost)}`].join('\n');
   const copy = async () => { try { await navigator.clipboard.writeText(text()); toast('Lista copiata', '📋'); } catch { toast('Non riesco a copiare la lista', '😕'); } };
@@ -31,7 +31,9 @@ export function Shop({ week }: { week: string }) {
   const missing = v.sim.shop.filter((x) => x.price.source === 'mancante').length;
   // ciò che è in casa da prima e che il piano usa: resta visibile, così se non c'è più si può rimettere in lista
   const home0 = v.sim.atHome.filter((h) => !v.bought[h.id] && ingById(h.id, s));
-  const take = (x: ShopItem, el: Element) => { buy(week, x.id); buzz(12); if (left === 1) { burst(el, undefined, 26); buzz([20, 60, 30]); toast('Spesa finita. Ottimo lavoro!', '🎉'); } };
+  // si guarda lo stato di adesso, non quello del disegno: spuntando in fretta l'ultimo prodotto può non essere l'ultimo toccato
+  const party = (el: Element | null) => { const n = useStore.getState(); if (weekView(week, n).sim.shop.length || (n.manual[week] ?? []).some((m) => !m.done)) return; burst(el, undefined, 26); buzz([20, 60, 30]); toast('Spesa finita. Ottimo lavoro!', '🎉'); };
+  const take = (x: ShopItem, el: Element) => { buy(week, x.id); buzz(12); party(el); };
   return (
     <div className="page">
       <WeekNav week={week} />
@@ -50,7 +52,7 @@ export function Shop({ week }: { week: string }) {
           <section key={d}><button className="row g10" style={{ width: '100%', marginBottom: 8, minHeight: 44 }} aria-expanded={open} onClick={() => setShut(open ? [...shut, d] : shut.filter((x) => x !== d))}><Icon e={DEPTS[d].emoji} size={27} tone={TONE[d]} /><h2 className="grow">{DEPTS[d].name}</h2><Pill color={TONE[d]}>{items.length}</Pill><ChevronDown size={20} color="var(--faint)" style={{ transition: 'transform .25s', transform: open ? 'none' : 'rotate(-90deg)' }} /></button>
             {open && <div className="card list" style={{ padding: '3px 14px' }}>{items.map((x) => <Row key={x.id} x={x} t={t} take={take} />)}</div>}</section>); })}
         <section><div className="row g10" style={{ marginBottom: 8 }}><Icon e="✍️" size={27} tone="viola" /><h2>Altro</h2></div><div className="card list" style={{ padding: '3px 14px' }}>
-          {manual.map((m) => <div key={m.uid} className={`item ${m.done ? 'done' : ''}`}><button className="row grow" onClick={() => { buzz(); toggleManual(week, m.uid); }} aria-pressed={m.done}><Tick on={m.done} /><span className="nm b">{m.name}</span></button><button className="icon-btn plain" aria-label={`Elimina ${m.name}`} onClick={() => dropManual(week, m.uid)}><Trash2 size={18} color="var(--faint)" /></button></div>)}
+          {manual.map((m) => <div key={m.uid} className={`item ${m.done ? 'done' : ''}`}><button className="row grow" onClick={(e) => { buzz(); toggleManual(week, m.uid); if (!m.done) party(e.currentTarget); }} aria-pressed={m.done}><Tick on={m.done} /><span className="nm b">{m.name}</span></button><button className="icon-btn plain" aria-label={`Elimina ${m.name}`} onClick={() => dropManual(week, m.uid)}><Trash2 size={18} color="var(--faint)" /></button></div>)}
           <form className="item" onSubmit={(e) => { e.preventDefault(); if (txt.trim()) { addManual(week, txt.trim()); setTxt(''); } }}><input className="grow b" style={{ border: 0, background: 'none', outline: 'none', minHeight: 44, fontSize: 16 }} placeholder="Aggiungi qualcosa…" value={txt} onChange={(e) => setTxt(e.target.value)} aria-label="Nuovo prodotto" /><button className="icon-btn" style={{ background: 'var(--lime)' }} aria-label="Aggiungi"><Plus size={20} strokeWidth={3} /></button></form>
         </div></section>
         {home0.length > 0 && <section><div className="row g10" style={{ marginBottom: 8 }}><Icon e="♻️" size={27} tone="menta" /><h2>Già aperti, li riuso io</h2></div><div className="card mint col g8"><span className="sm">Non li ricomprare: finiscono nei piatti di questa settimana. Se qualcosa non c’è più, toccalo e torna in lista.</span><div className="row g6 wrap">{home0.map((h) => { const i = ingById(h.id, s)!; return <button key={h.id} className="chip" aria-label={`Non ho più ${i.name}`} onClick={() => { forget(h.id); buzz(); toast(`${i.name} torna in lista se serve`, '🛒'); }}><Emo e={ingEmoji(i)} size={20} />{i.name} <span className="muted">{fmtQty(i, h.qty)}</span> ✕</button>; })}</div></div></section>}

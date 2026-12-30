@@ -2,6 +2,8 @@
 
 App Android in italiano per pianificare i pasti della settimana: crea il menù su misura, scrive la lista della spesa, tiene il conto del budget e fa in modo che ciò che apri venga finito.
 
+![Le schermate di ChefHub: oggi, settimana, spesa e ricettario](docs/schermate.webp)
+
 **Scarica l'APK:** cartella [`release/`](release) di questo repository, il file con il numero più alto. Serve Android 8 o successivo.
 
 ## Cosa fa
