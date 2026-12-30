@@ -167,6 +167,7 @@ export const ALLERGENS: { id: string; name: string; emoji: string }[] = [
   { id: 'glutine', name: 'Glutine', emoji: '🌾' }, { id: 'latticini', name: 'Latticini', emoji: '🧀' }, { id: 'uova', name: 'Uova', emoji: '🥚' },
   { id: 'pesce', name: 'Pesce', emoji: '🐟' }, { id: 'crostacei', name: 'Crostacei e molluschi', emoji: '🦐' }, { id: 'guscio', name: 'Frutta a guscio', emoji: '🌰' },
   { id: 'arachidi', name: 'Arachidi', emoji: '🥜' }, { id: 'soia', name: 'Soia', emoji: '🫘' }, { id: 'sesamo', name: 'Sesamo', emoji: '🥯' },
+  { id: 'sedano', name: 'Sedano', emoji: '🥬' }, { id: 'senape', name: 'Senape', emoji: '🌭' }, { id: 'solfiti', name: 'Solfiti (vino, aceto)', emoji: '🍷' },
 ];
 export const DISLIKES: { id: string; name: string; emoji: string; tags: string[] }[] = [
   { id: 'funghi', name: 'Funghi', emoji: '🍄', tags: ['funghi'] }, { id: 'olive', name: 'Olive', emoji: '🫒', tags: ['olive'] },

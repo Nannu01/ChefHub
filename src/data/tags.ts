@@ -29,8 +29,9 @@ export function tagsOf(r: Recipe, { look, cost, today, factor = 1 }: TagInput): 
   const known = !n.partial, breakfast = r.meals.length === 1 && r.meals[0] === 'B';
   if (r.time <= 15) out.push('veloce');
   if (cost > 0 && cost <= (breakfast ? 0.9 : 1.6)) out.push('economico');
-  if (known && n.prot * factor >= (breakfast ? 20 : 32)) out.push('proteico');
-  if (known && n.kcal * factor < (breakfast ? 330 : 470)) out.push('leggero');
+  // tante proteine anche rispetto alle calorie: altrimenti basta un piatto abbondante
+  if (known && n.prot * factor >= (breakfast ? 20 : 30) && (n.prot * 4) / n.kcal >= (breakfast ? 0.2 : 0.25)) out.push('proteico');
+  if (known && n.kcal * factor < (breakfast ? 340 : 520)) out.push('leggero');
   const s = recipeSeason(r, monthOf(today));
   if (s.best > 0 && !s.out) out.push('stagione');
   for (const x of ['creativo', 'classico', 'comfort', 'bambini'] as const) if (r.tags.includes(x)) out.push(x);

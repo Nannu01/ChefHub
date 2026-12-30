@@ -55,7 +55,7 @@ export function App() {
   useEffect(() => {
     if (!ready) return;
     // la app può restare aperta per giorni: si rimette in pari ogni volta che torna in primo piano
-    const sync = () => { if (!document.hidden) syncDay(); };
+    const sync = () => { if (document.hidden) return; syncDay(); if (useUI.getState().week < thisWeek()) useUI.setState({ week: '' }); };
     sync();
     document.addEventListener('visibilitychange', sync);
     return () => document.removeEventListener('visibilitychange', sync);

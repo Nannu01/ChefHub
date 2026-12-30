@@ -58,7 +58,7 @@ carote|Carote|V|g|1000|1.29|35,1.1,7.6,0.2|80|14|18||carota|en:carrots
 cipolle|Cipolle dorate|V|g|1000|1.39|28,1,5.7,0.1|120|20|25||cipolla,cipolla dorata,cipolla bianca|en:onions
 cipolla_rossa|Cipolla rossa|V|g|150|0.35|28,1,5.7,0.1|150|7|20||cipolle rosse,cipolla rossa di tropea,cipolle rosse di tropea|en:red-onions
 aglio|Aglio|V|pz|10|0.79|41,0.9,8.4,0.6|5|20|40||spicchio di aglio,spicchi di aglio|en:garlic
-sedano|Sedano|V|g|500|1.29|20,2.3,2.4,0.2|60|8|9||costa di sedano,coste di sedano|en:celery
+sedano|Sedano|V|g|500|1.29|20,2.3,2.4,0.2|60|8|9|sedano|costa di sedano,coste di sedano|en:celery
 patate|Patate|V|g|1500|2.19|77,2,17,0.1|180|20|21||patata|en:potatoes
 spinaci|Spinaci freschi|V|g|250|1.79|23,2.9,1.5,0.4|0|2|5||spinacini,spinacino|en:fresh-spinachs
 insalata|Insalata mista in busta|V|g|150|1.19|17,1.5,2,0.2|0|2|5||insalata,misticanza,lattughino|en:salads
@@ -97,7 +97,7 @@ fesa_tacchino|Fesa di tacchino a fette|C|g|400|4.99|107,24,0,1.2|100|1|4|carne,p
 salmone|Filetto di salmone|P|g|250|6.49|205,20,0,13.5|125|1|3|pesce|salmone,tranci di salmone,salmone fresco|en:salmon-fillets
 merluzzo|Filetti di merluzzo surgelati|G|g|400|5.49|75,17,0,0.6|130|1|180|pesce|merluzzo,nasello,filetti di merluzzo|en:cod-fillets
 orata|Filetti di orata|P|g|250|6.29|120,20,0,4.2|125|1|2|pesce|orata,branzino,filetti di branzino|en:sea-breams
-gamberi|Code di gambero surgelate|G|g|300|5.49|75,17,0.5,0.7|10|1|180|crostacei|gamberi,gamberetti,mazzancolle,code di gambero|en:shrimps
+gamberi|Code di gambero surgelate|G|g|300|5.49|75,17,0.5,0.7|10|1|180|crostacei,solfiti|gamberi,gamberetti,mazzancolle,code di gambero|en:shrimps
 cozze|Cozze|P|g|1000|3.49|22,3,0.9,0.7|0|1|2|crostacei|cozza|en:mussels
 tonno|Tonno sott'olio|D|g|240|3.29|190,25,0,10|80|2|700|pesce|tonno,tonno in scatola,tonno sott'olio,tonno sgocciolato|en:canned-tunas
 tonno_nat|Tonno al naturale|D|g|168|3.19|103,25,0,0.3|56|2|700|pesce|tonno al naturale|en:tunas-in-brine
@@ -182,17 +182,17 @@ bevanda_avena|Bevanda d'avena|D|ml|1000|1.69|45,0.8,7.5,1.4|0|4|200|glutine|latt
 hummus|Hummus|L|g|200|1.99|270,7,12,21|0|3|25|legumi,sesamo||en:hummus
 piselli|Piselli surgelati|G|g|450|1.49|75,5.5,9.5,0.5|0|60|300|legumi|piselli,pisellini,piselli surgelati|en:frozen-peas
 spinaci_surg|Spinaci surgelati|G|g|450|1.49|25,3,1.2,0.5|0|60|300||spinaci surgelati|en:frozen-spinachs
-minestrone|Minestrone surgelato|G|g|750|2.19|40,2.2,6,0.4|0|60|300|legumi|minestrone,verdure miste|en:mixed-vegetables-for-soup
+minestrone|Minestrone surgelato|G|g|750|2.19|40,2.2,6,0.4|0|60|300|legumi,sedano|minestrone,verdure miste|en:mixed-vegetables-for-soup
 edamame|Edamame surgelati|G|g|400|2.99|120,11,7,5|0|60|300|soia,legumi||en:edamame
-vino_bianco|Vino bianco da cucina|K|ml|500|1.19|70,0,0.5,0|0|20|400||vino bianco,vino|en:white-wines
-aceto|Aceto di vino|K|ml|500|0.79|20,0,0.6,0|0|400|900|base|aceto|en:vinegars
-aceto_bals|Aceto balsamico|K|ml|250|2.19|100,0.5,23,0|0|400|900|base|aceto balsamico di modena,aceto balsamico|en:balsamic-vinegars
+vino_bianco|Vino bianco da cucina|K|ml|500|1.19|70,0,0.5,0|0|20|400|solfiti|vino bianco,vino|en:white-wines
+aceto|Aceto di vino|K|ml|500|0.79|20,0,0.6,0|0|400|900|base,solfiti|aceto|en:vinegars
+aceto_bals|Aceto balsamico|K|ml|250|2.19|100,0.5,23,0|0|400|900|base,solfiti|aceto balsamico di modena,aceto balsamico|en:balsamic-vinegars
 soia|Salsa di soia|K|ml|150|1.69|60,8,6,0|0|180|500|soia,glutine|salsa di soia|en:soy-sauces
-senape|Senape|K|g|200|1.19|100,5,6,6|0|60|300||senape di digione|en:mustards
-maionese|Maionese|K|g|250|1.79|690,1,2,75|0|45|150|uova,animale||en:mayonnaises
+senape|Senape|K|g|200|1.19|100,5,6,6|0|60|300|senape|senape di digione|en:mustards
+maionese|Maionese|K|g|250|1.79|690,1,2,75|0|45|150|uova,animale,senape||en:mayonnaises
 tahina|Tahina|K|g|200|3.29|620,19,14,54|0|90|300|sesamo|tahin,crema di sesamo|en:tahini
 sesamo|Semi di sesamo|K|g|100|1.49|600,18,12,50|0|120|300|sesamo|semi di sesamo,sesamo|en:sesame-seeds
-curry|Curry in polvere|K|g|40|1.49|325,13,30,14|0|400|700||curry|en:curry-powders
+curry|Curry in polvere|K|g|40|1.49|325,13,30,14|0|400|700|senape|curry|en:curry-powders
 curcuma|Curcuma|K|g|40|1.39|350,8,58,10|0|400|700|||en:turmeric
 cumino|Cumino|K|g|40|1.49|375,18,34,22|0|400|700|||en:cumin
 paprika|Paprika|K|g|40|1.39|280,14,20,13|0|400|700||paprica,paprika dolce,paprika affumicata|en:paprika
@@ -201,7 +201,7 @@ cannella|Cannella|K|g|30|1.39|250,4,27,1.2|0|400|700||cannella in polvere|en:cin
 origano|Origano|K|g|15|0.99|265,9,26,4|0|400|700|base|origano secco|en:oregano
 rosmarino|Rosmarino|K|g|20|0.99|130,3.3,14,6|0|14|20|base|rametto di rosmarino|en:rosemary
 zafferano|Zafferano|K|g|0.5|2.49|310,11,61,6|0|400|700||bustina di zafferano|en:saffron
-dado|Dado vegetale|K|g|100|1.69|230,10,20,10|10|200|400||brodo vegetale,brodo,dado,brodo di carne|en:vegetable-bouillon-cubes
+dado|Dado vegetale|K|g|100|1.69|230,10,20,10|10|200|400|sedano|brodo vegetale,brodo,dado,brodo di carne|en:vegetable-bouillon-cubes
 olio|Olio extravergine d'oliva|K|ml|1000|8.49|900,0,0,100|0|200|500|base|olio,olio di oliva,olio extravergine di oliva,olio evo|en:extra-virgin-olive-oils
 olio_semi|Olio di semi|K|ml|1000|2.19|900,0,0,100|0|200|500|base|olio di semi,olio di semi di girasole,olio di arachidi|en:sunflower-oils
 sale|Sale|K|g|1000|0.45|0,0,0,0|0|999|999|base|sale fino,sale grosso|en:salts

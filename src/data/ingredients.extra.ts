@@ -10,7 +10,7 @@ bietole|Bietole|V|g|500|1.69|19,1.8,2.1,0.2|0|3|5||bieta,erbette,coste|en:chards
 cicoria|Cicoria|V|g|500|1.69|17,1.7,1.7,0.2|0|3|5||catalogna|en:chicory
 cime_rapa|Cime di rapa|V|g|500|1.99|25,3,2.8,0.3|0|3|5||friarielli,broccoletti|en:turnip-greens
 carciofi|Carciofi|V|pz|4|2.79|47,3,5,0.2|90|3|6||carciofo|en:artichokes
-sedano_rapa|Sedano rapa|V|g|700|2.29|42,1.5,7,0.3|0|7|18||sedano di verona|en:celeriac
+sedano_rapa|Sedano rapa|V|g|700|2.29|42,1.5,7,0.3|0|7|18|sedano|sedano di verona|en:celeriac
 barbabietola|Barbabietole precotte|V|g|500|1.49|44,1.7,8,0.2|120|4|30||barbabietola,rapa rossa,rape rosse|en:cooked-beetroots
 ravanelli|Ravanelli|V|g|200|0.99|16,0.7,2,0.1|12|4|6||ravanello|en:radishes
 cipollotti|Cipollotti|V|g|200|1.19|32,1.8,4.7,0.2|25|5|7||cipollotto,cipolla fresca,cipollina|en:spring-onions
@@ -140,10 +140,10 @@ fave|Fave surgelate|G|g|450|2.19|70,6,8,0.5|0|60|300|legumi|fava,fave fresche|en
 pomodori_secchi|Pomodori secchi sott'olio|D|g|180|2.29|210,4,14,14|8|20|400||pomodoro secco|en:sun-dried-tomatoes
 carciofini|Carciofini sott'olio|D|g|180|2.49|120,1.8,4,11|15|14|400||cuori di carciofo|en:artichoke-hearts
 olive_verdi|Olive verdi|D|g|160|1.29|145,1,1.5,15|5|14|400|olive|olive verdi denocciolate|en:green-olives
-cetriolini|Cetriolini sott'aceto|D|g|180|1.29|20,0.8,2.5,0.2|8|30|500||cetrioli sott'aceto,sottaceti|en:pickles
+cetriolini|Cetriolini sott'aceto|D|g|180|1.29|20,0.8,2.5,0.2|8|30|500|senape|cetrioli sott'aceto,sottaceti|en:pickles
 jalapeno|Jalapeño a fette|D|g|110|1.69|25,1,3.5,0.5|0|20|400|piccante|jalapeno|en:pickled-jalapenos
 ketchup|Ketchup|K|g|450|1.79|105,1.3,24,0.1|0|60|400|||en:ketchup
-salsa_bbq|Salsa barbecue|K|g|250|1.69|150,1,35,0.5|0|60|300||salsa bbq|en:barbecue-sauces
+salsa_bbq|Salsa barbecue|K|g|250|1.69|150,1,35,0.5|0|60|300|senape|salsa bbq|en:barbecue-sauces
 salsa_piccante|Salsa sriracha|K|ml|150|2.49|110,1.5,24,0.8|0|180|400|piccante|sriracha,tabasco,salsa piccante|en:hot-sauces
 worcester|Salsa Worcester|K|ml|140|1.99|90,1,21,0.1|0|200|500|pesce,glutine|worcestershire|en:worcestershire-sauce
 salsa_pesce|Salsa di pesce|K|ml|150|2.79|50,8,4,0|0|180|500|pesce|fish sauce,nuoc mam,nam pla|en:fish-sauces
@@ -157,7 +157,7 @@ miso|Miso|K|g|200|3.99|190,12,22,6|0|180|400|soia,glutine|pasta di miso|en:miso
 gochujang|Gochujang|K|g|200|3.99|230,5,46,2|0|180|400|piccante,soia,glutine|pasta di peperoncino coreana|en:gochujang
 harissa|Harissa|K|g|100|2.29|110,3,12,5|0|45|400|piccante||en:harissa
 aceto_riso|Aceto di riso|K|ml|250|2.19|30,0,6,0|0|400|900|||en:rice-vinegars
-aceto_mele|Aceto di mele|K|ml|500|1.19|20,0,0.8,0|0|400|900|||en:apple-cider-vinegars
+aceto_mele|Aceto di mele|K|ml|500|1.19|20,0,0.8,0|0|400|900|solfiti||en:apple-cider-vinegars
 olio_sesamo|Olio di sesamo|K|ml|150|3.49|900,0,0,100|0|180|400|sesamo||en:sesame-oils
 sciroppo_acero|Sciroppo d'acero|D|ml|250|5.49|270,0,67,0|0|120|600||maple syrup,sciroppo di agave|en:maple-syrups
 zucchero_canna|Zucchero di canna|D|g|500|1.79|385,0,96,0|0|900|900||zucchero grezzo|en:cane-sugar
@@ -173,19 +173,19 @@ nocciole|Nocciole|D|g|150|2.99|650,15,7,62|0|40|200|guscio|nocciola,granella di 
 semi_zucca|Semi di zucca|D|g|150|1.99|570,28,10,47|0|60|250|||en:pumpkin-seeds
 semi_girasole|Semi di girasole|D|g|200|1.49|590,21,12,50|0|60|250|||en:sunflower-seeds
 semi_lino|Semi di lino|D|g|250|1.69|500,19,3,40|0|60|250|||en:flax-seeds
-uvetta|Uvetta|D|g|200|1.49|300,2.5,70,0.5|0|60|300||uva passa,uva sultanina|en:raisins
+uvetta|Uvetta|D|g|200|1.49|300,2.5,70,0.5|0|60|300|solfiti|uva passa,uva sultanina|en:raisins
 datteri|Datteri|D|g|250|2.49|280,2.2,65,0.3|8|40|200||dattero|en:dates
-prugne_secche|Prugne secche|D|g|250|2.49|240,2.2,55,0.4|8|40|200||prugne denocciolate|en:prunes
-albicocche_secche|Albicocche secche|D|g|200|2.79|240,3.4,52,0.5|8|40|200|||en:dried-apricots
-mirtilli_rossi|Mirtilli rossi secchi|D|g|125|1.99|320,0.2,78,1.2|0|60|300||cranberry|en:dried-cranberries
+prugne_secche|Prugne secche|D|g|250|2.49|240,2.2,55,0.4|8|40|200|solfiti|prugne denocciolate|en:prunes
+albicocche_secche|Albicocche secche|D|g|200|2.79|240,3.4,52,0.5|8|40|200|solfiti||en:dried-apricots
+mirtilli_rossi|Mirtilli rossi secchi|D|g|125|1.99|320,0.2,78,1.2|0|60|300|solfiti|cranberry|en:dried-cranberries
 crema_nocciole|Crema di nocciole e cacao|D|g|400|3.49|540,6,57,31|0|90|300|guscio,latticini,soia,animale|nutella|en:hazelnut-spreads
 crema_mandorle|Crema di mandorle|D|g|200|4.99|620,22,8,54|0|90|300|guscio|burro di mandorle|en:almond-butters
 cornflakes|Corn flakes|D|g|375|1.69|378,7.5,83,0.9|0|30|250|glutine|cereali|en:corn-flakes
 caffe|Caffè macinato|D|g|250|4.29|2,0.1,0,0|0|30|300|base|caffè espresso,caffè|en:ground-coffees
 matcha|Tè matcha|D|g|30|6.99|300,28,38,5|0|90|300||matcha|en:matcha
 birra|Birra chiara|D|ml|660|1.49|35,0.3,2.6,0|0|1|200|glutine||en:lagers
-vino_rosso|Vino rosso da cucina|K|ml|500|1.29|75,0,0.5,0|0|20|400|||en:red-wines
-marsala|Marsala|K|ml|250|2.99|150,0,12,0|0|200|700|||en:marsala
+vino_rosso|Vino rosso da cucina|K|ml|500|1.29|75,0,0.5,0|0|20|400|solfiti||en:red-wines
+marsala|Marsala|K|ml|250|2.99|150,0,12,0|0|200|700|solfiti||en:marsala
 patatine|Patatine surgelate da forno|G|g|750|1.99|150,2.5,24,4.5|0|60|300||patate fritte,patatine fritte|en:frozen-french-fries
 wok_verdure|Verdure per wok surgelate|G|g|450|2.19|35,2,5,0.4|0|60|300|soia|misto wok,verdure orientali|en:frozen-stir-fry-vegetables
 carciofi_surg|Cuori di carciofo surgelati|G|g|450|3.29|35,2.7,2.5,0.3|0|60|300||carciofi surgelati|en:frozen-artichokes
