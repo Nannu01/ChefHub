@@ -1,6 +1,6 @@
 import type { Ingredient } from '../lib/types';
 const nf = (n: number, d = 0) => n.toLocaleString('it-IT', { maximumFractionDigits: d });
-const half = (n: number) => { const r = Math.round(n * 2) / 2; const w = Math.floor(r); return r === w ? String(w) : w ? `${w} e ½` : '½'; };
+const half = (n: number) => { if (n >= 4) return String(Math.round(n)); const r = Math.round(n * 2) / 2; const w = Math.floor(r); return r === w ? String(w) : w ? `${w} e ½` : '½'; };
 
 /** Quantità leggibile in cucina: "200 g", "1,2 kg", "2 (circa 380 g)", "1 cucchiaio" */
 export function fmtQty(i: Ingredient, q: number): string {

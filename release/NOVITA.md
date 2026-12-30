@@ -17,9 +17,9 @@
 **Meno pensieri**
 - Via la sezione Dispensa e frigo: ti chiedo solo com'è andata ieri
 - Le confezioni aperte tornano da sole nei piatti successivi, e ti dico quando conviene congelare
-- Menù più vario, con frutta e verdura di stagione
+- Menù più vario, più fedele al budget e con frutta e verdura di stagione
+- Nuove allergie da escludere: sedano, senape e solfiti
 
 **Corretto**
 - Pasta e noodles all'uovo non compaiono più nei menù vegani
 - Ciò che hai già comprato non torna più in lista a metà settimana
-- Nuove allergie: sedano, senape e solfiti
