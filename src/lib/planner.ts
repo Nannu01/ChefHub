@@ -1,6 +1,6 @@
 import { nutrition, recipeTags, type Lookup, type Nutrition, type Recipe } from '../data/recipes';
 import { isPerishable, isStaple } from '../data/ingredients';
-import { priceOf, type PriceCtx } from './prices';
+import { portionCost, priceOf, type PriceCtx } from './prices';
 import { monthOf, recipeSeason } from '../data/season';
 import { addDays, diffDays, weekday } from './dates';
 import { MEAL_SHARE, targets } from './nutrition';
@@ -219,16 +219,32 @@ const PASTA = new Set('spaghetti penne pasta_int gnocchi lasagne tortellini tagl
 /** Premia ciò che è di stagione, scoraggia ciò che costerebbe caro o arriverebbe da lontano */
 const seasonScore = (r: Recipe, month: number) => { const x = recipeSeason(r, month); return x.out * 2.2 - Math.min(2, x.best) * 0.5; };
 
+const RICE = new Set('riso basmati riso_int riso_venere riso_insalate riso_sushi'.split(' '));
+const BREAD = new Set('pane pancarre pane_pita piadina tortillas panini_burger baguette ciabatta focaccia pane_segale naan pasta_pizza taco_shell friselle'.split(' '));
+const baseOf = (r: Recipe) => { const has = (s: Set<string>) => r.ings.some((x) => s.has(x.id)); return has(PASTA) ? 'pasta' : has(RICE) ? 'riso' : has(BREAD) ? 'pane' : 'altro'; };
+/** Ingredienti dal gusto riconoscibile: ripeterli tre volte in una settimana si nota */
+const NEUTRAL = new Set('parmigiano latte burro panna uova yogurt yogurt_greco pecorino grana'.split(' '));
+const STRONG = new WeakMap<Recipe, string[]>();
+function strong(r: Recipe, look: Lookup) {
+  let x = STRONG.get(r);
+  if (!x) STRONG.set(r, (x = r.ings.filter((q) => { const i = look(q.id); return i && (i.dept === 'L' || i.dept === 'S' || i.dept === 'P' || i.dept === 'C') && !NEUTRAL.has(q.id); }).map((q) => q.id)));
+  return x;
+}
+
 export function makeScorer(ctx: PlanCtx, month = monthOf(ctx.shopDate)) {
   const tg = targets(ctx.profile);
   const nut = new Map<string, Nutrition>();
-  const info = new Map<string, { main: string[]; pasta: boolean; red: boolean; season: number }>();
+  const info = new Map<string, { main: string[]; base: string; pasta: boolean; red: boolean; season: number }>();
   for (const r of ctx.pool) {
     nut.set(r.id, nutrition(r, ctx.look));
     const t = recipeTags(r, ctx.look);
-    info.set(r.id, { main: MAIN.filter((m) => t.has(m)), pasta: r.ings.some((x) => PASTA.has(x.id)), red: t.has('manzo') || t.has('maiale') || t.has('agnello'), season: seasonScore(r, month) });
+    const main = MAIN.filter((m) => t.has(m));
+    // senza carne, pesce o legumi il protagonista è il formaggio, o l'uovo
+    if (!main.length) main.push(t.has('formaggio') ? 'formaggio' : t.has('uova') ? 'uova' : 'verdure');
+    info.set(r.id, { main, base: baseOf(r), pasta: r.ings.some((x) => PASTA.has(x.id)), red: t.has('manzo') || t.has('maiale') || t.has('agnello'), season: seasonScore(r, month) });
   }
   const byId = new Map(ctx.pool.map((r) => [r.id, r]));
+  const plant = ctx.profile.diet === 'vegana' || ctx.profile.diet === 'vegetariana';
   const liked = Object.values(ctx.profile.cuisines).some((v) => v);
 
   const evaluate = (slots: Slot[]): { s: number; sim: SimResult } => {
@@ -237,13 +253,14 @@ export function makeScorer(ctx: PlanCtx, month = monthOf(ctx.shopDate)) {
     s += sim.wasteValue * 5 + sim.missed * 10 + sim.leftovers.filter((l) => !l.freeze).length * 1.2 + sim.gap * 0.3 + sim.stockValue * 0.12;
     const days = new Map<string, Slot[]>();
     const count = new Map<string, number>(), world = new Map<Cuisine, number>();
+    const kinds = new Map<string, number>(), key = new Map<string, number>();
     let main = 0;
     for (const x of slots) {
       if (!days.has(x.date)) days.set(x.date, []);
       days.get(x.date)!.push(x);
       const c = (count.get(x.recipeId) ?? 0) + 1;
       count.set(x.recipeId, c);
-      if (c > 1) s += x.meal === 'B' ? (c > 2 ? 5 : 1) : 16;
+      if (c > 1) s += x.meal === 'B' ? (c > 2 ? 5 : 1) : c > 2 ? 32 : 16;
       const r = byId.get(x.recipeId);
       if (!r) continue;
       if (ctx.favorites.includes(r.id)) s -= 2;
@@ -252,6 +269,9 @@ export function makeScorer(ctx: PlanCtx, month = monthOf(ctx.shopDate)) {
       if (x.meal !== 'B') {
         main++;
         world.set(r.cuisine, (world.get(r.cuisine) ?? 0) + 1);
+        const f = info.get(r.id)!;
+        for (const k of [...f.main, 'b:' + f.base]) kinds.set(k, (kinds.get(k) ?? 0) + 1);
+        for (const k of strong(r, ctx.look)) key.set(k, (key.get(k) ?? 0) + 1);
         const v = ctx.profile.cuisines[r.cuisine];
         if (v === false) s += 14; else if (liked && v) s -= 1.5;
         if (weekday(x.date) < 5 && ctx.profile.blockers.some((b) => b === 'tempo' || b === 'stanchezza')) s += Math.max(0, r.time - 25) * 0.08;
@@ -259,6 +279,9 @@ export function makeScorer(ctx: PlanCtx, month = monthOf(ctx.shopDate)) {
     }
     // una settimana tutta cinese stanca: l'italiana invece può fare da filo conduttore
     if (main > 4) for (const [c, k] of world) s += Math.max(0, k - Math.ceil(main * (c === 'it' ? 0.65 : 0.4))) * 1.5;
+    // anche il gorgonzola più buono, al terzo piatto di fila, stufa
+    for (const [, k] of key) s += Math.max(0, k - 2) * 2.5;
+    for (const [m, k] of kinds) s += Math.max(0, k - Math.ceil(main * (m === 'legumi' && plant ? 0.65 : m === 'formaggio' || m === 'b:riso' ? 0.25 : 0.36))) * 2.2;
     let red = 0, prev: string[] = [];
     for (const [, xs] of [...days].sort((a, b) => a[0].localeCompare(b[0]))) {
       let kcal = 0, prot = 0, share = 0, pasta = 0, partial = false;
@@ -308,6 +331,17 @@ function* planSteps({ dates, keep, ctx, seed = Date.now(), iterations = 2600 }: 
     if (!pools[m].length) pools[m] = ctx.pool.filter((r) => r.meals.includes(m) && fits(r, profile, look, { time: false }));
     if (!pools[m].length) missing.push(m);
   }
+  // i candidati migliori in testa: costo, proteine, stagione e gusti presi uno per uno, con un po' di caso per variare
+  const heads = profile.adults + profile.kids * KID_PORTION, share = profile.meals.reduce((t, m) => t + MEAL_SHARE[m], 0);
+  for (const m of profile.meals) {
+    const purse = (profile.budget * MEAL_SHARE[m]) / Math.max(0.1, dates.length * heads * share), prot = tg.prot * MEAL_SHARE[m];
+    const rank = new Map(pools[m].map((r) => {
+      const f = factorFor(r, m, tg.kcal, look, nut), n = nut.get(r.id)!, v = profile.cuisines[r.cuisine];
+      const lack = n.partial ? 0 : Math.max(0, 1 - (n.prot * f) / prot);
+      return [r.id, Math.max(0, (portionCost(r.ings, ctx.prices) * f) / purse - 0.75) * 4 + lack * (profile.goal === 'mantenimento' ? 3 : 6) + seasonScore(r, month) * 0.5 + (v === false ? 4 : v ? -0.4 : 0) + rnd() * 2];
+    }));
+    pools[m] = [...pools[m]].sort((a, b) => rank.get(a.id)! - rank.get(b.id)!);
+  }
   // per finire ciò che si apre serve sapere al volo quali ricette lo usano
   const using = new Map<string, Recipe[]>();
   for (const m of profile.meals) for (const r of pools[m]) for (const x of r.ings) {
@@ -316,7 +350,7 @@ function* planSteps({ dates, keep, ctx, seed = Date.now(), iterations = 2600 }: 
     const k = m + i.id;
     if (using.has(k)) using.get(k)!.push(r); else using.set(k, [r]);
   }
-  const pick = (m: MealType) => pools[m][Math.floor(rnd() * pools[m].length)];
+  const pick = (m: MealType) => pools[m][Math.floor(rnd() ** 2.2 * pools[m].length)];
   const mk = (date: string, meal: MealType, r: Recipe): Slot => ({ date, meal, recipeId: r.id, factor: factorFor(r, meal, tg.kcal, look, nut) });
   const fixed = keep.filter((k) => k.locked || k.cooked || k.skipped);
   const key = (s: { date: string; meal: MealType }) => s.date + s.meal;
