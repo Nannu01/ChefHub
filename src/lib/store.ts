@@ -183,43 +183,55 @@ export function syncDay() {
   set((s) => {
     const needed = new Set(Object.values(s.cookLog).flat().map((c) => c.uid));
     const cookLog = Object.fromEntries(Object.entries(s.cookLog).filter(([k]) => k.slice(0, 10) >= addDays(t, -14)));
-    const pantry = s.pantry.filter((l) => {
+    // carne, pesce e pane arrivati a scadenza: il piano aveva chiesto di porzionarli e congelarli
+    const iced = s.pantry.map((l) => { const i = ingById(l.id, s); if (!i || l.frozen || !canFreeze(i) || l.qty <= 0) return l; const d = diffDays(lotExpiry(i, l), t); return d > 0 && d <= 7 ? { ...l, frozen: true } : l; });
+    const pantry = iced.filter((l) => {
       const i = ingById(l.id, s);
       if (!i) return false;
       if (l.qty <= 0) return needed.has(l.uid);
-      return diffDays(lotExpiry(i, l), t) <= (canFreeze(i) && !l.opened ? 60 : 2);
+      return diffDays(lotExpiry(i, l), t) <= 2;
     });
     return { pantry, cookLog };
   });
 }
 
+/** Le confezioni di un acquisto hanno uid "<acquisto>#<numero>": aprirne una non apre le altre */
+const ofBuy = (u: string) => (l: PantryLot) => l.uid === u || l.uid.startsWith(u + '#');
 export function buy(week: string, id: string) {
-  const s = get();
+  const s = get(), i = ingById(id, s);
   const item = weekView(week, s).sim.shop.find((x) => x.id === id);
-  if (!item) return;
-  const u = uid(), t = today(), prev = s.bought[week]?.[id];
-  // acquisto aggiuntivo della stessa cosa: si somma al precedente
-  if (prev) {
-    set({
-      pantry: s.pantry.some((l) => l.uid === prev.uid) ? s.pantry.map((l) => (l.uid === prev.uid ? { ...l, qty: l.qty + item.packs * item.price.pack } : l)) : [...s.pantry, { uid: prev.uid, id, qty: item.packs * item.price.pack, opened: null, bought: t }],
-      bought: { ...s.bought, [week]: { ...s.bought[week], [id]: { ...prev, packs: prev.packs + item.packs, total: prev.total + item.total } } },
-    });
-    return;
-  }
+  if (!item || !i) return;
+  const t = today(), prev = s.bought[week]?.[id], u = prev?.uid ?? uid(), from = prev?.packs ?? 0;
+  // se il piano la usa più in là di quanto duri, mi fido di chi l'ha comprata: non la rimetto in lista
+  const last = item.uses.reduce((a, x) => (x.date > a ? x.date : a), t);
+  const bought = !canFreeze(i) && addDays(t, i.sealed) < last ? addDays(last, -i.sealed) : t;
+  const lots = Array.from({ length: item.packs }, (_, k): PantryLot => ({ uid: `${u}#${from + k}`, id, qty: item.price.pack, opened: null, bought }));
   set({
-    pantry: [...s.pantry, { uid: u, id, qty: item.packs * item.price.pack, opened: null, bought: t }],
-    bought: { ...s.bought, [week]: { ...s.bought[week], [id]: { packs: item.packs, pack: item.price.pack, total: item.total, uid: u, date: t } } },
+    pantry: [...s.pantry, ...lots],
+    bought: { ...s.bought, [week]: { ...s.bought[week], [id]: prev ? { ...prev, packs: prev.packs + item.packs, total: prev.total + item.total } : { packs: item.packs, pack: item.price.pack, total: item.total, uid: u, date: t } } },
   });
 }
 export function unbuy(week: string, id: string) {
   const s = get(), b = s.bought[week]?.[id];
   if (!b) return;
-  const { [id]: _x, ...rest } = s.bought[week];
-  set({ pantry: s.pantry.filter((l) => l.uid !== b.uid), bought: { ...s.bought, [week]: rest } });
+  const { [id]: _x, ...rest } = s.bought[week], mine = ofBuy(b.uid);
+  set({ pantry: s.pantry.filter((l) => !mine(l)), bought: { ...s.bought, [week]: rest } });
 }
 
 /** "Non ce l'ho più": l'ingrediente torna in lista se serve ancora */
 export const forget = (id: string, onlyOpened = false) => set((s) => ({ pantry: s.pantry.filter((l) => l.id !== id || (onlyOpened && !l.opened)) }));
+/** Confezioni appena aperte che servono solo dopo la scadenza: vanno porzionate e congelate */
+export function toFreeze(x: Slot, s: State = get()): { ing: Ingredient; use?: string }[] {
+  const r = recipeById(x.recipeId, s), v = weekView(monday(x.date), s);
+  return (r?.ings ?? []).flatMap((q) => {
+    const i = ingById(q.id, s), l = s.pantry.find((y) => y.id === q.id && y.opened && !y.frozen && y.qty > 0.06 * (i?.pack ?? 1));
+    if (!i || !l || !canFreeze(i)) return [];
+    const by = lotExpiry(i, l), uses = v.live.filter((y) => y.date >= today() && recipeById(y.recipeId, s)?.ings.some((z) => z.id === i.id)).map((y) => y.date).sort();
+    return uses[0] && uses[0] <= by ? [] : [{ ing: i, use: uses[0] }];
+  });
+}
+/** L'utente l'ha messo in freezer */
+export const freeze = (id: string) => set((s) => ({ pantry: s.pantry.map((l) => (l.id === id ? { ...l, frozen: true } : l)) }));
 export const toggleFav = (id: string) => set((s) => ({ favorites: s.favorites.includes(id) ? s.favorites.filter((x) => x !== id) : [...s.favorites, id] }));
 export const saveUserPrice = (store: StoreId, id: string, price: number, pack: number) =>
   set((s) => ({ userPrices: { ...s.userPrices, [store]: { ...s.userPrices[store], [id]: { price, pack, date: today() } } } }));

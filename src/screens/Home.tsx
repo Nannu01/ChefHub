@@ -7,8 +7,8 @@ import { cardTags, tagsOf } from '../data/tags';
 import { DAY, short, today, weekday } from '../lib/dates';
 import { targets } from '../lib/nutrition';
 import { eur, portionCost, STORES } from '../lib/prices';
-import { allRecipes, currentWeek, expiring, forget, ingById, pending, priceCtx, recipeById, skipMeal, thisWeek, toConfirm, toggleCooked, useStore, useWeek } from '../lib/store';
-import { fits, sortSlots } from '../lib/planner';
+import { allRecipes, currentWeek, expiring, forget, freeze, ingById, pending, priceCtx, recipeById, skipMeal, thisWeek, toConfirm, toggleCooked, useStore, useWeek } from '../lib/store';
+import { canFreeze, fits, sortSlots } from '../lib/planner';
 import type { Recipe, Slot } from '../lib/types';
 import { fmtQty, relDay } from '../ui/format';
 import { Bar, Count, Empty, Full, go, hasPhoto, home, Photo, Pill, Ring, RTags, Say, Sec, Sheet, swapView, toast, useUI } from '../ui/kit';
@@ -88,9 +88,9 @@ export function Home() {
             : <div className="card flat row"><Emo e="🛋️" size={44} /><span className="grow"><b>Giorno libero</b><br /><span className="muted sm">Oppure cuciniamo qualcosa lo stesso?</span></span><button className="link" onClick={() => go({ t: 'pick', date: t, meal: s.profile.meals.at(-1) ?? 'C' })}>Aggiungi</button></div>}
         </Sec>
 
-        {!!exp.length && <Sec e="♻️" title="Da finire presto"><div className="hbar">{exp.slice(0, 8).map(({ lot, ing, days }) => {
+        {!!exp.length && <Sec e="♻️" title="Da finire presto"><div className="hbar">{exp.slice(0, 8).map(({ lot, ing, days, by }) => {
           const used = v.live.find((x) => x.date >= t && recipeById(x.recipeId, s)?.ings.some((i) => i.id === ing.id));
-          return <button className="card honey col g6" style={{ width: 158, padding: 14 }} key={lot.uid} onClick={() => go({ t: 'use', id: ing.id })}><Emo e={ingEmoji(ing)} size={44} /><span><b>{ing.name}</b><br /><span className="muted xs b">{fmtQty(ing, lot.qty)}</span></span>{used ? <Pill e="✅" color="prato">{used.date === t ? 'nel menù di oggi' : `in menù ${DAY[weekday(used.date)].slice(0, 3).toLowerCase()}`}</Pill> : <Pill e="⏳" color={days <= 1 ? 'corallo' : 'sole'}>{relDay(days).replace('da usare ', '')}</Pill>}</button>;
+          return <button className="card honey col g6" style={{ width: 158, padding: 14 }} key={lot.uid} onClick={() => go({ t: 'use', id: ing.id })}><Emo e={ingEmoji(ing)} size={44} /><span><b>{ing.name}</b><br /><span className="muted xs b">{fmtQty(ing, lot.qty)}</span></span>{canFreeze(ing) && !(used && used.date <= by) ? <Pill e="🧊" color="cielo">{used ? `congela, serve ${DAY[weekday(used.date)].slice(0, 3).toLowerCase()}` : 'porziona e congela'}</Pill> : used ? <Pill e="✅" color="prato">{used.date === t ? 'nel menù di oggi' : `in menù ${DAY[weekday(used.date)].slice(0, 3).toLowerCase()}`}</Pill> : <Pill e="⏳" color={days <= 1 ? 'corallo' : 'sole'}>{relDay(days).replace('da usare ', '')}</Pill>}</button>;
         })}</div></Sec>}
 
         {!!upcoming.length && <Sec e="⏭️" title="In arrivo"><div className="card list" style={{ padding: 5 }}>{upcoming.map((x) => <MealRow key={x.date + x.meal} x={x} day />)}</div></Sec>}
@@ -129,6 +129,7 @@ export function UseUp({ id }: { id: string }) {
       {lots.length > 0 && <p className="muted" style={{ marginTop: -8 }}>Ne restano circa {fmtQty(i, lots.reduce((a, l) => a + l.qty, 0))}. Ecco come finirla in bellezza.</p>}
       <div className="card list" style={{ padding: 5 }}>{list.map((r) => <button className="meal" key={r.id} onClick={() => swapView({ t: 'recipe', id: r.id })}><Photo r={r} className="thumb" /><span className="grow"><h3>{r.name}</h3><span className="muted xs b">{r.time} min · {eur(portionCost(r.ings, priceCtx(s)))} a porzione</span></span><ChevronRight size={18} color="var(--faint)" /></button>)}</div>
       {!list.length && <p className="muted">Non ho ricette adatte ai tuoi gusti con questo ingrediente.</p>}
+      {canFreeze(i) && lots.some((l) => !l.frozen) && <button className="btn" onClick={() => { freeze(id); useUI.setState((u) => ({ stack: u.stack.slice(0, -1) })); toast('Perfetto, ora dura fino a due mesi', '🧊'); }}><Emo e="🧊" size={24} /> L’ho messo in freezer</button>}
       <button className="btn ghost" onClick={() => { forget(id); useUI.setState((u) => ({ stack: u.stack.slice(0, -1) })); toast('Fatto, non lo conto più', '👍'); }}>L’ho già finito</button>
     </Sheet>
   );

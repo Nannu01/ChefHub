@@ -23,7 +23,7 @@ const FREEZE = new Set(('orata salmone tonno_fresco spada trota alici pane panca
 
 // ───────────────────────── Simulazione della settimana ─────────────────────────
 
-interface Lot { qty: number; opened: string | null; bought: string; frozen?: boolean; fromPantry?: boolean }
+interface Lot { qty: number; opened: string | null; bought: string; frozen?: boolean; fromPantry?: boolean; /** all'inizio era già scaduta: non si può più congelare */ gone?: boolean }
 
 export interface Leftover { id: string; qty: number; opened: string; by: string; value: number; freeze: boolean }
 export interface ShopItem {
@@ -34,7 +34,7 @@ export interface ShopItem {
   freeze?: boolean;
 }
 /** Ciò che il piano usa e che in casa c'è già: non finisce nella lista */
-export interface AtHome { id: string; qty: number; opened: string | null }
+export interface AtHome { id: string; qty: number; opened: string | null; frozen?: boolean }
 export interface Reuse { id: string; opened: string; finishes: boolean }
 export interface SimResult {
   shop: ShopItem[]; staples: string[]; cost: number;
@@ -55,10 +55,13 @@ const expiry = (i: Ingredient, l: Lot) =>
   l.frozen ? addDays(l.bought, FREEZER_DAYS) : l.opened ? addDays(l.opened, i.open) : addDays(l.bought, i.sealed);
 
 export function lotExpiry(i: Ingredient, l: PantryLot) {
-  return l.opened ? addDays(l.opened, i.open) : addDays(l.bought, i.sealed);
+  return expiry(i, l);
 }
 
 export interface SimInput { profile: Profile; pantry: PantryLot[]; prices: PriceCtx; look: Lookup; recipe: (id: string) => Recipe | undefined; shopDate: string }
+
+/** Per pochi grammi non si apre una confezione nuova: ci si arrangia con quello che c'è */
+const enough = (need: number, total: number, l: { qty: number; opened: string | null }) => !l.opened && need <= STRETCH * Math.min(l.qty, total);
 
 export function simulate(slotsIn: Slot[], inp: SimInput): SimResult {
   const { look, profile } = inp;
@@ -66,7 +69,8 @@ export function simulate(slotsIn: Slot[], inp: SimInput): SimResult {
   const inv = new Map<string, Lot[]>();
   for (const l of inp.pantry) {
     if (!inv.has(l.id)) inv.set(l.id, []);
-    inv.get(l.id)!.push({ qty: l.qty, opened: l.opened, bought: l.bought, fromPantry: true });
+    const i = look(l.id);
+    inv.get(l.id)!.push({ qty: l.qty, opened: l.opened, bought: l.bought, frozen: l.frozen, fromPantry: true, gone: !!i && expiry(i, l) < inp.shopDate });
   }
   const shop = new Map<string, ShopItem>();
   const staples = new Set<string>();
@@ -95,15 +99,16 @@ export function simulate(slotsIn: Slot[], inp: SimInput): SimResult {
       for (const l of lots) {
         if (need <= total * 0.001) break;
         if (l.qty <= 0) continue;
+        if (enough(need, total, l)) break;
         if (expiry(i, l) < s.date) {
-          if (!canFreeze(i) || (l.fromPantry && l.opened)) continue;
+          if (!canFreeze(i) || l.gone) continue;
           l.frozen = true;
           const it = shop.get(i.id); if (it) it.freeze = true;
         }
         const wasOpen = l.opened;
         const use = Math.min(l.qty, need);
         l.qty -= use; need -= use;
-        if (l.fromPantry) { const h = atHome.get(i.id); if (h) h.qty += use; else atHome.set(i.id, { id: i.id, qty: use, opened: wasOpen }); }
+        if (l.fromPantry) { const h = atHome.get(i.id); if (h) h.qty += use; else atHome.set(i.id, { id: i.id, qty: use, opened: wasOpen, frozen: l.frozen }); }
         if (wasOpen && (wasOpen < s.date || l.fromPantry)) {
           if (isPerishable(i)) gap += diffDays(wasOpen, s.date);
           here.push({ id: i.id, opened: wasOpen, finishes: l.qty <= CRUMB * price(i).pack });
@@ -150,7 +155,7 @@ export function simulate(slotsIn: Slot[], inp: SimInput): SimResult {
         wasteValue += value * (freeze ? 0.2 : 1);
         if (l.fromPantry) missed += value;
       } else if (by < end) wasteValue += value; else stockValue += value;
-      final.push({ uid: `sim${k++}`, id, qty: l.qty, opened: l.opened, bought: l.bought });
+      final.push({ uid: `sim${k++}`, id, qty: l.qty, opened: l.opened, bought: l.bought, ...(l.frozen && { frozen: true }) });
     }
   }
   const items = [...shop.values()];
@@ -416,10 +421,12 @@ export function consume(pantry: PantryLot[], r: Recipe, n: number, date: string,
     if (!i || isStaple(i)) continue;
     let need = x.qty * n;
     const total = need;
+    // ciò che è scaduto si usa solo se non c'è altro, come nella simulazione
+    const old = (l: PantryLot) => !canFreeze(i) && lotExpiry(i, l) < date;
     const mine = lots.filter((l) => l.id === i.id && l.qty > 0)
-      .sort((a, b) => Number(!a.opened) - Number(!b.opened) || lotExpiry(i, a).localeCompare(lotExpiry(i, b)));
+      .sort((a, b) => Number(old(a)) - Number(old(b)) || Number(!a.opened) - Number(!b.opened) || lotExpiry(i, a).localeCompare(lotExpiry(i, b)));
     for (const l of mine) {
-      if (need <= 0) break;
+      if (need <= 0 || enough(need, total, l)) break;
       const use = Math.min(need, l.qty);
       l.qty -= use; need -= use;
       const openedNow = !l.opened && l.qty > 0;

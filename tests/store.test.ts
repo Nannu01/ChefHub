@@ -6,7 +6,7 @@ import { dishEmoji, ingEmoji, COUNTRY } from '../src/data/emoji';
 import { recipeSeason, SEASONAL_IDS, seasonOf } from '../src/data/season';
 import { tagsOf } from '../src/data/tags';
 import { fits } from '../src/lib/planner';
-import { buy, createPlan, DEFAULT_PROFILE, exportData, forget, importData, pending, recipeById, resetAll, setProfile, skipMeal, syncDay, toConfirm, toggleCooked, useStore, weekView } from '../src/lib/store';
+import { buy, createPlan, DEFAULT_PROFILE, exportData, forget, importData, pending, recipeById, resetAll, setProfile, skipMeal, syncDay, toConfirm, toFreeze, toggleCooked, useStore, weekView } from '../src/lib/store';
 
 const W = '2027-01-04', at = (d: string) => vi.setSystemTime(new Date(`${d}T10:00:00`));
 const slots = () => useStore.getState().plans[W].slots;
@@ -24,6 +24,21 @@ describe('giorno per giorno, senza inventario da compilare', () => {
     shopAll();
     expect(weekView(W, useStore.getState()).sim.shop).toEqual([]);
   });
+  test('dopo la spesa, cucinando giorno per giorno, niente torna in lista', () => {
+    for (let k = 0; k < 14; k++) {
+      at(W); resetAll(); vi.setSystemTime(new Date(`${W}T08:${10 + k}:00`));
+      setProfile({ ...DEFAULT_PROFILE, adults: 1 + (k % 4), kids: k % 3, days: [0, 1, 2, 3, 4, 5, 6], meals: k % 2 ? ['P', 'C'] : ['B', 'C'], budget: 90 });
+      createPlan(W); shopAll();
+      const shop = () => weekView(W, useStore.getState()).sim.shop.map((x) => x.id);
+      expect(shop(), `spesa ${k}`).toEqual([]);
+      for (let d = 0; d < 7; d++) {
+        const day = `2027-01-${String(4 + d).padStart(2, '0')}`; at(day); syncDay();
+        expect(shop(), `giro ${k}, mattina del ${day}`).toEqual([]);
+        for (const x of slots().filter((y) => y.date === day)) toggleCooked(x);
+        expect(shop(), `giro ${k}, sera del ${day}`).toEqual([]);
+      }
+    }
+  }, 30000);
   test('il giorno dopo chiede dei pasti di ieri, solo se la spesa è fatta', () => {
     createPlan(W); at('2027-01-05');
     expect(toConfirm(useStore.getState())).toHaveLength(0);
@@ -64,6 +79,17 @@ describe('giorno per giorno, senza inventario da compilare', () => {
     expect(weekView(W, useStore.getState()).sim.shop.some((x) => x.id === id)).toBe(false);
     forget(id);
     expect(weekView(W, useStore.getState()).sim.shop.some((x) => x.id === id)).toBe(true);
+  });
+  test('la carne che serve più avanti si congela, e resta buona', () => {
+    const two = ['pasta_salsiccia_broccoli', 'penne_zucca_e_salsiccia'];
+    for (const id of two) expect(recipeById(id), id).toBeTruthy();
+    useStore.setState({ plans: { [W]: { week: W, createdAt: 0, slots: [{ date: W, meal: 'C', recipeId: two[0], factor: 1 }, { date: '2027-01-09', meal: 'C', recipeId: two[1], factor: 1 }] } } });
+    shopAll(); toggleCooked(slots()[0]);
+    const left = useStore.getState().pantry.some((l) => l.id === 'salsiccia' && l.opened && l.qty > 30);
+    if (left) expect(toFreeze(slots()[0])).toMatchObject([{ ing: { id: 'salsiccia' }, use: '2027-01-09' }]);
+    for (const d of ['2027-01-06', '2027-01-08', '2027-01-09']) { at(d); syncDay(); }
+    expect(useStore.getState().pantry.filter((l) => l.id === 'salsiccia' && l.qty > 0).every((l) => l.frozen)).toBe(true);
+    expect(weekView(W, useStore.getState()).sim.shop).toEqual([]);
   });
   test('la copia dei dati si ripristina identica', () => {
     createPlan(W); shopAll(); const j = exportData(), p = slots(); resetAll(); importData(j);

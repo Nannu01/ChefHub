@@ -16,8 +16,10 @@
 
 **Meno pensieri**
 - Via la sezione Dispensa e frigo: ti chiedo solo com'è andata ieri
-- Le confezioni aperte tornano da sole nei piatti successivi
+- Le confezioni aperte tornano da sole nei piatti successivi, e ti dico quando conviene congelare
 - Menù più vario, con frutta e verdura di stagione
 
 **Corretto**
 - Pasta e noodles all'uovo non compaiono più nei menù vegani
+- Ciò che hai già comprato non torna più in lista a metà settimana
+- Nuove allergie: sedano, senape e solfiti

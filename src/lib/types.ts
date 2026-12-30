@@ -51,6 +51,8 @@ export interface PantryLot {
   /** data in cui è stata aperta la confezione */
   opened: string | null;
   bought: string;
+  /** porzionata e messa in freezer prima della scadenza */
+  frozen?: boolean;
 }
 
 export interface UserPrice { price: number; pack: number; date: string }

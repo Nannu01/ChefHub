@@ -7,7 +7,7 @@ import { tagsOf } from '../data/tags';
 import { ALLERGENS, KID_PORTION, portions } from '../lib/planner';
 import { addDays, DAY, short, today, weekday } from '../lib/dates';
 import { eur, portionCost } from '../lib/prices';
-import { altsFor, deleteRecipe, ingById, priceCtx, putRecipe, recipeById, removeSlot, toggleCooked, toggleFav, toggleLock, useStore } from '../lib/store';
+import { altsFor, deleteRecipe, ingById, priceCtx, putRecipe, recipeById, removeSlot, toFreeze, toggleCooked, toggleFav, toggleLock, useStore } from '../lib/store';
 import type { Slot } from '../lib/types';
 import { fmtQty } from '../ui/format';
 import { back, backBy, Full, go, Photo, PHOTOS, Pill, RTags, Sec, Sheet, Stepper, Tick, toast } from '../ui/kit';
@@ -15,6 +15,11 @@ import { Emo, Pot } from '../ui/emo';
 import { burst, buzz } from '../ui/fx';
 import { Recipes } from './Recipes';
 
+/** Dopo aver cucinato: se qualcosa va congelato lo dico subito, prima che finisca dimenticato in frigo */
+function cookedToast(x: Slot) {
+  const f = toFreeze(x)[0];
+  if (f) toast(`Porziona e congela: ${f.ing.name.toLowerCase()}${f.use ? `, lo usi ${DAY[weekday(f.use)].toLowerCase()}` : ''}`, '🧊'); else toast('Buon appetito! Gli avanzi li seguo io', '😋');
+}
 /** Lo slot aggiornato, perché quello nella pila di navigazione può essere vecchio */
 const useSlot = (x?: Slot) => useStore((s) => (x ? Object.values(s.plans).flatMap((p) => p.slots).find((y) => y.date === x.date && y.meal === x.meal && y.recipeId === x.recipeId) : undefined));
 const flip = (a: number[], k: number) => (a.includes(k) ? a.filter((x) => x !== k) : [...a, k]);
@@ -29,7 +34,7 @@ export function RecipeView({ id, slot: s0 }: { id: string; slot?: Slot }) {
   const tags = tagsOf(r, { look, cost: unit, today: slot?.date ?? today(), factor: f });
   const allerg = ALLERGENS.filter((a) => r.ings.some((x) => look(x.id)?.tags.includes(a.id)));
   const kids = slot && s.profile.kids;
-  const cookIt = (el: Element) => { const was = slot!.cooked; toggleCooked(slot!); buzz(20); if (!was) burst(el, ['🎉', '😋', '🍽️', '💚', '⭐'], 20); toast(was ? 'Annullato' : 'Buon appetito! Gli avanzi li seguo io', was ? '↩️' : '😋'); };
+  const cookIt = (el: Element) => { const was = slot!.cooked; toggleCooked(slot!); buzz(20); if (!was) burst(el, ['🎉', '😋', '🍽️', '💚', '⭐'], 20); if (was) toast('Annullato', '↩️'); else cookedToast(slot!); };
   return (
     <div className="full"><div className="page" style={{ paddingBottom: 30 }}>
       <div className="hero"><Photo r={r} /><div className="tools"><button className="icon-btn white" aria-label="Indietro" onClick={back}><ArrowLeft size={21} strokeWidth={2.8} /></button><span className="row g8">{slot && !slot.cooked && <button className="icon-btn white" aria-label={slot.locked ? 'Sblocca il pasto' : 'Blocca il pasto'} onClick={() => { buzz(); toggleLock(slot); toast(slot.locked ? 'Pasto sbloccato' : 'Fissato: non cambierà rimescolando', slot.locked ? '🔓' : '🔒'); }}>{slot.locked ? <Lock size={20} strokeWidth={2.8} color="var(--green)" /> : <LockOpen size={20} strokeWidth={2.6} />}</button>}<button className="icon-btn white" aria-label="Preferita" aria-pressed={fav} onClick={(e) => { buzz(); if (!fav) burst(e.currentTarget, ['❤️'], 9); toggleFav(id); }}><Heart size={21} strokeWidth={2.6} className={fav ? 'pop' : ''} key={String(fav)} fill={fav ? 'var(--tomato)' : 'none'} color={fav ? 'var(--tomato)' : 'currentColor'} /></button></span></div></div>
@@ -89,7 +94,7 @@ export function Cook({ id, slot: s0 }: { id: string; slot?: Slot }) {
   const mins = [...step.matchAll(/(\d+)(?:-(\d+))?\s*(?:minut[oi]|min\b)/g)].map((m) => +(m[2] ?? m[1]));
   const begin = (m: number) => { rang.current = false; buzz(15); setNow(Date.now()); setTimer({ end: Date.now() + m * 60000, label: `Passo ${k + 1}` }); };
   const to = (n: number) => { if (n < 0 || n >= r.steps.length) return; buzz(); setK(n); };
-  const finish = () => { if (slot && !slot.cooked) toggleCooked(slot); buzz([15, 50, 25]); burst(null, ['🎉', '😋', '🍽️', '💚', '⭐'], 28); back(); toast('Buon appetito!', '😋'); };
+  const finish = () => { buzz([15, 50, 25]); burst(null, ['🎉', '😋', '🍽️', '💚', '⭐'], 28); back(); if (slot && !slot.cooked) { toggleCooked(slot); cookedToast(slot); } else toast('Buon appetito!', '😋'); };
   return (
     <div className="cook" onPointerDown={(e) => { x0.current = e.clientX; }} onPointerUp={(e) => { const d = x0.current === null ? 0 : e.clientX - x0.current; x0.current = null; if (Math.abs(d) > 70) to(k + (d < 0 ? 1 : -1)); }}>
       <div className="row between"><button className="icon-btn" aria-label="Chiudi modalità cucina" onClick={back}><X size={21} strokeWidth={2.8} /></button><b className="trunc">{r.name}</b><span className="num sm b" style={{ opacity: 0.75, minWidth: 44, textAlign: 'right' }}>{k + 1}/{r.steps.length}</span></div>
