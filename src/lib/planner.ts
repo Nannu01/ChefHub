@@ -1,9 +1,10 @@
 import { nutrition, recipeTags, type Lookup, type Nutrition, type Recipe } from '../data/recipes';
 import { isPerishable, isStaple } from '../data/ingredients';
 import { priceOf, type PriceCtx } from './prices';
+import { monthOf, recipeSeason } from '../data/season';
 import { addDays, diffDays, weekday } from './dates';
 import { MEAL_SHARE, targets } from './nutrition';
-import type { Ingredient, MealType, PantryLot, PriceInfo, Profile, Slot } from './types';
+import type { Cuisine, Ingredient, MealType, PantryLot, PriceInfo, Profile, Slot } from './types';
 
 export const KID_PORTION = 0.6;
 const ORDER: Record<MealType, number> = { B: 0, P: 1, C: 2 };
@@ -16,7 +17,9 @@ const FREEZER_DAYS = 60;
 export const sortSlots = (s: Slot[]) => [...s].sort((a, b) => a.date.localeCompare(b.date) || ORDER[a.meal] - ORDER[b.meal]);
 export const portions = (p: Profile, factor: number) => p.adults * factor + p.kids * KID_PORTION;
 export const canFreeze = (i: Ingredient) =>
-  i.dept === 'C' || ['orata', 'salmone', 'pane', 'pancarre', 'pane_pita', 'piadina', 'tortillas'].includes(i.id);
+  i.dept === 'C' || FREEZE.has(i.id);
+const FREEZE = new Set(('orata salmone tonno_fresco spada trota alici pane pancarre pane_pita piadina tortillas panini_burger baguette ciabatta focaccia pane_segale naan ' +
+  'peperoncino_fresco zenzero').split(' '));
 
 // ───────────────────────── Simulazione della settimana ─────────────────────────
 
@@ -30,19 +33,22 @@ export interface ShopItem {
   buyFrom?: string;
   freeze?: boolean;
 }
+/** Ciò che il piano usa e che in casa c'è già: non finisce nella lista */
+export interface AtHome { id: string; qty: number; opened: string | null }
 export interface Reuse { id: string; opened: string; finishes: boolean }
 export interface SimResult {
   shop: ShopItem[]; staples: string[]; cost: number;
   leftovers: Leftover[]; wasteValue: number;
-  /** avanzi già aperti in dispensa che il piano non riesce a salvare */
+  /** avanzi già aperti in casa che il piano non riesce a salvare */
   missed: number;
   /** giorni di attesa complessivi tra apertura e riutilizzo dei freschi */
   gap: number;
-  /** valore di ciò che resta in dispensa e si conserva */
+  /** valore di ciò che resta in casa e si conserva */
   stockValue: number;
   /** per ogni pasto: confezioni già aperte che va a usare */
   reuse: Reuse[][];
   final: PantryLot[];
+  atHome: AtHome[];
 }
 
 const expiry = (i: Ingredient, l: Lot) =>
@@ -67,6 +73,7 @@ export function simulate(slotsIn: Slot[], inp: SimInput): SimResult {
   const cache = new Map<string, PriceInfo>();
   const price = (i: Ingredient) => { let p = cache.get(i.id); if (!p) cache.set(i.id, (p = priceOf(i, inp.prices))); return p; };
   let gap = 0;
+  const atHome = new Map<string, AtHome>();
   const reuse: Reuse[][] = [];
 
   for (const s of slots) {
@@ -96,6 +103,7 @@ export function simulate(slotsIn: Slot[], inp: SimInput): SimResult {
         const wasOpen = l.opened;
         const use = Math.min(l.qty, need);
         l.qty -= use; need -= use;
+        if (l.fromPantry) { const h = atHome.get(i.id); if (h) h.qty += use; else atHome.set(i.id, { id: i.id, qty: use, opened: wasOpen }); }
         if (wasOpen && (wasOpen < s.date || l.fromPantry)) {
           if (isPerishable(i)) gap += diffDays(wasOpen, s.date);
           here.push({ id: i.id, opened: wasOpen, finishes: l.qty <= CRUMB * price(i).pack });
@@ -148,7 +156,7 @@ export function simulate(slotsIn: Slot[], inp: SimInput): SimResult {
   const items = [...shop.values()];
   return {
     shop: items, staples: [...staples], cost: items.reduce((t, x) => t + x.total, 0),
-    leftovers: leftovers.sort((a, b) => a.by.localeCompare(b.by)), wasteValue, missed, gap, stockValue, reuse, final,
+    leftovers: leftovers.sort((a, b) => a.by.localeCompare(b.by)), wasteValue, missed, gap, stockValue, reuse, final, atHome: [...atHome.values()],
   };
 }
 
@@ -168,6 +176,8 @@ export const DISLIKES: { id: string; name: string; emoji: string; tags: string[]
   { id: 'cocco', name: 'Cocco', emoji: '🥥', tags: ['cocco'] }, { id: 'formaggio', name: 'Formaggio', emoji: '🧀', tags: ['formaggio'] },
   { id: 'mare', name: 'Pesce e frutti di mare', emoji: '🐟', tags: ['pesce', 'crostacei'] }, { id: 'maiale', name: 'Maiale', emoji: '🥓', tags: ['maiale'] },
   { id: 'manzo', name: 'Manzo', emoji: '🥩', tags: ['manzo'] }, { id: 'pollo', name: 'Pollo e tacchino', emoji: '🍗', tags: ['pollo'] },
+  { id: 'agnello', name: 'Agnello', emoji: '🐑', tags: ['agnello'] }, { id: 'uova', name: 'Uova', emoji: '🥚', tags: ['uova'] },
+  { id: 'crostacei', name: 'Gamberi, cozze, calamari', emoji: '🦐', tags: ['crostacei'] }, { id: 'tofu', name: 'Tofu e simili', emoji: '🧈', tags: ['tofu'] },
 ];
 
 export function fits(r: Recipe, p: Profile, look: Lookup, opts: { time?: boolean } = {}): boolean {
@@ -197,27 +207,31 @@ export function factorFor(r: Recipe, meal: MealType, kcalDay: number, look: Look
   return Math.min(1.8, Math.max(0.65, round05((kcalDay * MEAL_SHARE[meal]) / n.kcal)));
 }
 
-const MAIN = ['pollo', 'manzo', 'maiale', 'pesce', 'crostacei', 'legumi'];
-const PASTA = new Set(['spaghetti', 'penne', 'pasta_int', 'gnocchi', 'lasagne', 'tortellini']);
+const MAIN = ['pollo', 'manzo', 'maiale', 'agnello', 'pesce', 'crostacei', 'legumi'];
+const PASTA = new Set('spaghetti penne pasta_int gnocchi lasagne tortellini tagliatelle orecchiette fregola ravioli tagliatelle_fresche'.split(' '));
 
-export function makeScorer(ctx: PlanCtx) {
+/** Premia ciò che è di stagione, scoraggia ciò che costerebbe caro o arriverebbe da lontano */
+const seasonScore = (r: Recipe, month: number) => { const x = recipeSeason(r, month); return x.out * 1.1 - Math.min(2, x.best) * 0.5; };
+
+export function makeScorer(ctx: PlanCtx, month = monthOf(ctx.shopDate)) {
   const tg = targets(ctx.profile);
   const nut = new Map<string, Nutrition>();
-  const info = new Map<string, { main: string[]; pasta: boolean; red: boolean }>();
+  const info = new Map<string, { main: string[]; pasta: boolean; red: boolean; season: number }>();
   for (const r of ctx.pool) {
     nut.set(r.id, nutrition(r, ctx.look));
     const t = recipeTags(r, ctx.look);
-    info.set(r.id, { main: MAIN.filter((m) => t.has(m)), pasta: r.ings.some((x) => PASTA.has(x.id)), red: t.has('manzo') || t.has('maiale') });
+    info.set(r.id, { main: MAIN.filter((m) => t.has(m)), pasta: r.ings.some((x) => PASTA.has(x.id)), red: t.has('manzo') || t.has('maiale') || t.has('agnello'), season: seasonScore(r, month) });
   }
   const byId = new Map(ctx.pool.map((r) => [r.id, r]));
   const liked = Object.values(ctx.profile.cuisines).some((v) => v);
 
-  const score = (slots: Slot[]): number => {
+  const evaluate = (slots: Slot[]): { s: number; sim: SimResult } => {
     const sim = simulate(slots, ctx);
     let s = sim.cost * 0.25 + Math.max(0, sim.cost - ctx.profile.budget) * 7;
     s += sim.wasteValue * 5 + sim.missed * 10 + sim.leftovers.filter((l) => !l.freeze).length * 1.2 + sim.gap * 0.3 + sim.stockValue * 0.12;
     const days = new Map<string, Slot[]>();
-    const count = new Map<string, number>();
+    const count = new Map<string, number>(), world = new Map<Cuisine, number>();
+    let main = 0;
     for (const x of slots) {
       if (!days.has(x.date)) days.set(x.date, []);
       days.get(x.date)!.push(x);
@@ -228,12 +242,17 @@ export function makeScorer(ctx: PlanCtx) {
       if (!r) continue;
       if (ctx.favorites.includes(r.id)) s -= 2;
       if (ctx.recent?.includes(r.id) && x.meal !== 'B') s += 4;
+      s += info.get(r.id)!.season;
       if (x.meal !== 'B') {
+        main++;
+        world.set(r.cuisine, (world.get(r.cuisine) ?? 0) + 1);
         const v = ctx.profile.cuisines[r.cuisine];
         if (v === false) s += 14; else if (liked && v) s -= 1.5;
         if (weekday(x.date) < 5 && ctx.profile.blockers.some((b) => b === 'tempo' || b === 'stanchezza')) s += Math.max(0, r.time - 25) * 0.08;
       }
     }
+    // una settimana tutta cinese stanca: l'italiana invece può fare da filo conduttore
+    if (main > 4) for (const [c, k] of world) s += Math.max(0, k - Math.ceil(main * (c === 'it' ? 0.65 : 0.4))) * 1.5;
     let red = 0, prev: string[] = [];
     for (const [, xs] of [...days].sort((a, b) => a[0].localeCompare(b[0]))) {
       let kcal = 0, prot = 0, share = 0, pasta = 0, partial = false;
@@ -254,9 +273,9 @@ export function makeScorer(ctx: PlanCtx) {
       const low = 1 - prot / (tg.prot * share);
       if (low > 0) s += low * (ctx.profile.goal === 'massa' ? 30 : ctx.profile.goal === 'dieta' ? 26 : 16);
     }
-    return s + Math.max(0, red - 4) * 2.5;
+    return { s: s + Math.max(0, red - 4) * 2.5, sim };
   };
-  return { score, tg, nut };
+  return { evaluate, score: (slots: Slot[]) => evaluate(slots).s, tg, nut };
 }
 
 /** PRNG deterministico: utile per i test, la UI passa un seme casuale */
@@ -268,21 +287,32 @@ export function rng(seed: number) {
 export interface GenInput { dates: string[]; keep: Slot[]; ctx: PlanCtx; seed?: number; iterations?: number }
 export interface GenResult { slots: Slot[]; missing: MealType[] }
 
-export function generate({ dates, keep, ctx, seed = Date.now(), iterations = 2600 }: GenInput): GenResult {
+/** Il calcolo a piccoli passi: chi lo usa può lasciare respirare l'interfaccia fra uno e l'altro */
+function* planSteps({ dates, keep, ctx, seed = Date.now(), iterations = 2600 }: GenInput): Generator<number, GenResult> {
   const rnd = rng(seed);
-  const { score, tg, nut } = makeScorer(ctx);
-  const { profile, look } = ctx;
+  const { evaluate, tg, nut } = makeScorer(ctx);
+  const { profile, look } = ctx, month = monthOf(dates[0] ?? ctx.shopDate);
   const pools = {} as Record<MealType, Recipe[]>;
   const missing: MealType[] = [];
   for (const m of profile.meals) {
     pools[m] = ctx.pool.filter((r) => r.meals.includes(m) && fits(r, profile, look));
+    const now = pools[m].filter((r) => r.user || recipeSeason(r, month).sold);
+    if (now.length >= 12) pools[m] = now;
     // meglio una cena un po' più lunga che nessuna cena
     if (!pools[m].length) pools[m] = ctx.pool.filter((r) => r.meals.includes(m) && fits(r, profile, look, { time: false }));
     if (!pools[m].length) missing.push(m);
   }
+  // per finire ciò che si apre serve sapere al volo quali ricette lo usano
+  const using = new Map<string, Recipe[]>();
+  for (const m of profile.meals) for (const r of pools[m]) for (const x of r.ings) {
+    const i = look(x.id);
+    if (!i || isStaple(i) || (!isPerishable(i) && !ctx.pantry.some((l) => l.id === i.id))) continue;
+    const k = m + i.id;
+    if (using.has(k)) using.get(k)!.push(r); else using.set(k, [r]);
+  }
   const pick = (m: MealType) => pools[m][Math.floor(rnd() * pools[m].length)];
   const mk = (date: string, meal: MealType, r: Recipe): Slot => ({ date, meal, recipeId: r.id, factor: factorFor(r, meal, tg.kcal, look, nut) });
-  const fixed = keep.filter((k) => k.locked || k.cooked);
+  const fixed = keep.filter((k) => k.locked || k.cooked || k.skipped);
   const key = (s: { date: string; meal: MealType }) => s.date + s.meal;
   const taken = new Set(fixed.map(key));
   let cur: Slot[] = [];
@@ -291,25 +321,52 @@ export function generate({ dates, keep, ctx, seed = Date.now(), iterations = 260
     for (let k = 0; k < 12 && cur.some((c) => c.recipeId === r.id); k++) r = pick(meal);
     cur.push(mk(date, meal, r));
   }
-  const live = fixed.filter((f) => !f.cooked);
-  const evalu = (s: Slot[]) => score([...live, ...s]);
+  const live = fixed.filter((f) => !f.cooked && !f.skipped);
+  const evalu = (s: Slot[]) => evaluate([...live, ...s]);
   if (!cur.length) return { slots: sortSlots(fixed), missing };
-  let curS = evalu(cur), best = cur, bestS = curS;
+  let { s: curS, sim } = evalu(cur), best = cur, bestS = curS;
   for (let k = 0; k < iterations; k++) {
+    if (k % 8 === 0) yield k / iterations;
     const T = 6 * Math.pow(0.02, k / iterations);
     const next = [...cur];
-    const a = Math.floor(rnd() * next.length);
-    if (rnd() < 0.25 && next.length > 1) {
+    let a = Math.floor(rnd() * next.length);
+    const dice = rnd();
+    if (dice < 0.3 && sim.leftovers.length) {
+      // proposta mirata: dopo l'apertura metto un piatto che finisce l'avanzo
+      const l = sim.leftovers[Math.floor(rnd() * sim.leftovers.length)];
+      const ok = next.map((_, i) => i).filter((i) => next[i].date >= l.opened && next[i].date <= l.by && using.has(next[i].meal + l.id));
+      if (!ok.length) continue;
+      a = ok[Math.floor(rnd() * ok.length)];
+      const rs = using.get(next[a].meal + l.id)!, r = rs[Math.floor(rnd() * rs.length)];
+      if (r.id === next[a].recipeId) continue;
+      next[a] = mk(next[a].date, next[a].meal, r);
+    } else if (dice < 0.5 && next.length > 1) {
       // scambia due giorni: stessa spesa, ma i freschi aperti si finiscono prima
       const same = next.map((s, i) => i).filter((i) => i !== a && next[i].meal === next[a].meal);
       if (!same.length) continue;
       const b = same[Math.floor(rnd() * same.length)];
       [next[a], next[b]] = [{ ...next[b], date: next[a].date }, { ...next[a], date: next[b].date }];
     } else next[a] = mk(next[a].date, next[a].meal, pick(next[a].meal));
-    const s = evalu(next);
-    if (s < curS || rnd() < Math.exp((curS - s) / T)) { cur = next; curS = s; if (s < bestS) { best = next; bestS = s; } }
+    const e = evalu(next);
+    if (e.s < curS || rnd() < Math.exp((curS - e.s) / T)) { cur = next; curS = e.s; sim = e.sim; if (e.s < bestS) { best = next; bestS = e.s; } }
   }
   return { slots: sortSlots([...fixed, ...best]), missing };
+}
+export function generate(x: GenInput): GenResult {
+  const it = planSteps(x);
+  for (;;) { const n = it.next(); if (n.done) return n.value; }
+}
+/** Come generate, ma restituisce il controllo ogni pochi millisecondi: le animazioni restano fluide */
+export async function generateSmooth(x: GenInput, onProgress?: (p: number) => void): Promise<GenResult> {
+  const it = planSteps(x);
+  for (;;) {
+    const t = performance.now();
+    let n = it.next();
+    while (!n.done && performance.now() - t < 11) n = it.next();
+    if (n.done) return n.value;
+    onProgress?.(n.value);
+    await new Promise((ok) => setTimeout(ok, 0));
+  }
 }
 
 export interface Alternative { recipe: Recipe; factor: number; delta: number; saves: string[] }
@@ -320,9 +377,19 @@ export function alternatives(slots: Slot[], target: Slot, ctx: PlanCtx, max = 12
   const others = live.filter((s) => !(s.date === target.date && s.meal === target.meal));
   const base = simulate(live, ctx).cost;
   const used = new Set(others.filter((s) => s.meal !== 'B').map((s) => s.recipeId));
+  const month = monthOf(target.date), rest = simulate(others, ctx);
+  const around = new Set([...rest.leftovers, ...ctx.pantry.filter((l) => l.opened)].map((l) => l.id)), have = new Set(rest.shop.map((x) => x.id));
+  // prima una scrematura veloce, poi la simulazione completa solo sulle migliori
+  const quick = (r: Recipe) => {
+    const xs = r.ings.filter((x) => { const i = ctx.look(x.id); return i && !isStaple(i); });
+    const c = ctx.profile.cuisines[r.cuisine];
+    return xs.filter((x) => around.has(x.id)).length * -4 + xs.filter((x) => !have.has(x.id) && !around.has(x.id)).length + Math.abs(factorFor(r, target.meal, tg.kcal, ctx.look, nut) - 1) * 4
+      + recipeSeason(r, month).out * 2 + (c === false ? 6 : c ? -1 : 0) + (ctx.favorites.includes(r.id) ? -3 : 0);
+  };
   return ctx.pool
-    .filter((r) => r.id !== target.recipeId && r.meals.includes(target.meal) && !used.has(r.id) && fits(r, ctx.profile, ctx.look, { time: false }))
-    .map((recipe) => {
+    .filter((r) => r.id !== target.recipeId && r.meals.includes(target.meal) && !used.has(r.id) && fits(r, ctx.profile, ctx.look, { time: false }) && (r.user || recipeSeason(r, month).sold))
+    .map((r) => ({ r, q: quick(r) })).sort((a, b) => a.q - b.q).slice(0, 220)
+    .map(({ r: recipe }) => {
       const slot: Slot = { ...target, recipeId: recipe.id, factor: factorFor(recipe, target.meal, tg.kcal, ctx.look, nut) };
       return { recipe, slot, s: score([...others, slot]) };
     })
@@ -335,10 +402,10 @@ export function alternatives(slots: Slot[], target: Slot, ctx: PlanCtx, max = 12
     });
 }
 
-// ───────────────────────── Dispensa ─────────────────────────
+// ───────────────────────── Ciò che resta in casa (tenuto d'occhio in automatico) ─────────────────────────
 
 export interface Consumed { uid: string; qty: number; openedNow: boolean }
-/** Scala dalla dispensa ciò che serve per una ricetta. Restituisce anche il necessario per annullare. */
+/** Toglie dalle confezioni di casa ciò che serve per una ricetta. Restituisce anche il necessario per annullare. */
 export function consume(pantry: PantryLot[], r: Recipe, n: number, date: string, look: Lookup) {
   const lots = pantry.map((l) => ({ ...l }));
   const log: Consumed[] = [];

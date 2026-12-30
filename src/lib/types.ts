@@ -37,10 +37,13 @@ export interface Slot {
   factor: number;
   locked?: boolean;
   cooked?: boolean;
+  /** giorno passato senza cucinarla */
+  skipped?: boolean;
 }
 
 export interface Plan { week: string; slots: Slot[]; createdAt: number }
 
+/** Confezione comprata e non finita: la app la segue da sola per riusarla nei piatti successivi */
 export interface PantryLot {
   uid: string;
   id: string;

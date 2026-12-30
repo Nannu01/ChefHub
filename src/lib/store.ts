@@ -5,7 +5,7 @@ import { Preferences } from '@capacitor/preferences';
 import { RECIPES } from '../data/recipes';
 import { ING, isStaple } from '../data/ingredients';
 import { addDays, diffDays, monday, today, weekday } from './dates';
-import { alternatives, consume, factorFor, generate, lotExpiry, portions, simulate, sortSlots, unconsume, type Consumed, type PlanCtx, type SimResult } from './planner';
+import { alternatives, canFreeze, consume, factorFor, generate, generateSmooth, lotExpiry, portions, simulate, sortSlots, unconsume, type Consumed, type GenResult, type PlanCtx, type SimResult } from './planner';
 import { targets } from './nutrition';
 import { priceOf, type ObservedMap, type PriceCtx, type UserPrices } from './prices';
 import type { AiConfig } from './ai';
@@ -61,16 +61,18 @@ export const recipeById = (id: string, s: State = get()) => BUILTIN.get(id) ?? s
 export const ingById = (id: string, s: State = get()): Ingredient | undefined => ING[id] ?? s.customIngs[id];
 export const priceCtx = (s: State = get()): PriceCtx => ({ store: s.profile.store, user: s.userPrices, observed: s.observed, look: (id) => ingById(id, s) });
 export const allRecipes = (s: State = get()) => [...s.userRecipes, ...RECIPES];
+/** Pasto ancora da cucinare */
+export const pending = (x: Slot) => !x.cooked && !x.skipped;
 const slotKey = (x: { date: string; meal: MealType }) => `${x.date}-${x.meal}`;
 
 export const thisWeek = () => monday(today());
 /** Se la settimana corrente non ha più giorni di cucina si parte dalla prossima */
 export function currentWeek(p: Profile) { const w = weekday(today()); return p.days.some((d) => d >= w) ? thisWeek() : addDays(thisWeek(), 7); }
 
-/** Dispensa all'inizio della settimana: comprende gli avanzi previsti dalla settimana precedente */
+/** Confezioni in casa all'inizio della settimana: comprende gli avanzi previsti dalla settimana precedente */
 function pantryAt(week: string, s: State): PantryLot[] {
   const prev = s.plans[addDays(week, -7)];
-  const left = prev?.slots.filter((x) => !x.cooked && x.date >= today()) ?? [];
+  const left = prev?.slots.filter((x) => pending(x) && x.date >= today()) ?? [];
   if (!left.length || week <= thisWeek()) return s.pantry;
   return simulate(left, simInput(addDays(week, -7), s)).final.map((l) => ({ ...l }));
 }
@@ -86,7 +88,7 @@ export const planCtx = (week: string, s: State = get()): PlanCtx => ({ ...simInp
 
 export interface WeekView { sim: SimResult; live: Slot[]; bought: Record<string, Bought>; /** da comprare + già comprato */ total: number; reuseOf: (x: Slot) => SimResult['reuse'][number] }
 export function weekView(week: string, s: State): WeekView {
-  const live = sortSlots(s.plans[week]?.slots.filter((x) => !x.cooked) ?? []);
+  const live = sortSlots(s.plans[week]?.slots.filter(pending) ?? []);
   const sim = simulate(live, planCtx(week, s));
   const bought = s.bought[week] ?? {};
   const idx = new Map(live.map((x, i) => [slotKey(x), i]));
@@ -106,18 +108,25 @@ export function expiring(s: State, within = 3) {
 // ───────────── Azioni ─────────────
 export const setProfile = (p: Partial<Profile>) => set((s) => ({ profile: { ...s.profile, ...p } }));
 
-export function createPlan(week: string, opts: { keepLocked?: boolean } = {}) {
-  const s = get();
-  const t = today();
-  const dates = s.profile.days.map((d) => addDays(week, d)).filter((d) => d >= t).sort();
-  const old = s.plans[week]?.slots ?? [];
-  const keep = old.filter((x) => x.cooked || (opts.keepLocked !== false && x.locked));
-  const r = generate({ dates, keep, ctx: planCtx(week, s) });
-  // le ricette scelte a mano per giorni già passati restano nello storico
-  const past = old.filter((x) => x.date < t && !x.cooked && !x.locked);
+type PlanOpts = { keepLocked?: boolean };
+function planInput(week: string, opts: PlanOpts) {
+  const s = get(), t = today();
+  return {
+    dates: s.profile.days.map((d) => addDays(week, d)).filter((d) => d >= t).sort(),
+    keep: (s.plans[week]?.slots ?? []).filter((x) => x.cooked || x.skipped || (opts.keepLocked !== false && x.locked)),
+    ctx: planCtx(week, s),
+  };
+}
+function savePlan(week: string, r: GenResult) {
+  const s = get(), t = today(), done = new Set(r.slots.map(slotKey));
+  // i piatti di giorni già passati restano nello storico
+  const past = (s.plans[week]?.slots ?? []).filter((x) => x.date < t && !done.has(slotKey(x)));
   set({ plans: { ...s.plans, [week]: { week, slots: sortSlots([...past, ...r.slots]), createdAt: Date.now() } } });
   return r.missing;
 }
+export const createPlan = (week: string, opts: PlanOpts = {}) => savePlan(week, generate(planInput(week, opts)));
+/** La versione per l'interfaccia: calcola a piccoli passi, senza bloccare lo schermo */
+export const createPlanSmooth = async (week: string, opts: PlanOpts = {}, onProgress?: (p: number) => void) => savePlan(week, await generateSmooth(planInput(week, opts), onProgress));
 const editSlots = (week: string, f: (s: Slot[]) => Slot[]) =>
   set((s) => ({ plans: { ...s.plans, [week]: { week, createdAt: s.plans[week]?.createdAt ?? Date.now(), slots: sortSlots(f(s.plans[week]?.slots ?? [])) } } }));
 const same = (a: { date: string; meal: MealType }, b: { date: string; meal: MealType }) => a.date === b.date && a.meal === b.meal;
@@ -130,7 +139,7 @@ export function putRecipe(date: string, meal: MealType, recipeId: string) {
 }
 export const removeSlot = (x: Slot) => editSlots(monday(x.date), (a) => a.filter((y) => !same(x, y)));
 export const toggleLock = (x: Slot) => editSlots(monday(x.date), (a) => a.map((y) => (same(x, y) ? { ...y, locked: !y.locked } : y)));
-export const altsFor = (x: Slot, max?: number) => { const w = monday(x.date), s = get(); return alternatives(s.plans[w]?.slots ?? [], x, planCtx(w, s), max); };
+export const altsFor = (x: Slot, max?: number) => { const w = monday(x.date), s = get(); return alternatives(s.plans[w]?.slots.filter((y) => !y.skipped) ?? [], x, planCtx(w, s), max); };
 
 export function toggleCooked(x: Slot) {
   const s = get(), w = monday(x.date), k = slotKey(x), r = recipeById(x.recipeId, s);
@@ -142,7 +151,7 @@ export function toggleCooked(x: Slot) {
     return;
   }
   const n = portions(s.profile, x.factor), look = (id: string) => ingById(id, get());
-  // se hai cucinato, ciò che mancava in dispensa l'hai comprato: segnalo anche sulla lista
+  // se hai cucinato, ciò che mancava l'hai comprato: lo segno anche sulla lista
   const { sim } = weekView(w, s);
   for (const m of consume(s.pantry, r, n, x.date, look).short) if (sim.shop.some((i) => i.id === m.id)) buy(w, m.id);
   const t = today();
@@ -150,7 +159,38 @@ export function toggleCooked(x: Slot) {
   // le confezioni vuote restano a quantità zero finché servono per annullare
   const live = new Set(Object.values({ ...s.cookLog, [k]: res.log }).flat().map((c) => c.uid));
   set((c) => ({ pantry: res.pantry.filter((l) => l.qty > 0 || live.has(l.uid)), cookLog: { ...c.cookLog, [k]: res.log } }));
-  editSlots(w, (a) => a.map((y) => (same(x, y) ? { ...y, cooked: true } : y)));
+  editSlots(w, (a) => a.map((y) => (same(x, y) ? { ...y, cooked: true, skipped: undefined } : y)));
+}
+
+/** "Non l'ho cucinato": gli ingredienti già comprati restano disponibili per i piatti successivi */
+export const skipMeal = (x: Slot) => editSlots(monday(x.date), (a) => a.map((y) => (same(x, y) ? { ...y, skipped: true, cooked: undefined } : y)));
+
+/** Pasti di ieri ancora senza risposta */
+export function toConfirm(s: State): Slot[] {
+  const y = addDays(today(), -1);
+  return Object.values(s.plans).flatMap((p) => p.slots).filter((x) => x.date === y && pending(x) && followed(x, s));
+}
+/** Il piano è stato davvero seguito se per quella settimana si è comprato o cucinato qualcosa */
+const followed = (x: Slot, s: State) => { const w = monday(x.date); return Object.keys(s.bought[w] ?? {}).length > 0 || !!s.plans[w]?.slots.some((y) => y.cooked); };
+
+/**
+ * Una volta al giorno mette in pari le cose senza chiedere nulla: i pasti di due o più giorni fa si danno per cucinati
+ * (o saltati, se per quella settimana non è stato comprato niente) e ciò che è scaduto da tempo si dimentica.
+ */
+export function syncDay() {
+  const t = today(), lim = addDays(t, -1);
+  for (const x of Object.values(get().plans).flatMap((p) => p.slots).filter((x) => x.date < lim && pending(x))) if (followed(x, get())) toggleCooked(x); else skipMeal(x);
+  set((s) => {
+    const needed = new Set(Object.values(s.cookLog).flat().map((c) => c.uid));
+    const cookLog = Object.fromEntries(Object.entries(s.cookLog).filter(([k]) => k.slice(0, 10) >= addDays(t, -14)));
+    const pantry = s.pantry.filter((l) => {
+      const i = ingById(l.id, s);
+      if (!i) return false;
+      if (l.qty <= 0) return needed.has(l.uid);
+      return diffDays(lotExpiry(i, l), t) <= (canFreeze(i) && !l.opened ? 60 : 2);
+    });
+    return { pantry, cookLog };
+  });
 }
 
 export function buy(week: string, id: string) {
@@ -178,9 +218,8 @@ export function unbuy(week: string, id: string) {
   set({ pantry: s.pantry.filter((l) => l.uid !== b.uid), bought: { ...s.bought, [week]: rest } });
 }
 
-export const addLot = (id: string, qty: number, opened: boolean) => set((s) => ({ pantry: [...s.pantry, { uid: uid(), id, qty, opened: opened ? today() : null, bought: today() }] }));
-export const editLot = (u: string, p: Partial<PantryLot>) => set((s) => ({ pantry: s.pantry.map((l) => (l.uid === u ? { ...l, ...p } : l)) }));
-export const dropLot = (u: string) => set((s) => ({ pantry: s.pantry.filter((l) => l.uid !== u) }));
+/** "Non ce l'ho più": l'ingrediente torna in lista se serve ancora */
+export const forget = (id: string, onlyOpened = false) => set((s) => ({ pantry: s.pantry.filter((l) => l.id !== id || (onlyOpened && !l.opened)) }));
 export const toggleFav = (id: string) => set((s) => ({ favorites: s.favorites.includes(id) ? s.favorites.filter((x) => x !== id) : [...s.favorites, id] }));
 export const saveUserPrice = (store: StoreId, id: string, price: number, pack: number) =>
   set((s) => ({ userPrices: { ...s.userPrices, [store]: { ...s.userPrices[store], [id]: { price, pack, date: today() } } } }));

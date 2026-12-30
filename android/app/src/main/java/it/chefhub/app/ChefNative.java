@@ -108,7 +108,7 @@ public class ChefNative extends Plugin {
     public void installUpdate(PluginCall call) {
         String url = call.getString("url", "");
         String sha = call.getString("sha256", "");
-        if (!url.startsWith("https://github.com/")) {
+        if (!url.startsWith("https://github.com/Nannu01/ChefHub/") && !url.startsWith("https://raw.githubusercontent.com/Nannu01/ChefHub/")) {
             call.reject("Indirizzo dell'aggiornamento non valido");
             return;
         }

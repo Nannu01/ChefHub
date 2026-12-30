@@ -20,6 +20,8 @@ const BY_TAG = new Map<string, string>();
 for (const i of INGREDIENTS) if (i.off && !BY_TAG.has(i.off)) BY_TAG.set(i.off, i.id);
 /** Prodotti trasformati che condividono la categoria ma non sono l'ingrediente base */
 const NOT = /aromatizzat|gusto|ripien|condit|gluten|senza glutine|bio\b|biologic|kit|snack|dessert|bevanda al|\bpronto\b|\bzuppa\b|lavastoviglie|grissin|crostin|protein|composto/;
+/** Gusti e varianti: valgono solo se fanno parte dell'ingrediente (la crema di nocciole sì, il kefir ai mirtilli no) */
+const FLAVOUR = /mirtill|fragol|lampon|barbabiet|cacao|vaniglia|nocciol|pistacch|caffe|plant.based|monoporzion|lattosio|tartuf/;
 
 export function matchRow(r: Row): { id: string; obs: Observed } | null {
   if (!r.location || !(r.price > 0)) return null;
@@ -29,7 +31,8 @@ export function matchRow(r: Row): { id: string; obs: Observed } | null {
   if (!tag) return null;
   const i = INGREDIENTS.find((x) => x.id === BY_TAG.get(tag))!;
   const name = r.product?.product_name;
-  if (name && (NOT.test(norm(name)) || !mentions(name, i.id))) return null;
+  const extra = name && FLAVOUR.exec(norm(name));
+  if (name && (NOT.test(norm(name)) || !mentions(name, i.id) || (extra && !norm(i.name).includes(extra[0])))) return null;
   if (!name && !r.category_tag) return null;
   let unit: number;
   if (r.category_tag) { if (r.price_per !== 'KILOGRAM' || i.unit === 'pz') return null; unit = r.price / 1000; }
@@ -47,7 +50,7 @@ export async function refreshObserved(force = false): Promise<number> {
   const url = (p: number) => `${API}?currency=EUR&location__osm_address_country_code=IT&date__gte=${addDays(today(), -365)}&order_by=-date&size=100&page=${p}`;
   const load = async (p: number) => { const r = await http(url(p), { headers: { 'User-Agent': 'MealPlanner/1.0 (Android app)' } }); if (r.status !== 200) throw new Error(String(r.status)); return JSON.parse(r.text) as { items: Row[]; pages: number }; };
   const first = await load(1);
-  const rest = await Promise.all(Array.from({ length: Math.min(first.pages, 12) - 1 }, (_, k) => load(k + 2)));
+  const rest = await Promise.all(Array.from({ length: Math.min(first.pages, 20) - 1 }, (_, k) => load(k + 2)));
   const map: ObservedMap = {};
   for (const row of [first, ...rest].flatMap((x) => x.items)) { const m = matchRow(row); if (m) (map[m.id] ??= []).push(m.obs); }
   useStore.setState({ observed: map, observedAt: today() });

@@ -55,7 +55,15 @@ export const baseLookup: Lookup = (id) => ING[id];
 export interface Nutrition { kcal: number; prot: number; carb: number; fat: number; partial: boolean }
 export const gramsOf = (i: Ingredient, qty: number) => (i.unit === 'pz' ? qty * (i.gpp || 50) : qty);
 
+const NUT = new WeakMap<Recipe, Nutrition>(), TAGS = new WeakMap<Recipe, Set<string>>();
+/** Le ricette del catalogo non cambiano mai: i conti si fanno una volta sola */
 export function nutrition(r: Recipe, look: Lookup = baseLookup): Nutrition {
+  if (r.user) return count(r, look);
+  let n = NUT.get(r);
+  if (!n) NUT.set(r, (n = count(r, look)));
+  return n;
+}
+function count(r: Recipe, look: Lookup): Nutrition {
   const n: Nutrition = { kcal: 0, prot: 0, carb: 0, fat: 0, partial: false };
   for (const { id, qty } of r.ings) {
     const i = look(id);
@@ -66,5 +74,10 @@ export function nutrition(r: Recipe, look: Lookup = baseLookup): Nutrition {
   return n;
 }
 
-export const recipeTags = (r: Recipe, look: Lookup = baseLookup): Set<string> =>
-  new Set(r.ings.flatMap((x) => look(x.id)?.tags ?? []));
+export function recipeTags(r: Recipe, look: Lookup = baseLookup): Set<string> {
+  const make = () => new Set(r.ings.flatMap((x) => look(x.id)?.tags ?? []));
+  if (r.user) return make();
+  let t = TAGS.get(r);
+  if (!t) TAGS.set(r, (t = make()));
+  return t;
+}

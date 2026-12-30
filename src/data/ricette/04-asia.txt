@@ -191,7 +191,7 @@ riso_sushi 80, nori 4, tonno 60, uova 1, carote 50, spinaci 50, cetriolini 25, m
 Cuoci il riso coperto in un volume e un quarto d'acqua per 13 minuti e condiscilo con olio di sesamo, sesamo e sale. / Prepara una frittatina sottile con l'uovo e tagliala a strisce; scotta spinaci e carote e strizzali bene. / Stendi il riso sulla nori lasciando un bordo, aggiungi verdure, uovo e tonno con maionese. / Arrotola stretto e taglia a fette con un coltello bagnato.
 
 Costine alla coreana|kr|C|75|f||w1844
-costine 215, soia 16, aglio 0.8, zenzero 5, cipollotti 20, miele 8, pere 40, riso_sushi 55, cavolo_cinese 100, olio_sesamo 4, peperoncino 0.2
+costine 208, soia 16, aglio 0.8, zenzero 5, cipollotti 20, miele 8, pere 40, riso_sushi 55, cavolo_cinese 100, olio_sesamo 4, peperoncino 0.2
 Frulla o grattugia pera, aglio e zenzero e mescolali con soia, miele, olio di sesamo e peperoncino. / [F180] / Metti le costine in teglia con la salsa e mezzo bicchiere d'acqua, copri e cuoci 50 minuti. / Scoprile, alza a 220 °C e lucidale 12 minuti. / [riso] / Servi con cavolo cinese e cipollotto.
 
 Bulgogi di manzo|kr|PC|25||c

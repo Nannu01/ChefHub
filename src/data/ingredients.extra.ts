@@ -45,10 +45,10 @@ funghi_misti|Misto funghi surgelato|G|g|450|2.69|24,2.5,2,0.4|0|60|300|funghi|fu
 funghi_secchi|Funghi porcini secchi|D|g|20|2.49|290,25,30,3|0|90|300|funghi|porcini secchi|en:dried-porcini
 ali_pollo|Ali di pollo|C|g|700|3.29|200,18,0,14|90|1|4|carne,pollo|alette di pollo|en:chicken-wings
 fusi_pollo|Fusi di pollo|C|g|600|3.29|160,19,0,9|100|1|4|carne,pollo|cosce di pollo intere|en:chicken-drumsticks
-macinato_pollo|Macinato di pollo|C|g|400|3.99|140,19,0,7|0|1|3|carne,pollo|macinato di tacchino,pollo macinato|en:ground-chicken
-hamburger_manzo|Hamburger di manzo|C|g|200|2.99|210,18,1,15|100|1|4|carne,manzo|hamburger,burger di manzo|en:beef-burgers
+macinato_pollo|Macinato di pollo|C|g|400|4.29|140,19,0,7|0|1|3|carne,pollo|macinato di tacchino,pollo macinato|en:ground-chicken
+hamburger_manzo|Hamburger di manzo|C|g|200|3.29|210,18,1,15|100|1|4|carne,manzo|hamburger,burger di manzo|en:beef-burgers
 bistecca|Controfiletto di manzo|C|g|250|6.49|170,21,0,9.5|250|1|4|carne,manzo|entrecote,tagliata,controfiletto,bistecca di manzo|en:beef-steaks
-spezzatino_manzo|Spezzatino di manzo|C|g|500|6.99|150,21,0,7|0|1|4|carne,manzo|spezzatino,bocconcini di manzo,polpa di manzo,brasato|en:beef-stew-meat
+spezzatino_manzo|Spezzatino di manzo|C|g|500|7.49|150,21,0,7|0|1|4|carne,manzo|spezzatino,bocconcini di manzo,polpa di manzo,brasato|en:beef-stew-meat
 spezzatino_maiale|Polpa di maiale a cubetti|C|g|500|4.49|160,20,0,9|0|1|4|carne,maiale|spezzatino di maiale,coppa di maiale,spalla di maiale|en:pork-shoulders
 costine|Costine di maiale|C|g|700|4.99|275,17,0,23|0|1|4|carne,maiale|puntine,spuntature|en:pork-ribs
 filetto_maiale|Filetto di maiale|C|g|450|5.99|120,21.5,0,3.8|450|1|4|carne,maiale|filettino di maiale|en:pork-tenderloins
@@ -68,7 +68,7 @@ platessa|Filetti di platessa surgelati|G|g|400|5.29|80,16.5,0,1.4|100|1|200|pesc
 baccala|Baccalà ammollato surgelato|G|g|400|6.99|80,18,0,0.6|0|1|200|pesce|baccalà,stoccafisso|en:salted-cods
 calamari|Anelli di calamaro surgelati|G|g|400|5.49|78,14,1.5,1.5|0|1|200|crostacei|calamari,totani,seppie,calamaro|en:squid-rings
 polpo|Polpo surgelato|G|g|800|10.99|70,13,1.4,1|0|1|200|crostacei|polipo|en:octopus
-vongole|Vongole veraci|P|g|700|7.49|25,4,0.8,0.5|0|1|2|crostacei|vongola|en:clams
+vongole|Vongole veraci|P|g|700|8.99|25,4,0.8,0.5|0|1|2|crostacei|vongola|en:clams
 misto_mare|Misto mare surgelato|G|g|400|4.99|70,13,1.5,1|0|1|200|crostacei,pesce|frutti di mare,misto scoglio|en:seafood-mixes
 surimi|Surimi|P|g|250|2.29|95,8,13,1|17|2|30|pesce,crostacei,uova,glutine|bastoncini di granchio|en:surimi
 bastoncini|Bastoncini di merluzzo|G|g|450|3.99|200,12,18,9|30|60|300|pesce,glutine|bastoncini di pesce|en:fish-fingers
@@ -86,9 +86,9 @@ caprino|Caprino fresco|L|g|150|2.29|245,13,2,20|0|4|25|latticini,formaggio,anima
 halloumi|Halloumi|L|g|225|3.99|320,22,2,25|0|3|90|latticini,formaggio,animale|formaggio da grigliare|en:halloumi
 primo_sale|Primo sale|L|g|250|2.99|270,18,2,21|0|4|20|latticini,formaggio,animale|paneer,tomino,formaggio primo sale|en:primo-sale
 sottilette|Fette di formaggio fuso|L|g|200|1.49|290,14,7,23|20|8|90|latticini,formaggio,animale|sottilette|en:processed-cheese-slices
-tofu_affumicato|Tofu affumicato|L|g|200|2.69|160,17,1.5,9.5|0|3|40|soia||en:smoked-tofu
-tempeh|Tempeh|L|g|200|3.29|190,19,5,10|0|3|30|soia||en:tempeh
-seitan|Seitan|L|g|200|3.19|130,24,4,2|0|3|30|glutine,soia||en:seitan
+tofu_affumicato|Tofu affumicato|L|g|200|2.69|160,17,1.5,9.5|0|3|40|soia,tofu||en:smoked-tofu
+tempeh|Tempeh|L|g|200|3.29|190,19,5,10|0|3|30|soia,tofu||en:tempeh
+seitan|Seitan|L|g|200|3.19|130,24,4,2|0|3|30|glutine,soia,tofu||en:seitan
 burger_vegetale|Burger vegetali|L|g|200|2.99|180,14,10,9|100|2|20|soia,glutine|burger veg,burger di soia|en:veggie-burgers
 bevanda_soia|Bevanda di soia|D|ml|1000|1.69|39,3.3,2.5,1.8|0|4|200|soia|latte di soia|en:soy-drinks
 bevanda_mandorla|Bevanda di mandorla|D|ml|1000|1.79|24,0.5,3,1.1|0|4|200|guscio|latte di mandorla|en:almond-drinks
@@ -181,7 +181,7 @@ mirtilli_rossi|Mirtilli rossi secchi|D|g|125|1.99|320,0.2,78,1.2|0|60|300||cranb
 crema_nocciole|Crema di nocciole e cacao|D|g|400|3.49|540,6,57,31|0|90|300|guscio,latticini,soia,animale|nutella|en:hazelnut-spreads
 crema_mandorle|Crema di mandorle|D|g|200|4.99|620,22,8,54|0|90|300|guscio|burro di mandorle|en:almond-butters
 cornflakes|Corn flakes|D|g|375|1.69|378,7.5,83,0.9|0|30|250|glutine|cereali|en:corn-flakes
-caffe|Caffè macinato|D|g|250|3.99|2,0.1,0,0|0|30|300|base|caffè espresso,caffè|en:ground-coffees
+caffe|Caffè macinato|D|g|250|4.29|2,0.1,0,0|0|30|300|base|caffè espresso,caffè|en:ground-coffees
 matcha|Tè matcha|D|g|30|6.99|300,28,38,5|0|90|300||matcha|en:matcha
 birra|Birra chiara|D|ml|660|1.49|35,0.3,2.6,0|0|1|200|glutine||en:lagers
 vino_rosso|Vino rosso da cucina|K|ml|500|1.29|75,0,0.5,0|0|20|400|||en:red-wines

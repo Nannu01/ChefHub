@@ -1,0 +1,179 @@
+Porridge di soia ai mirtilli|gb|B|10||
+avena 55, bevanda_soia 240, mirtilli 80, semi_zucca 10, sciroppo_acero 8
+Cuoci l'avena nella bevanda di soia per 5 minuti, mescolando. / Unisci metà dei mirtilli e schiacciali con il cucchiaio. / Versa in una ciotola e completa con gli altri mirtilli, i semi e lo sciroppo.
+
+Pancake vegani alla banana|us|B|20||b
+farina 65, bevanda_soia 110, banane 100, lievito 3, frutti_bosco 60, sciroppo_acero 12, olio_semi 6
+Schiaccia metà della banana e mescolala con farina, lievito e bevanda di soia fino a una pastella densa. / Cuoci piccoli mestoli di pastella nella padella appena unta, 2 minuti per lato. / Servi con il resto della banana, i frutti di bosco e lo sciroppo.
+
+Toast avocado, ceci e limone|au|B|10||
+pane 75, avocado 60, ceci 70, limoni 0.3, peperoncino 0.3, sp
+Tosta il pane. / Schiaccia avocado e ceci con succo di limone, sale e pepe, lasciando qualche pezzo. / Spalma sul pane e completa con il peperoncino.
+
+Pane, crema di nocciole fatta in casa e pera|it|B|10||b
+pane 70, nocciole 25, cacao 5, sciroppo_acero 12, bevanda_avena 20, pere 120
+Frulla le nocciole con cacao, sciroppo e bevanda di avena finché hai una crema. / Tosta il pane e spalmalo. / Copri con la pera a fettine sottili.
+
+Bowl tropicale di yogurt di soia e mango|au|B|8|r|x
+mango_surg 150, banane 80, yogurt_soia 150, muesli 40, cocco_rape 6
+Frulla mango ancora gelato, banana e yogurt di soia: deve restare densa. / Versa in una ciotola. / Copri con muesli e cocco.
+
+Overnight oats cacao e burro d'arachidi|us|B|5||a
+avena 50, bevanda_soia 180, cacao 6, burro_arachidi 15, semi_chia 8, banane 80, sciroppo_acero 6
+La sera mescola avena, bevanda di soia, cacao, semi di chia e sciroppo in un barattolo. / Lascia in frigo tutta la notte. / Al mattino aggiungi il burro d'arachidi e la banana a rondelle.
+
+Yogurt di soia, kiwi e granola di noci|it|B|6||
+yogurt_soia 200, kiwi 120, avena 30, noci 15, sciroppo_acero 10
+Tosta avena e noci in padella per 3 minuti, poi unisci metà dello sciroppo e mescola finché è croccante. / Versa lo yogurt in una ciotola con il resto dello sciroppo. / Completa con kiwi a pezzi e granola.
+
+Farinata dolce di ceci con mela|it|B|20||x
+farina_ceci 55, bevanda_avena 120, mele 120, cannella 1, zucchero_canna 8, olio_semi 6
+Mescola farina di ceci, bevanda di avena e zucchero senza grumi. / Rosola la mela a fettine nella padella unta per 3 minuti. / Versa la pastella sulle mele e cuoci 5 minuti per lato a fuoco dolce. / Spolvera di cannella.
+
+Spaghetti con lenticchie al pomodoro|it|PC|20||b
+spaghetti 80, lenticchie_scatola 110, passata 130, cipolle 30, aglio 0.3, rosmarino 0.3, o9, s1
+[pasta] / Intanto soffriggi cipolla, aglio e rosmarino nell'olio per 4 minuti. / Unisci le lenticchie scolate, la passata e il sale e cuoci 9 minuti. / Salta gli spaghetti nel sugo e servi.
+
+Penne cremose ai cannellini e rosmarino|it|PC|20|r|
+penne 80, fagioli_cannellini 120, aglio 0.4, rosmarino 0.4, limoni 0.2, peperoncino 0.2, o10, sp
+[pasta] / Scalda i cannellini scolati con olio, aglio e rosmarino per 5 minuti. / Togli il rosmarino e frulla metà dei fagioli con un mestolo di acqua di cottura e un po' di limone. / Condisci le penne con la crema, i fagioli interi e il peperoncino.
+
+Spaghetti olive, capperi e pane croccante|it|PC|20||c
+spaghetti 90, olive 25, capperi 8, pomodori_secchi 15, pangrattato 12, aglio 0.4, prezzemolo 4, o11
+[pasta] / Tosta il pangrattato in padella con un filo d'olio e mettilo da parte. / Nella stessa padella scalda il resto dell'olio con aglio, olive, capperi e pomodori secchi a listarelle per 3 minuti. / Salta gli spaghetti con un po' di acqua di cottura, prezzemolo e pangrattato croccante.
+
+Penne al pesto di pomodori secchi e mandorle|it|PC|15|r|x
+penne 85, pomodori_secchi 25, mandorle 18, basilico 6, aglio 0.2, rucola 25, o8
+[pasta] / Frulla pomodori secchi, mandorle, basilico, aglio e olio con due cucchiai di acqua di cottura. / Condisci le penne con il pesto e servi con la rucola fresca.
+
+Pasta piselli, menta e limone|it|PC|18|r|x
+penne 80, piselli 140, menta 3, limoni 0.3, cipolle 25, semi_girasole 10, o9, sp
+[pasta] / Rosola la cipolla nell'olio per 3 minuti, unisci i piselli e un mestolo d'acqua e cuoci 7 minuti. / Frulla metà dei piselli con menta e succo di limone. / Condisci la pasta con crema e piselli interi e completa con i semi.
+
+Gnocchi in padella con cavolo nero e fagioli|it|PC|20||x
+gnocchi 200, fagioli_cannellini 90, cavolo_nero 70, aglio 0.4, peperoncino 0.2, o9, s1
+Rosola gli gnocchi crudi in padella con metà dell'olio per 7 minuti, finché sono dorati, e toglili. / Fai appassire il cavolo nero a striscioline con aglio, peperoncino, sale e un goccio d'acqua per 6 minuti. / Unisci i fagioli scolati e gli gnocchi e salta 2 minuti.
+
+Noodles di riso alle arachidi|th|PC|15||
+spaghetti_riso 75, burro_arachidi 25, soia 14, lime 0.4, carote 60, cavolo_cappuccio 80, tofu_affumicato 90, peperoncino 0.2
+Metti a bagno gli spaghetti di riso in acqua bollente per il tempo indicato e scolali. / Mescola burro d'arachidi, soia, lime, peperoncino e tre cucchiai di acqua calda. / Unisci carote e cavolo a striscioline e il tofu a cubetti, poi condisci tutto con la salsa.
+
+Udon saltati con funghi e cipollotto|jp|PC|15||
+udon 200, funghi 100, cipollotti 25, tofu_affumicato 80, soia 14, olio_sesamo 5, zenzero 3, olio_semi 6
+Rosola i funghi a fette nell'olio di semi per 5 minuti a fuoco vivo. / Unisci il tofu a listarelle e lo zenzero e salta 2 minuti. / Aggiungi gli udon con due cucchiai d'acqua, separali e condisci con soia e olio di sesamo. / Servi con il cipollotto.
+
+Ramen veloce di miso con mais e tofu|jp|PC|15||k
+ramen 70, miso 18, tofu 110, mais 50, spinaci 60, cipollotti 15, olio_sesamo 4, zenzero 3
+Porta a bollore 400 ml d'acqua con lo zenzero e cuoci i noodles. / Togli dal fuoco e sciogli il miso in un mestolo di brodo, poi rimettilo nella pentola. / Unisci tofu a cubetti, spinaci e mais e lascia scaldare 2 minuti. / Completa con cipollotto e olio di sesamo.
+
+Riso saltato con edamame e ananas|th|PC|20||x
+basmati 70, edamame 90, ananas 90, peperoni 60, anacardi 15, soia 12, curry 2, lime 0.3, olio_semi 8
+[basmati] / Rosola peperone e ananas a cubetti nell'olio per 4 minuti. / Unisci edamame, curry e anacardi e salta 3 minuti. / Aggiungi il riso e la soia, mescola e servi con il lime.
+
+Tofu croccante con salsa agrodolce|cn|PC|20||
+tofu 160, basmati 65, ananas 60, peperoni 80, agrodolce 40, maizena 8, olio_semi 10
+[basmati] / [tofu] / Passalo nella maizena e rosolalo nell'olio per 7 minuti, finché è dorato. / Unisci peperone e ananas a pezzi e cuoci 3 minuti. / Versa la salsa agrodolce, fai lucidare 1 minuto e servi con il riso.
+
+Tofu al pepe nero e fagiolini|sg|PC|20||
+tofu 160, fagiolini 120, basmati 65, soia 14, zucchero_canna 4, aglio 0.4, pepe 1, olio_semi 9, maizena 5
+[basmati] / Sbollenta i fagiolini 5 minuti. / [tofu] / Passalo nella maizena e rosolalo nell'olio per 6 minuti. / Unisci aglio, fagiolini, soia, zucchero e tanto pepe macinato e salta 2 minuti.
+
+Bowl di riso, tofu affumicato e avocado|us|PC|18||
+basmati 65, tofu_affumicato 100, avocado 50, carote 60, cetrioli 60, soia 10, sesamo 5, lime 0.3
+[basmati] / Taglia tofu e avocado a cubetti, carota e cetriolo a nastri con il pelapatate. / Componi la ciotola e condisci con soia, lime e sesamo.
+
+Couscous veloce con ceci, uvetta e menta|ma|PC|15||a
+couscous 70, ceci 120, uvetta 15, carote 60, mandorle 12, menta 3, limoni 0.3, cumino 1, o9, s1
+[couscous] / Rosola le carote grattugiate con cumino e olio per 3 minuti, poi unisci ceci e uvetta. / Mescola con il couscous, il succo di limone, il sale e la menta. / Completa con le mandorle.
+
+Shakshuka di ceci senza uova|tn|PC|20||
+ceci 150, pelati 200, peperoni 80, cipolle 40, harissa 5, cumino 1, prezzemolo 4, pane 80, o9, s1
+Rosola cipolla e peperone a listarelle nell'olio per 6 minuti. / Unisci harissa, cumino, pelati schiacciati, ceci e sale e cuoci 11 minuti. / Completa con il prezzemolo e servi con il pane.
+
+Hummus caldo con funghi speziati e pita|lb|PC|15||
+hummus 110, funghi 130, pane_pita 80, paprika_aff 1, aglio 0.3, prezzemolo 3, semi_zucca 8, o8, s1
+Rosola i funghi a fette nell'olio con aglio e sale per 7 minuti a fuoco vivo. / Unisci la paprika e spegni. / Spalma l'hummus nel piatto, copri con i funghi, il prezzemolo e i semi e servi con la pita calda.
+
+Pita con falafel svelti in padella|eg|PC|20|r|
+ceci 150, cipolle 25, prezzemolo 6, cumino 1, farina_ceci 15, pane_pita 80, pomodori 80, tahina 12, limoni 0.3, o10, s1
+Frulla a scatti ceci, cipolla, prezzemolo, cumino, sale e farina di ceci: l'impasto deve restare grezzo. / Forma delle polpettine schiacciate e rosolale nell'olio 3 minuti per lato. / Allunga la tahina con limone e poca acqua. / Riempi le pita con falafel, pomodoro e salsa.
+
+Tacos di fagioli neri e mais|mx|PC|15||b
+tortillas 95, fagioli_neri 130, mais 50, avocado 50, cipolla_rossa 20, lime 0.4, cumino 1, paprika 1, o6, s1
+Scalda i fagioli scolati con olio, cumino, paprika e sale per 5 minuti, schiacciandone qualcuno. / Unisci il mais. / Scalda le tortillas, riempile con i fagioli e completa con avocado, cipolla sottile e lime.
+
+Quesadilla vegana di patate dolci e fagioli|mx|PC|20|m|x
+tortillas 95, patate_dolci 130, fagioli_neri 80, jalapeno 8, cumino 1, coriandolo 3, o7, s1
+Cuoci la patata dolce a cubetti nel microonde, coperta con due cucchiai d'acqua, per 6 minuti. / Schiacciala con cumino e sale e unisci fagioli e jalapeño. / Farcisci le tortillas, chiudile a metà e rosolale nell'olio 3 minuti per lato. / Servi con il coriandolo.
+
+Insalata tiepida di lenticchie e barbabietola|fr|PC|12||a
+lenticchie_scatola 150, barbabietola 110, noci 18, rucola 40, senape 5, aceto_mele 6, pane 60, o10, sp
+Scalda le lenticchie scolate per 3 minuti. / Mescola senape, aceto, olio, sale e pepe. / Condisci le lenticchie con la salsa, unisci barbabietola a cubetti, rucola e noci e servi con il pane.
+
+Insalata di fagioli, finocchi e arance|it|PC|12||
+fagioli_borlotti 150, finocchi 130, arance 130, olive 20, cipolla_rossa 15, pane 70, o11, sp
+Affetta sottile il finocchio e pela a vivo l'arancia. / Mescola con i fagioli scolati, le olive e la cipolla. / Condisci con olio, sale e pepe e servi con il pane tostato.
+
+Panzanella con ceci|it|PC|15||c
+pane 90, pomodorini 150, cetrioli 80, ceci 110, cipolla_rossa 20, basilico 6, aceto 8, o12, s1
+Bagna appena il pane con acqua e aceto e spezzettalo in una ciotola. / Unisci pomodorini tagliati, cetriolo, cipolla sottile e ceci scolati. / Condisci con olio, sale e basilico e lascia riposare 5 minuti.
+
+Piadina con hummus, verdure grigliate e rucola|it|PC|18||b
+piadina 100, hummus 60, zucchine 100, melanzane 90, rucola 20, limoni 0.2, o6, s1
+Griglia zucchine e melanzane a fette sottili in padella rovente per 10 minuti e condiscile con olio, sale e limone. / Scalda la piadina. / Spalmala di hummus, copri con verdure e rucola e chiudila.
+
+Burger vegetale con crauti e senape|de|PC|15||k
+burger_vegetale 100, panini_burger 70, crauti 60, senape 8, cetriolini 20, lattuga 20, patate_dolci 120, o7
+Cuoci la patata dolce a cubetti nell'olio per 12 minuti, girando spesso. / Intanto rosola il burger 4 minuti per lato e scalda il panino. / Farcisci con senape, lattuga, crauti e cetriolini e servi con le patate.
+
+Seitan ai funghi e marsala|it|PC|20||
+seitan 130, funghi 120, marsala 30, farina 6, salvia 0.5, pane 70, o10, sp
+Infarina il seitan a fette e rosolalo in metà dell'olio 2 minuti per lato, poi toglilo. / Cuoci i funghi a fette nel resto dell'olio per 6 minuti. / Rimetti il seitan con salvia e Marsala, regola di sale e pepe e fai restringere 3 minuti. / Servi con il pane.
+
+Tempeh glassato teriyaki con noodles di riso|id|PC|20||x
+tempeh 110, spaghetti_riso 65, teriyaki 30, broccoli 130, sesamo 4, lime 0.3, olio_semi 8
+Sbollenta le cimette di broccoli 4 minuti e ammolla gli spaghetti di riso in acqua bollente. / Rosola il tempeh a fettine nell'olio per 6 minuti. / Unisci broccoli e salsa teriyaki e lucida 2 minuti. / Servi sui noodles con sesamo e lime.
+
+Zuppa thai di cocco e tofu|th|PC|20||
+latte_cocco 110, tofu 130, funghi 80, spaghetti_riso 45, zenzero 5, lime 0.6, soia 12, peperoncino 0.3, coriandolo 3
+Porta a bollore 300 ml d'acqua con latte di cocco, zenzero e peperoncino. / Unisci funghi a fette e tofu a cubetti e cuoci 7 minuti. / Aggiungi gli spaghetti di riso per gli ultimi 3 minuti. / Spegni e completa con soia, lime e coriandolo.
+
+Zuppa svelta di pomodoro e lenticchie rosse|tr|PC|20|r|
+lenticchie_rosse 65, passata 150, cipolle 40, carote 50, paprika 1, dado 5, pane 60, o9
+Soffriggi cipolla e carota tritate nell'olio per 3 minuti. / Unisci lenticchie, passata, paprika, dado e 350 ml d'acqua e cuoci 14 minuti. / Frulla se la vuoi liscia e servi con il pane tostato.
+
+Polenta morbida con ragù di funghi e lenticchie|it|PC|20||k
+polenta 60, funghi 110, lenticchie_scatola 110, passata 90, cipolle 30, timo 0.4, o10, sp
+Rosola la cipolla e i funghi tritati nell'olio per 6 minuti. / Unisci lenticchie, passata, timo, sale e pepe e cuoci 9 minuti. / Intanto prepara la polenta istantanea, tenendola morbida, e servila con il ragù.
+
+Farinata in padella con zucchine e rosmarino|it|PC|20||c
+farina_ceci 90, zucchine 130, rosmarino 0.4, insalata 60, o12, sp
+Mescola la farina di ceci con 250 ml d'acqua, sale e pepe fino a una pastella liscia. / Rosola le zucchine a rondelle in un terzo dell'olio per 4 minuti. / Aggiungi il resto dell'olio e la pastella con il rosmarino, copri e cuoci 6 minuti. / Girala con un piatto, cuoci altri 4 minuti e servi con l'insalata.
+
+Bistecca di cavolfiore con crema di cannellini|it|PC|20|r|x
+cavolfiore 260, fagioli_cannellini 140, capperi 6, uvetta 10, pinoli 8, aglio 0.3, pane 60, o12, sp
+Taglia il cavolfiore a fette spesse e rosolalo in metà dell'olio 6 minuti per lato, coperto. / Frulla i cannellini con aglio, sale, pepe e un po' d'acqua e scalda la crema. / Tosta pinoli, uvetta e capperi nel resto dell'olio per 1 minuto. / Servi il cavolfiore sulla crema con il condimento e il pane.
+
+Insalata di quinoa, melograno e pistacchi|ir|PC|20||xa
+quinoa 65, ceci 90, melograno 60, pistacchi 15, menta 3, prezzemolo 5, limoni 0.4, o9, s1
+[quinoa] / Allargala su un piatto per intiepidirla. / Unisci ceci, melograno, pistacchi tritati e le erbe. / Condisci con limone, olio e sale.
+
+Salmone in padella con spinaci e riso al limone|it|PC|20||
+salmone 130, spinaci 130, basmati 65, limoni 0.4, aglio 0.3, o7, sp
+[basmati] / Cuoci il salmone dalla parte della pelle per 6 minuti, giralo e cuoci altri 2. / Nella stessa padella fai appassire gli spinaci con olio e aglio per 2 minuti. / Condisci il riso con succo e scorza di limone, sale e pepe e servi tutto insieme.
+
+Straccetti di pollo al limone con patate al microonde|it|PC|20|m|
+petto_pollo 160, patate 220, limoni 0.5, rucola 40, rosmarino 0.3, maizena 5, o10, sp
+Cuoci le patate a cubetti nel microonde, coperte con due cucchiai d'acqua, per 9 minuti. / Passa il pollo a listarelle nella maizena e rosolalo in metà dell'olio per 6 minuti. / Sfuma con il succo di limone, sale e pepe. / Salta le patate con rosmarino e il resto dell'olio e servi con la rucola.
+
+Gamberi, ceci e pomodorini in padella|es|PC|15||
+gamberi 150, ceci 120, pomodorini 130, aglio 0.4, paprika_aff 1, prezzemolo 4, o9, s1
+Rosola aglio e paprika nell'olio per 1 minuto. / Unisci i pomodorini a metà e cuoci 5 minuti, finché si aprono. / Aggiungi gamberi, ceci e sale e cuoci 4 minuti. / Completa con il prezzemolo.
+
+Frittata di patate dolci e feta|gr|PC|20|m|x
+uova 2.5, patate_dolci 160, feta 40, cipollotti 15, insalata 60, o7, sp
+Cuoci la patata dolce a cubetti nel microonde, coperta con due cucchiai d'acqua, per 6 minuti. / Rosolala nell'olio con il cipollotto per 2 minuti. / Versa le uova sbattute con sale e pepe, sbriciola la feta, copri e cuoci 6 minuti a fuoco dolce. / Servi con l'insalata.
+
+Tagliata di manzo con riso e fagiolini|it|PC|20||
+fettine_manzo 150, basmati 65, fagiolini 130, senape 5, limoni 0.2, o9, sp
+[basmati] / Lessa i fagiolini 8 minuti. / Scotta la carne in padella rovente 1 minuto per lato e tagliala a striscioline. / Mescola senape, limone, olio, sale e pepe e condisci carne e fagiolini. / Servi con il riso.

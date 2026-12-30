@@ -1,5 +1,5 @@
 import { createRoot } from 'react-dom/client';
-import '@fontsource-variable/plus-jakarta-sans/index.css';
+import '@fontsource-variable/nunito/index.css';
 import './styles.css';
 import { App } from './App';
 

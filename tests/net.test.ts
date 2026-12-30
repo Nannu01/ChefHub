@@ -3,7 +3,7 @@ import type { AddressInfo } from 'node:net';
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import { aiFridge, aiRecipe, ask, cleanUrl, probe } from '../src/lib/ai';
 import { matchRow } from '../src/lib/observed';
-import { newer, readRelease } from '../src/lib/update';
+import { newer, readManifest, readRelease } from '../src/lib/update';
 
 let reply = '', seen: any = null, status = 200;
 const start = (kind: 'ollama' | 'openai') => new Promise<{ s: Server; url: string }>((ok) => {
@@ -64,6 +64,12 @@ describe('aggiornamenti', () => {
     expect(readRelease(j)).toMatchObject({ version: '1.1.0', sha256: 'ab', url: 'u' });
     expect(readRelease({ ...j, assets: [] })).toBeNull();
   });
+  it('legge la scheda nel repo e rifiuta quelle manomesse', () => {
+    const j = { version: '1.2.0', file: 'ChefHub-1.2.0.apk', sha256: 'a'.repeat(64), size: 5, date: 'd', notes: 'n' };
+    expect(readManifest(j)).toMatchObject({ version: '1.2.0', url: 'https://raw.githubusercontent.com/Nannu01/ChefHub/main/release/ChefHub-1.2.0.apk' });
+    expect(readManifest({ ...j, file: '../../../altro/x.apk' })).toBeNull();
+    expect(readManifest({ ...j, sha256: '' })).toBeNull();
+  });
 });
 
 describe('Open Prices', () => {
@@ -71,5 +77,7 @@ describe('Open Prices', () => {
   it('non confonde prodotti diversi della stessa categoria', () => {
     expect(matchRow(row('Zuppa pronta di spaghetti', 'en:spaghetti', 1.2, 500))).toBeNull();
     expect(matchRow(row('Spaghetti n.5', 'en:spaghetti', 99, 500))).toBeNull();
+    expect(matchRow(row('Spaghetti n.5', 'en:spaghetti', 1.1, 500))?.id).toBe('spaghetti');
+    expect(matchRow(row('Kefir ai mirtilli', 'en:kefir', 1.8, 500))).toBeNull();
   });
 });

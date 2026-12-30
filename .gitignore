@@ -11,5 +11,5 @@ android/app/src/main/assets/capacitor.*.json
 *.jks
 keystore.properties
 *.apk
+!release/*.apk
 .DS_Store
-release/

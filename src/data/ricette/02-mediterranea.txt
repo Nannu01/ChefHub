@@ -27,7 +27,7 @@ pomodori 320, pane 90, aglio 0.4, aceto 6, uova 1, prosciutto_crudo 35, o18, s1
 Frulla i pomodori con l'aglio. / Unisci il pane ammollato e strizzato, aceto, sale e olio a filo, fino a una crema densa. / Raffredda in frigo. / Servi con uovo sodo tritato e prosciutto a listarelle.
 
 Riso al forno alla valenciana|es|PC|60|f|k|p46
-riso_insalate 80, costine 120, ceci 80, patate 80, pomodori 80, passata 40, salame_piccante 15, aglio 1, paprika 1, zafferano 0.04, dado 4, o8
+riso_insalate 80, costine 100, ceci 60, patate 80, pomodori 80, passata 40, salame_piccante 10, aglio 1, paprika 1, zafferano 0.04, dado 4, o8
 [F210] / Rosola le costine nell'olio finché sono ben dorate e tienile da parte. / Nello stesso fondo soffriggi salame, aglio, paprika e passata, poi tosta il riso. / Trasferisci in una pirofila con costine e ceci e versa due volumi e mezzo di brodo bollente con lo zafferano. / Copri con patate a fette sottili e pomodoro e cuoci 25 minuti.
 
 Lenticchie alla spagnola|es|PC|45||ak|p272
